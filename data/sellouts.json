@@ -1,39 +1,6 @@
 {
   "sellouts": [
     {
-      "product_id": "outdoor_voices:w-techsweat-move-free-tank-new-blue",
-      "title": "TechSweat Move Free Tank",
-      "product_type": "Tanks",
-      "detected_at": "2026-09-02T04:52:33.776311",
-      "days_since_launch": 533,
-      "is_fast_sellout": false
-    },
-    {
-      "product_id": "outdoor_voices:w-megafleece-snap-up-hoodie-new-blue",
-      "title": "MegaFleece Snap Up Hoodie",
-      "product_type": "2nd Layer",
-      "detected_at": "2026-09-02T15:20:20.799724",
-      "days_since_launch": 533,
-      "is_fast_sellout": false
-    },
-    {
-      "product_id": "outdoor_voices:rec-ankle-sock-dark-sky",
-      "title": "OV Rec Ankle Sock",
-      "product_type": "Socks",
-      "detected_at": "2026-09-02T15:20:20.800008",
-      "partial": true,
-      "old_pct": 100,
-      "new_pct": 50
-    },
-    {
-      "product_id": "outdoor_voices:w-cloudknit-cami-grass",
-      "title": "CloudKnit Cami",
-      "product_type": "Tanks",
-      "detected_at": "2026-09-02T20:44:53.302030",
-      "days_since_launch": 239,
-      "is_fast_sellout": false
-    },
-    {
       "product_id": "outdoor_voices:w-cloudknit-wide-leg-pant-orchid",
       "title": "CloudKnit Wide Leg Pant",
       "product_type": "Pants",
@@ -1430,15 +1397,33 @@
       "detected_at": "2026-12-01T04:14:48.061219",
       "days_since_launch": 77,
       "is_fast_sellout": false
+    },
+    {
+      "product_id": "outdoor_voices:w-flared-legging-navy",
+      "title": "Flared Legging",
+      "product_type": "Leggings",
+      "detected_at": "2026-12-01T09:28:06.330712",
+      "days_since_launch": 291,
+      "is_fast_sellout": false
+    },
+    {
+      "product_id": "tenthousand:recover-short-5-inch",
+      "title": "Recover Short | 5-inch",
+      "product_type": "Recover Shorts",
+      "detected_at": "2026-12-02T01:35:29.776519",
+      "days_since_launch": 414,
+      "is_fast_sellout": false
+    },
+    {
+      "product_id": "outdoor_voices:m-thinkfast-mesh-longsleeve-granite",
+      "title": "ThinkFast Mesh Longsleeve",
+      "product_type": "Longsleeve",
+      "detected_at": "2026-12-02T01:35:30.824477",
+      "days_since_launch": 224,
+      "is_fast_sellout": false
     }
   ],
   "restocks": [
-    {
-      "product_id": "outdoor_voices:w-cloudknit-cami-grass",
-      "title": "CloudKnit Cami",
-      "product_type": "Tanks",
-      "detected_at": "2026-09-03T01:59:16.407005"
-    },
     {
       "product_id": "outdoor_voices:w-rectrek-cargo-pant-milk-stone",
       "title": "RecTrek Cargo Pant",
@@ -1612,6 +1597,36 @@
       "title": "RecTrek Pant",
       "product_type": "Pants",
       "detected_at": "2026-11-30T17:36:53.070175"
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-26-pant-mint-dust",
+      "title": "RecTrek 26\" Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-01T09:28:06.330465"
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-zip-off-pant-soil",
+      "title": "RecTrek Zip-Off Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-01T09:28:06.330485"
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-cargo-pant-soil",
+      "title": "RecTrek Cargo Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-01T09:28:06.330497"
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-cargo-pant-dark-storm",
+      "title": "RecTrek Cargo Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-01T09:28:06.330504"
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-cargo-pant-milk-stone",
+      "title": "RecTrek Cargo Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-01T14:48:00.393428"
     }
   ],
   "hot_products": []
