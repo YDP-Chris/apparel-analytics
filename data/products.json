@@ -712,9 +712,9 @@
     "goruck": {
       "name": "goruck",
       "slug": "goruck",
-      "total": 3655,
+      "total": 3661,
       "categories": {
-        "other": 1902,
+        "other": 1908,
         "accessories": 247,
         "tops": 546,
         "bottoms": 210,
@@ -723,7 +723,7 @@
         "sports_bras": 24
       },
       "subcategories": {
-        "other": 2184,
+        "other": 2190,
         "hats": 66,
         "shorts": 72,
         "quarter_zips": 42,
@@ -745,7 +745,7 @@
         "sweatpants": 6
       },
       "genders": {
-        "unisex": 2809,
+        "unisex": 2815,
         "mens": 498,
         "womens": 348
       },
@@ -962,10 +962,10 @@
     "everlast": {
       "name": "everlast",
       "slug": "everlast",
-      "total": 373,
+      "total": 374,
       "categories": {
         "other": 114,
-        "accessories": 117,
+        "accessories": 118,
         "bottoms": 53,
         "tops": 37,
         "sports_bras": 13,
@@ -974,7 +974,7 @@
       },
       "subcategories": {
         "other": 212,
-        "bags": 58,
+        "bags": 59,
         "leggings": 19,
         "tees": 6,
         "medium_support": 3,
@@ -994,7 +994,7 @@
         "training": 1
       },
       "genders": {
-        "unisex": 258,
+        "unisex": 259,
         "womens": 71,
         "mens": 44
       },
@@ -1069,7 +1069,7 @@
     }
   },
   "totals": {
-    "products": 58875,
+    "products": 58882,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
@@ -1079,7 +1079,7 @@
       "date": "2026-12-04",
       "brand": "goruck",
       "brandSlug": "goruck",
-      "count": 72,
+      "count": 78,
       "products": [
         {
           "name": "ruck plate carrier plate bundle",
@@ -1512,6 +1512,42 @@
           "url": "https://www.goruck.com/en-eu/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
           "category": "other",
           "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/en-ca/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/en-au/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/en-sg/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/en-gb/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die™ 006 tokyo jp",
+          "url": "https://www.goruck.com/en-eu/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
+          "category": "other",
+          "gender": "unisex"
         }
       ]
     },
@@ -1526,6 +1562,20 @@
           "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-golden-olive-branch-white",
           "category": "sports_bras",
           "gender": "womens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "brand": "everlast",
+      "brandSlug": "everlast",
+      "count": 1,
+      "products": [
+        {
+          "name": "1910 leather gym duffel bag and bag mitt bundle",
+          "url": "https://www.everlast.com/products/1910-leather-gym-duffel-bag-and-bag-mitt-bundle",
+          "category": "accessories",
+          "gender": "unisex"
         }
       ]
     },
@@ -8585,7 +8635,7 @@
       "2026-11-25": 666,
       "2026-11-30": 216,
       "2026-12-01": 6,
-      "2026-12-04": 72
+      "2026-12-04": 78
     },
     "optimum_nutrition": {
       "2026-08-30": 529,
@@ -8709,7 +8759,8 @@
       "2026-11-09": 2,
       "2026-11-11": 1,
       "2026-11-19": 5,
-      "2026-11-20": 1
+      "2026-11-20": 1,
+      "2026-12-04": 1
     },
     "dfyne": {
       "2026-08-31": 1003,
@@ -8792,7 +8843,7 @@
       "schiek": 60,
       "bear_grips": 254,
       "asrv": 359,
-      "goruck": 1902,
+      "goruck": 1908,
       "optimum_nutrition": 1721,
       "ghost": 374,
       "hayabusa": 91,
@@ -8847,7 +8898,7 @@
       "ghost": 70,
       "hayabusa": 94,
       "venum": 543,
-      "everlast": 117,
+      "everlast": 118,
       "dfyne": 18
     },
     "dresses": {
@@ -8959,7 +9010,7 @@
       "schiek": 112,
       "bear_grips": 471,
       "asrv": 477,
-      "goruck": 2184,
+      "goruck": 2190,
       "optimum_nutrition": 1721,
       "ghost": 384,
       "hayabusa": 192,
@@ -9177,7 +9228,7 @@
       "ghost": 2,
       "hayabusa": 29,
       "venum": 90,
-      "everlast": 58
+      "everlast": 59
     },
     "socks": {
       "vuori": 114,
@@ -9578,8 +9629,8 @@
       "outerwear": 5.6,
       "dresses": 0,
       "sports_bras": 0.7,
-      "accessories": 6.8,
-      "other": 52
+      "accessories": 6.7,
+      "other": 52.1
     },
     {
       "brand": "venum",
@@ -9678,8 +9729,8 @@
       "outerwear": 7.2,
       "dresses": 0,
       "sports_bras": 3.5,
-      "accessories": 31.4,
-      "other": 30.6
+      "accessories": 31.6,
+      "other": 30.5
     },
     {
       "brand": "hayabusa",
@@ -10139,7 +10190,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,323 competitor products tracked. Vuori's 5,552 = 9% share of tracked catalog."
+      "text": "Market context: 53,330 competitor products tracked. Vuori's 5,552 = 9% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -10288,5 +10339,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-04T14:15:10.509Z"
+  "generated_at": "2026-12-05T14:15:15.588Z"
 }

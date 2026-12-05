@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T06:43:38.801399",
-  "total_products": 79608,
+  "generated_at": "2026-12-05T09:13:44.883781",
+  "total_products": 79491,
   "date_range": {
     "start": "2014-07-03",
     "end": "2026-12-04"
@@ -36,10 +36,10 @@
         "periods_active": 40
       },
       "goruck": {
-        "mean": 9.832098765432098,
-        "stdev": 103.35613935019225,
+        "mean": 9.846913580246914,
+        "stdev": 103.39753751403022,
         "max": 1924,
-        "total": 3982,
+        "total": 3988,
         "periods_active": 162
       },
       "tenthousand": {
@@ -106,11 +106,11 @@
         "periods_active": 7
       },
       "everlast": {
-        "mean": 1.6962962962962962,
-        "stdev": 16.902724342809975,
+        "mean": 1.6987654320987655,
+        "stdev": 16.90254897458978,
         "max": 316,
-        "total": 687,
-        "periods_active": 39
+        "total": 688,
+        "periods_active": 40
       },
       "asrv": {
         "mean": 8.671604938271605,
@@ -127,10 +127,10 @@
         "periods_active": 44
       },
       "alo": {
-        "mean": 25.649382716049384,
-        "stdev": 193.0984346806135,
+        "mean": 25.34320987654321,
+        "stdev": 192.73571972519267,
         "max": 3662,
-        "total": 10388,
+        "total": 10264,
         "periods_active": 176
       },
       "oner_active": {
@@ -206,10 +206,10 @@
         "periods_active": 29
       },
       "goruck": {
-        "mean": 34.327586206896555,
-        "stdev": 206.92190401892833,
+        "mean": 34.37931034482759,
+        "stdev": 206.9336652869355,
         "max": 1936,
-        "total": 3982,
+        "total": 3988,
         "periods_active": 74
       },
       "tenthousand": {
@@ -276,11 +276,11 @@
         "periods_active": 5
       },
       "everlast": {
-        "mean": 5.922413793103448,
-        "stdev": 32.059225318712585,
+        "mean": 5.931034482758621,
+        "stdev": 32.05775335585586,
         "max": 320,
-        "total": 687,
-        "periods_active": 18
+        "total": 688,
+        "periods_active": 19
       },
       "asrv": {
         "mean": 30.275862068965516,
@@ -297,11 +297,11 @@
         "periods_active": 11
       },
       "alo": {
-        "mean": 89.55172413793103,
-        "stdev": 404.8545277080363,
+        "mean": 88.48275862068965,
+        "stdev": 404.1295419251996,
         "max": 4136,
-        "total": 10388,
-        "periods_active": 81
+        "total": 10264,
+        "periods_active": 82
       },
       "oner_active": {
         "mean": 35.87931034482759,
@@ -505,8 +505,8 @@
         "period": "2026-11-23",
         "brand": "goruck",
         "count": 680,
-        "mean": 9.832098765432098,
-        "multiple": 69.16122551481668,
+        "mean": 9.846913580246914,
+        "multiple": 69.05717151454363,
         "top_types": [
           [
             "other",
@@ -525,13 +525,13 @@
       {
         "period": "2026-11-30",
         "brand": "goruck",
-        "count": 295,
-        "mean": 9.832098765432098,
-        "multiple": 30.003766951280763,
+        "count": 301,
+        "mean": 9.846913580246914,
+        "multiple": 30.56795386158475,
         "top_types": [
           [
             "other",
-            240
+            246
           ],
           [
             "pants",
@@ -549,8 +549,8 @@
         "period": "2026-08",
         "brand": "goruck",
         "count": 1936,
-        "mean": 34.327586206896555,
-        "multiple": 56.39779005524861,
+        "mean": 34.37931034482759,
+        "multiple": 56.312938816449346,
         "top_types": [
           [
             "other",
@@ -709,8 +709,8 @@
         "period": "2026-11",
         "brand": "goruck",
         "count": 1046,
-        "mean": 34.327586206896555,
-        "multiple": 30.47112004018081,
+        "mean": 34.37931034482759,
+        "multiple": 30.425275827482448,
         "top_types": [
           [
             "other",
@@ -967,13 +967,13 @@
       },
       {
         "week": "2026-11-30",
-        "total": 837,
+        "total": 844,
         "by_brand": {
           "venum": 31,
           "alo": 99,
           "schiek": 5,
           "hayabusa": 2,
-          "goruck": 295,
+          "goruck": 301,
           "vuori": 48,
           "outdoor_voices": 21,
           "tenthousand": 1,
@@ -981,7 +981,8 @@
           "on_running": 43,
           "asrv": 1,
           "optimum_nutrition": 1,
-          "ghost": 4
+          "ghost": 4,
+          "everlast": 1
         }
       }
     ],
@@ -1031,12 +1032,12 @@
       },
       {
         "month": "2026-03",
-        "total": 5184,
+        "total": 5178,
         "by_brand": {
           "venum": 8,
           "slingshot": 2,
           "ghost": 35,
-          "alo": 785,
+          "alo": 779,
           "bear_grips": 60,
           "gymreapers": 65,
           "twopood": 9,
@@ -1057,11 +1058,11 @@
       },
       {
         "month": "2026-04",
-        "total": 6740,
+        "total": 6739,
         "by_brand": {
           "venum": 107,
           "ghost": 9,
-          "alo": 247,
+          "alo": 246,
           "bear_grips": 2451,
           "gymreapers": 1023,
           "twopood": 10,
@@ -1133,11 +1134,11 @@
       },
       {
         "month": "2026-07",
-        "total": 3166,
+        "total": 3155,
         "by_brand": {
           "venum": 4,
           "ghost": 28,
-          "alo": 682,
+          "alo": 671,
           "gymreapers": 82,
           "twopood": 10,
           "asrv": 15,
@@ -1157,11 +1158,11 @@
       },
       {
         "month": "2026-08",
-        "total": 10863,
+        "total": 10865,
         "by_brand": {
           "venum": 2421,
           "ghost": 514,
-          "alo": 25,
+          "alo": 27,
           "gymreapers": 108,
           "inzer": 1,
           "schiek": 4,
@@ -1256,7 +1257,7 @@
       },
       {
         "month": "2026-12",
-        "total": 565,
+        "total": 572,
         "by_brand": {
           "venum": 31,
           "alo": 97,
@@ -1267,9 +1268,10 @@
           "gymshark": 286,
           "on_running": 41,
           "schiek": 1,
-          "goruck": 78,
+          "goruck": 84,
           "optimum_nutrition": 1,
-          "ghost": 3
+          "ghost": 3,
+          "everlast": 1
         }
       }
     ]
