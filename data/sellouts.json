@@ -1,22 +1,6 @@
 {
   "sellouts": [
     {
-      "product_id": "outdoor_voices:w-gemini-3-short-joggy-green",
-      "title": "Gemini 3\" Short",
-      "product_type": "Shorts",
-      "detected_at": "2026-09-07T20:52:18.780497",
-      "days_since_launch": 424,
-      "is_fast_sellout": false
-    },
-    {
-      "product_id": "outdoor_voices:w-zephyr-pant-toasty",
-      "title": "Zephyr 26\" Pant",
-      "product_type": "Pants",
-      "detected_at": "2026-09-08T02:13:09.718364",
-      "days_since_launch": 539,
-      "is_fast_sellout": false
-    },
-    {
       "product_id": "outdoor_voices:ov-rec-ankle-sock-jasmine",
       "title": "OV Rec Ankle Sock",
       "product_type": "Socks",
@@ -1389,21 +1373,33 @@
       "detected_at": "2026-12-03T14:48:57.137125",
       "days_since_launch": 526,
       "is_fast_sellout": false
+    },
+    {
+      "product_id": "outdoor_voices:w-rectrek-cargo-pant-mint-dust",
+      "title": "RecTrek Cargo Pant",
+      "product_type": "Pants",
+      "detected_at": "2026-12-06T21:51:55.528469",
+      "days_since_launch": 83,
+      "is_fast_sellout": false
+    },
+    {
+      "product_id": "outdoor_voices:ov-club-ankle-sock-mellow",
+      "title": "OV Club Ankle Sock",
+      "product_type": "Socks",
+      "detected_at": "2026-12-06T21:51:55.528585",
+      "days_since_launch": 529,
+      "is_fast_sellout": false
+    },
+    {
+      "product_id": "outdoor_voices:m-everyday-classic-longsleeve-black",
+      "title": "Everyday Classic Longsleeve",
+      "product_type": "Longsleeve",
+      "detected_at": "2026-12-07T03:15:01.309282",
+      "days_since_launch": 629,
+      "is_fast_sellout": false
     }
   ],
   "restocks": [
-    {
-      "product_id": "outdoor_voices:m-waffle-longsleeve-balsam",
-      "title": "Waffle Longsleeve",
-      "product_type": "Longsleeve",
-      "detected_at": "2026-09-07T10:20:42.571059"
-    },
-    {
-      "product_id": "outdoor_voices:w-cloudknit-wide-leg-pant-orchid",
-      "title": "CloudKnit Wide Leg Pant",
-      "product_type": "Pants",
-      "detected_at": "2026-09-07T15:35:39.948187"
-    },
     {
       "product_id": "outdoor_voices:w-solar-bra-blue-dust",
       "title": "Solar Bra",
@@ -1607,6 +1603,12 @@
       "title": "OV Rec Ankle Sock",
       "product_type": "Socks",
       "detected_at": "2026-12-03T09:24:11.948680"
+    },
+    {
+      "product_id": "outdoor_voices:ov-club-ankle-sock-mellow",
+      "title": "OV Club Ankle Sock",
+      "product_type": "Socks",
+      "detected_at": "2026-12-06T16:34:00.552384"
     }
   ],
   "hot_products": []
