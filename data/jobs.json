@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 636,
-      "change_from_last": -32,
+      "total_jobs": 562,
+      "change_from_last": -74,
       "departments": {
         "finance": 7,
-        "other": 122,
-        "retail": 219,
-        "marketing": 4,
-        "design": 60,
+        "other": 120,
+        "retail": 179,
+        "marketing": 3,
+        "design": 59,
         "product": 7,
-        "engineering": 23,
-        "operations": 184,
+        "engineering": 22,
+        "operations": 155,
         "hr": 6,
         "executive": 4
       },
       "seniority": {
-        "manager": 124,
-        "mid": 34,
-        "junior": 328,
-        "lead": 102,
+        "manager": 123,
+        "mid": 33,
+        "junior": 259,
+        "lead": 99,
         "c-suite": 14,
         "intern": 4,
         "senior": 30
       },
       "locations": [
-        "Venice, California, United States",
-        "Calle XXII Marzo, Venice (50134)",
-        "Manchester, England, United Kingdom",
-        "Town Center Boca Raton, Boca Raton, FL (10090)",
-        "Remote",
-        "Orlando, Florida, United States",
-        "Toronto Eaton Centre, Toronto, ON (10040)",
-        "Cherry Creek Mall, Denver, CO (10028)",
-        "Waterside Shops, Naples, FL (10106)",
-        "Canoga Park, California, United States",
-        "Warehouse 2, Commerce, CA (WH2)",
-        "Brompton Road, London (50014)",
-        "Williamsburg, Brooklyn, NY (10006)",
-        "Manhattan Beach, California, United States",
+        "New York Metro Area",
         "St. Johns Town Center, Jacksonville, FL (10060)",
+        "Edina, Minnesota, United States",
+        "Koenigsallee, D\u00fcsseldorf (50112)",
+        "Beverly Hills, California, United States; San Ramon Office, San Ramon, CA (LO-SF)",
+        "Chadstone, Chadstone (50092)",
+        "New York, New York, United States",
         "Downtown Summerlin, Summerlin, NV (10130)",
-        "Market Mall, Calgary, AB (10070)",
-        "Merrick Park, Coral Gables, FL (10042)",
-        "Corte Madera, California, United States",
-        "West Palm Beach, Florida, United States"
+        "North East, Maryland, United States",
+        "Seaport Square, Boston, MA (10017)",
+        "Sydney ",
+        "McLean, Virginia, United States",
+        "Cologne, North Rhine-Westphalia, Germany",
+        "SoHo, New York, NY (10004)",
+        "Old Bond Street, London (50065)",
+        "Aspen, Aspen, CO (10020)",
+        "Multrees Walk, Edinburgh (50043)",
+        "Rue Gambetta, Saint-Tropez (50123)",
+        "Detroit, Michigan, United States",
+        "Brompton Road, London (50014)"
       ],
       "jobs": [
         {
@@ -118,16 +118,6 @@
           "posted_at": "2026-12-02T13:15:11-05:00",
           "category": "other",
           "seniority": "mid"
-        },
-        {
-          "id": "6255543004",
-          "title": "Assistant Manager of People Operations - Millenia",
-          "location": "Orlando, Florida, United States",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6255543004?gh_jid=6255543004",
-          "posted_at": "2026-12-02T13:15:11-05:00",
-          "category": "retail",
-          "seniority": "manager"
         },
         {
           "id": "6274242004",
@@ -548,15 +538,25 @@
           "posted_at": "2026-12-02T13:15:11-05:00",
           "category": "retail",
           "seniority": "manager"
+        },
+        {
+          "id": "5831128004",
+          "title": "Flagship Store Manager - Milan",
+          "location": "Milano, Milan, Italy",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/5831128004?gh_jid=5831128004",
+          "posted_at": "2026-12-02T13:15:11-05:00",
+          "category": "retail",
+          "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-08T05:30:08.037900"
+      "checked_at": "2026-12-09T05:30:07.575868"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
       "total_jobs": 1,
-      "change_from_last": -1,
+      "change_from_last": 0,
       "departments": {
         "marketing": 1
       },
@@ -578,7 +578,7 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-08T05:30:10.172178"
+      "checked_at": "2026-12-09T05:30:09.717920"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -637,7 +637,7 @@
       "name": "On Running",
       "platform": "greenhouse",
       "total_jobs": 115,
-      "change_from_last": -1,
+      "change_from_last": 0,
       "departments": {
         "retail": 94,
         "marketing": 8,
@@ -654,26 +654,26 @@
         "senior": 1
       },
       "locations": [
-        "Hong Kong",
-        "New York City",
-        "Nanjing",
-        "Wuhan",
-        "Southlake",
-        "Chengdu",
-        "Seoul",
-        "Tianjin",
-        "Chicago",
+        "Miami",
         "Washington D.C.",
+        "D\u00fcsseldorf",
         "Guangzhou",
         "Zurich",
-        "Mexico City",
-        "D\u00fcsseldorf",
-        "Aventura",
-        "Shenzhen",
+        "Tokyo",
         "Shanghai",
+        "Chengdu",
+        "Chicago",
+        "New York City",
+        "Mexico City",
+        "Brooklyn",
+        "Seoul",
+        "Nanjing",
+        "Macao",
+        "Hong Kong",
+        "Wuhan",
         "Beijing",
-        "Miami",
-        "Tokyo"
+        "Southlake",
+        "Aventura"
       ],
       "jobs": [
         {
@@ -1177,8 +1177,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-08T05:30:22.274801"
+      "checked_at": "2026-12-09T05:30:18.860816"
     }
   },
-  "generated_at": "2026-12-08T05:30:24.274955"
+  "generated_at": "2026-12-09T05:30:20.861008"
 }
