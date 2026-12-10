@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 562,
-      "change_from_last": -74,
+      "total_jobs": 463,
+      "change_from_last": -99,
       "departments": {
         "finance": 7,
-        "other": 120,
-        "retail": 179,
-        "marketing": 3,
-        "design": 59,
-        "product": 7,
-        "engineering": 22,
-        "operations": 155,
+        "other": 116,
+        "retail": 129,
+        "design": 60,
+        "marketing": 2,
+        "product": 6,
+        "engineering": 19,
+        "operations": 114,
         "hr": 6,
         "executive": 4
       },
       "seniority": {
-        "manager": 123,
-        "mid": 33,
-        "junior": 259,
-        "lead": 99,
-        "c-suite": 14,
+        "manager": 119,
+        "mid": 34,
+        "junior": 168,
+        "lead": 96,
+        "c-suite": 15,
         "intern": 4,
-        "senior": 30
+        "senior": 27
       },
       "locations": [
-        "New York Metro Area",
-        "St. Johns Town Center, Jacksonville, FL (10060)",
-        "Edina, Minnesota, United States",
-        "Koenigsallee, D\u00fcsseldorf (50112)",
-        "Beverly Hills, California, United States; San Ramon Office, San Ramon, CA (LO-SF)",
-        "Chadstone, Chadstone (50092)",
-        "New York, New York, United States",
-        "Downtown Summerlin, Summerlin, NV (10130)",
+        "Florence, Italy",
         "North East, Maryland, United States",
-        "Seaport Square, Boston, MA (10017)",
-        "Sydney ",
-        "McLean, Virginia, United States",
-        "Cologne, North Rhine-Westphalia, Germany",
-        "SoHo, New York, NY (10004)",
-        "Old Bond Street, London (50065)",
-        "Aspen, Aspen, CO (10020)",
-        "Multrees Walk, Edinburgh (50043)",
-        "Rue Gambetta, Saint-Tropez (50123)",
-        "Detroit, Michigan, United States",
-        "Brompton Road, London (50014)"
+        "Brickell City Centre, Miami, FL (10077)",
+        "Brookfield, Wisconsin, United States",
+        "Chicago, Illinois, United States",
+        "Walnut Creek, California, United States",
+        "Venice, California, United States",
+        "Shops at La Cantera, San Antonio, TX (10054)",
+        "Boulder, Colorado, United States",
+        "Lynnfield, Massachusetts, United States",
+        "Lee Gardens II, Wan Chai District (50100)",
+        "Fashion Place Mall, Murray, UT (10179)",
+        "Westfield London, London (50058)",
+        "Paris, Paris, France",
+        "Plaza at Frotenac, St. Louis, MO (10051)",
+        "Corte Madera, California, United States",
+        "Mississauga, Ontario, Canada",
+        "West Palm Beach, Florida, United States",
+        "Dorotheen Quartier, Stuttgart (50152)",
+        "White Plains, New York, United States"
       ],
       "jobs": [
         {
@@ -147,6 +147,16 @@
           "url": "https://boards.greenhouse.io/aloyoga/jobs/5556200004?gh_jid=5556200004",
           "posted_at": "2026-12-02T13:15:11-05:00",
           "category": "retail",
+          "seniority": "manager"
+        },
+        {
+          "id": "6285279004",
+          "title": "Assistant Store Manager (Operations & Visual) - Promenade 7, Gstaad",
+          "location": "Promenade 7, Gstaad (50153)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6285279004?gh_jid=6285279004",
+          "posted_at": "2026-12-09T15:39:50-05:00",
+          "category": "design",
           "seniority": "manager"
         },
         {
@@ -360,6 +370,16 @@
           "seniority": "mid"
         },
         {
+          "id": "6281135004",
+          "title": "Detection Engineer",
+          "location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon, California, United States",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6281135004?gh_jid=6281135004",
+          "posted_at": "2026-12-09T16:51:25-05:00",
+          "category": "engineering",
+          "seniority": "mid"
+        },
+        {
           "id": "6253636004",
           "title": "Development Lead, HRIS",
           "location": "Remote",
@@ -528,43 +548,26 @@
           "posted_at": "2026-12-02T13:15:11-05:00",
           "category": "other",
           "seniority": "manager"
-        },
-        {
-          "id": "6161094004",
-          "title": "Flagship Store Manager - Champs-Elys\u00e9es, Paris ",
-          "location": "Paris, Paris, France",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6161094004?gh_jid=6161094004",
-          "posted_at": "2026-12-02T13:15:11-05:00",
-          "category": "retail",
-          "seniority": "manager"
-        },
-        {
-          "id": "5831128004",
-          "title": "Flagship Store Manager - Milan",
-          "location": "Milano, Milan, Italy",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/5831128004?gh_jid=5831128004",
-          "posted_at": "2026-12-02T13:15:11-05:00",
-          "category": "retail",
-          "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-09T05:30:07.575868"
+      "checked_at": "2026-12-10T05:30:07.689276"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 1,
-      "change_from_last": 0,
+      "total_jobs": 2,
+      "change_from_last": 1,
       "departments": {
-        "marketing": 1
+        "marketing": 1,
+        "retail": 1
       },
       "seniority": {
-        "lead": 1
+        "lead": 1,
+        "manager": 1
       },
       "locations": [
-        "Solihull, England, United Kingdom"
+        "Solihull, England, United Kingdom",
+        "London, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -576,9 +579,19 @@
           "posted_at": "2026-12-06T15:50:54-05:00",
           "category": "marketing",
           "seniority": "lead"
+        },
+        {
+          "id": "5072855101",
+          "title": "Retail Department Manager",
+          "location": "London, England, United Kingdom",
+          "department": "",
+          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
+          "posted_at": "2026-12-09T06:44:02-05:00",
+          "category": "retail",
+          "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-09T05:30:09.717920"
+      "checked_at": "2026-12-10T05:30:09.865146"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -636,44 +649,44 @@
     "on_running": {
       "name": "On Running",
       "platform": "greenhouse",
-      "total_jobs": 115,
-      "change_from_last": 0,
+      "total_jobs": 113,
+      "change_from_last": -2,
       "departments": {
-        "retail": 94,
+        "retail": 93,
         "marketing": 8,
         "executive": 2,
-        "other": 6,
+        "other": 5,
         "product": 1,
         "engineering": 1,
         "design": 3
       },
       "seniority": {
-        "lead": 61,
+        "lead": 60,
         "c-suite": 2,
-        "mid": 51,
+        "mid": 50,
         "senior": 1
       },
       "locations": [
-        "Miami",
-        "Washington D.C.",
-        "D\u00fcsseldorf",
-        "Guangzhou",
-        "Zurich",
-        "Tokyo",
-        "Shanghai",
-        "Chengdu",
-        "Chicago",
-        "New York City",
-        "Mexico City",
-        "Brooklyn",
-        "Seoul",
-        "Nanjing",
-        "Macao",
-        "Hong Kong",
-        "Wuhan",
-        "Beijing",
         "Southlake",
-        "Aventura"
+        "Tianjin",
+        "Washington D.C.",
+        "Nanjing",
+        "Chicago",
+        "Shanghai",
+        "Beijing",
+        "Tokyo",
+        "New York City",
+        "Macao",
+        "Wuhan",
+        "Hong Kong",
+        "Guangzhou",
+        "Brooklyn",
+        "Aventura",
+        "Dallas",
+        "Chengdu",
+        "Shenzhen",
+        "Zurich",
+        "Seoul"
       ],
       "jobs": [
         {
@@ -957,21 +970,21 @@
           "seniority": "lead"
         },
         {
-          "id": "5310578",
-          "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
-          "location": "Shanghai",
-          "department": "",
-          "url": "https://boards.greenhouse.io/onrunning/jobs/5310578?gh_jid=5310578",
-          "posted_at": "2026-09-04T02:52:57-04:00",
-          "category": "retail",
-          "seniority": "lead"
-        },
-        {
           "id": "5959444",
           "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
           "location": "Shanghai",
           "department": "",
           "url": "https://boards.greenhouse.io/onrunning/jobs/5959444?gh_jid=5959444",
+          "posted_at": "2026-09-04T02:52:57-04:00",
+          "category": "retail",
+          "seniority": "lead"
+        },
+        {
+          "id": "5310578",
+          "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
+          "location": "Shanghai",
+          "department": "",
+          "url": "https://boards.greenhouse.io/onrunning/jobs/5310578?gh_jid=5310578",
           "posted_at": "2026-09-04T02:52:57-04:00",
           "category": "retail",
           "seniority": "lead"
@@ -1177,8 +1190,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-09T05:30:18.860816"
+      "checked_at": "2026-12-10T05:30:19.725796"
     }
   },
-  "generated_at": "2026-12-09T05:30:20.861008"
+  "generated_at": "2026-12-10T05:30:21.725947"
 }
