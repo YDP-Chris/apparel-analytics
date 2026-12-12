@@ -139,38 +139,40 @@
     "tenthousand": {
       "name": "Ten Thousand",
       "slug": "tenthousand",
-      "total": 192,
+      "total": 197,
       "categories": {
         "bottoms": 91,
-        "other": 18,
+        "other": 20,
         "tops": 50,
-        "outerwear": 23,
-        "accessories": 10
+        "outerwear": 24,
+        "accessories": 12
       },
       "subcategories": {
         "shorts": 55,
-        "other": 44,
+        "other": 46,
         "long_sleeve": 6,
         "tanks": 6,
         "pants": 21,
         "jackets": 8,
         "vests": 4,
-        "hoodies": 10,
+        "hoodies": 11,
         "joggers": 9,
         "tees": 16,
         "leggings": 4,
         "socks": 5,
         "sweatpants": 2,
-        "hats": 2
+        "hats": 4
       },
       "genders": {
-        "mens": 190,
+        "mens": 195,
         "womens": 2
       },
-      "colors": {},
-      "colorCoverage": 0,
-      "avgColorsPerStyle": 0,
-      "uniqueStyles": 0
+      "colors": {
+        "camo": 1
+      },
+      "colorCoverage": 0.5,
+      "avgColorsPerStyle": 1,
+      "uniqueStyles": 1
     },
     "lululemon": {
       "name": "Lululemon",
@@ -240,20 +242,20 @@
     "alo": {
       "name": "Alo Yoga",
       "slug": "alo",
-      "total": 5122,
+      "total": 5124,
       "categories": {
         "other": 877,
-        "bottoms": 1895,
+        "bottoms": 1896,
         "tops": 622,
-        "sports_bras": 366,
+        "sports_bras": 367,
         "accessories": 451,
         "outerwear": 726,
         "footwear": 46,
         "dresses": 139
       },
       "subcategories": {
-        "other": 1776,
-        "leggings": 393,
+        "other": 1777,
+        "leggings": 394,
         "tanks": 294,
         "shorts": 445,
         "hats": 158,
@@ -281,14 +283,14 @@
       },
       "genders": {
         "unisex": 3186,
-        "womens": 1621,
+        "womens": 1623,
         "mens": 315
       },
       "colors": {
         "navy": 206,
-        "black": 1109,
+        "black": 1110,
         "white": 969,
-        "gray": 533,
+        "gray": 534,
         "khaki": 140,
         "pink": 261,
         "blue": 265,
@@ -305,15 +307,15 @@
       },
       "colorCoverage": 88.4,
       "avgColorsPerStyle": 1.4,
-      "uniqueStyles": 3145
+      "uniqueStyles": 3147
     },
     "gymshark": {
       "name": "Gymshark",
       "slug": "gymshark",
-      "total": 14158,
+      "total": 14160,
       "categories": {
         "bottoms": 5375,
-        "tops": 4503,
+        "tops": 4505,
         "other": 969,
         "accessories": 744,
         "outerwear": 1385,
@@ -327,7 +329,7 @@
         "other": 4606,
         "long_sleeve": 800,
         "socks": 304,
-        "tanks": 1254,
+        "tanks": 1256,
         "joggers": 697,
         "hoodies": 719,
         "jackets": 348,
@@ -350,11 +352,11 @@
       },
       "genders": {
         "unisex": 6325,
-        "womens": 5007,
+        "womens": 5009,
         "mens": 2826
       },
       "colors": {
-        "green": 784,
+        "green": 786,
         "pink": 1326,
         "black": 3259,
         "white": 1027,
@@ -801,16 +803,16 @@
     "ghost": {
       "name": "ghost",
       "slug": "ghost",
-      "total": 596,
+      "total": 597,
       "categories": {
-        "other": 380,
+        "other": 381,
         "accessories": 72,
         "tops": 61,
         "bottoms": 9,
         "outerwear": 74
       },
       "subcategories": {
-        "other": 390,
+        "other": 391,
         "socks": 6,
         "tees": 61,
         "jackets": 12,
@@ -822,7 +824,7 @@
         "pullovers": 3
       },
       "genders": {
-        "unisex": 578,
+        "unisex": 579,
         "womens": 18
       },
       "colors": {
@@ -843,7 +845,7 @@
         "navy": 4,
         "heather": 1
       },
-      "colorCoverage": 36.6,
+      "colorCoverage": 36.5,
       "avgColorsPerStyle": 1.3,
       "uniqueStyles": 168
     },
@@ -1070,7 +1072,7 @@
     }
   },
   "totals": {
-    "products": 59308,
+    "products": 59318,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
@@ -1078,14 +1080,84 @@
   "recentLaunches": [
     {
       "date": "2026-12-11",
+      "brand": "Ten Thousand",
+      "brandSlug": "tenthousand",
+      "count": 5,
+      "products": [
+        {
+          "name": "boxy core hoodie",
+          "url": "https://www.tenthousand.cc/products/boxy-core-hoodie",
+          "category": "outerwear",
+          "gender": "mens"
+        },
+        {
+          "name": "5 6 panel snapback",
+          "url": "https://www.tenthousand.cc/products/5-6-panel-snapback",
+          "category": "other",
+          "gender": "mens"
+        },
+        {
+          "name": "5 panel hat",
+          "url": "https://www.tenthousand.cc/products/5-panel-hat",
+          "category": "accessories",
+          "gender": "mens"
+        },
+        {
+          "name": "patch 5 panel hat",
+          "url": "https://www.tenthousand.cc/products/camo-patch-5-panel-hat",
+          "category": "accessories",
+          "gender": "mens"
+        },
+        {
+          "name": "nylone snapback",
+          "url": "https://www.tenthousand.cc/products/nylone-snapback",
+          "category": "other",
+          "gender": "mens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "brand": "Alo Yoga",
       "brandSlug": "alo",
-      "count": 1,
+      "count": 3,
       "products": [
         {
           "name": "high waist 7 8 run it back legging",
           "url": "https://www.aloyoga.com/products/w51328r-high-waist-7-8-run-it-back-legging-black",
           "category": "bottoms",
+          "gender": "womens"
+        },
+        {
+          "name": "alosoft high waist 7 8 highlight legging dark",
+          "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-dark-heather-grey",
+          "category": "bottoms",
+          "gender": "womens"
+        },
+        {
+          "name": "seamless ribbed bra",
+          "url": "https://www.aloyoga.com/products/w9365r-seamless-ribbed-bra-black",
+          "category": "sports_bras",
+          "gender": "womens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "brand": "Gymshark",
+      "brandSlug": "gymshark",
+      "count": 2,
+      "products": [
+        {
+          "name": "gymshark everyday seamless tank with shelf sleeveless tops",
+          "url": "https://www.gymshark.com/products/gymshark-everyday-seamless-tank-with-shelf-sleeveless-tops-green-aw25",
+          "category": "tops",
+          "gender": "womens"
+        },
+        {
+          "name": "gymshark everyday seamless tank with shelf sleeveless tops",
+          "url": "https://www.gymshark.com/es-US/products/gymshark-everyday-seamless-tank-with-shelf-sleeveless-tops-green-aw25",
+          "category": "tops",
           "gender": "womens"
         }
       ]
@@ -1099,6 +1171,20 @@
         {
           "name": "standard 100 whey protein powder doublepack",
           "url": "https://www.optimumnutrition.com/ko-kr/products/gold-standard-100-whey-protein-powder_doublepack",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "brand": "ghost",
+      "brandSlug": "ghost",
+      "count": 1,
+      "products": [
+        {
+          "name": "ghost thermos athletics",
+          "url": "https://www.ghostlifestyle.com/products/ghost-thermos-athletics",
           "category": "other",
           "gender": "unisex"
         }
@@ -8351,7 +8437,8 @@
       "2026-11-03": 1,
       "2026-11-20": 1,
       "2026-11-24": 5,
-      "2026-12-02": 1
+      "2026-12-02": 1,
+      "2026-12-11": 5
     },
     "lululemon": {
       "2026-02-03": 2379,
@@ -8551,7 +8638,7 @@
       "2026-12-03": 1,
       "2026-12-04": 1,
       "2026-12-10": 20,
-      "2026-12-11": 1
+      "2026-12-11": 3
     },
     "gymshark": {
       "2026-02-03": 3581,
@@ -8749,7 +8836,8 @@
       "2026-12-07": 4,
       "2026-12-08": 30,
       "2026-12-09": 12,
-      "2026-12-10": 4
+      "2026-12-10": 4,
+      "2026-12-11": 2
     },
     "on_running": {
       "2026-02-05": 3508,
@@ -9014,7 +9102,8 @@
       "2026-12-07": 1,
       "2026-12-08": 2,
       "2026-12-09": 11,
-      "2026-12-10": 2
+      "2026-12-10": 2,
+      "2026-12-11": 1
     },
     "bucked_up": {},
     "hayabusa": {
@@ -9118,7 +9207,7 @@
       "outdoor_voices": 352,
       "tenthousand": 91,
       "lululemon": 1732,
-      "alo": 1895,
+      "alo": 1896,
       "gymshark": 5375,
       "on_running": 1833,
       "gymreapers": 246,
@@ -9139,7 +9228,7 @@
       "tenthousand": 50,
       "lululemon": 835,
       "alo": 622,
-      "gymshark": 4503,
+      "gymshark": 4505,
       "on_running": 745,
       "gymreapers": 318,
       "sbd": 173,
@@ -9156,7 +9245,7 @@
     "outerwear": {
       "vuori": 818,
       "outdoor_voices": 67,
-      "tenthousand": 23,
+      "tenthousand": 24,
       "lululemon": 680,
       "alo": 726,
       "gymshark": 1385,
@@ -9176,7 +9265,7 @@
     "other": {
       "vuori": 832,
       "outdoor_voices": 77,
-      "tenthousand": 18,
+      "tenthousand": 20,
       "lululemon": 917,
       "alo": 877,
       "gymshark": 969,
@@ -9189,7 +9278,7 @@
       "asrv": 359,
       "goruck": 2118,
       "optimum_nutrition": 1722,
-      "ghost": 380,
+      "ghost": 381,
       "hayabusa": 91,
       "venum": 969,
       "everlast": 116,
@@ -9199,7 +9288,7 @@
       "vuori": 190,
       "outdoor_voices": 46,
       "lululemon": 186,
-      "alo": 366,
+      "alo": 367,
       "gymshark": 1170,
       "on_running": 212,
       "gymreapers": 78,
@@ -9227,7 +9316,7 @@
     "accessories": {
       "vuori": 321,
       "outdoor_voices": 49,
-      "tenthousand": 10,
+      "tenthousand": 12,
       "lululemon": 627,
       "alo": 451,
       "gymshark": 744,
@@ -9296,7 +9385,7 @@
       "tenthousand": 6,
       "lululemon": 290,
       "alo": 294,
-      "gymshark": 1254,
+      "gymshark": 1256,
       "on_running": 335,
       "gymreapers": 67,
       "sbd": 24,
@@ -9327,7 +9416,7 @@
       "outdoor_voices": 26,
       "tenthousand": 4,
       "lululemon": 207,
-      "alo": 393,
+      "alo": 394,
       "gymshark": 1558,
       "on_running": 452,
       "gymreapers": 49,
@@ -9343,9 +9432,9 @@
     "other": {
       "vuori": 1698,
       "outdoor_voices": 203,
-      "tenthousand": 44,
+      "tenthousand": 46,
       "lululemon": 1593,
-      "alo": 1776,
+      "alo": 1777,
       "gymshark": 4606,
       "on_running": 3679,
       "gymreapers": 627,
@@ -9356,7 +9445,7 @@
       "asrv": 477,
       "goruck": 2400,
       "optimum_nutrition": 1722,
-      "ghost": 390,
+      "ghost": 391,
       "hayabusa": 192,
       "venum": 1759,
       "everlast": 214,
@@ -9446,7 +9535,7 @@
     "hoodies": {
       "vuori": 311,
       "outdoor_voices": 14,
-      "tenthousand": 10,
+      "tenthousand": 11,
       "lululemon": 139,
       "alo": 238,
       "gymshark": 719,
@@ -9466,7 +9555,7 @@
     "hats": {
       "vuori": 150,
       "outdoor_voices": 13,
-      "tenthousand": 2,
+      "tenthousand": 4,
       "lululemon": 139,
       "alo": 158,
       "gymshark": 134,
@@ -9658,7 +9747,7 @@
     "gray": {
       "vuori": 695,
       "outdoor_voices": 37,
-      "alo": 533,
+      "alo": 534,
       "gymshark": 1546,
       "on_running": 356,
       "gymreapers": 91,
@@ -9690,7 +9779,7 @@
     "black": {
       "vuori": 1034,
       "outdoor_voices": 112,
-      "alo": 1109,
+      "alo": 1110,
       "gymshark": 3259,
       "on_running": 1688,
       "gymreapers": 148,
@@ -9779,7 +9868,7 @@
       "outdoor_voices": 64,
       "lululemon": 4,
       "alo": 340,
-      "gymshark": 784,
+      "gymshark": 786,
       "on_running": 301,
       "gymreapers": 116,
       "sbd": 6,
@@ -9906,6 +9995,7 @@
     },
     "camo": {
       "vuori": 8,
+      "tenthousand": 1,
       "alo": 1,
       "on_running": 6,
       "gymreapers": 36,
@@ -9953,7 +10043,7 @@
       "tops": 12.1,
       "outerwear": 14.2,
       "dresses": 2.7,
-      "sports_bras": 7.1,
+      "sports_bras": 7.2,
       "accessories": 8.8,
       "other": 17.1
     },
@@ -10089,13 +10179,13 @@
     },
     {
       "brand": "Ten Thousand",
-      "bottoms": 47.4,
-      "tops": 26,
-      "outerwear": 12,
+      "bottoms": 46.2,
+      "tops": 25.4,
+      "outerwear": 12.2,
       "dresses": 0,
       "sports_bras": 0,
-      "accessories": 5.2,
-      "other": 9.4
+      "accessories": 6.1,
+      "other": 10.2
     },
     {
       "brand": "schiek",
@@ -10136,7 +10226,7 @@
       "gray": 10.9,
       "navy": 0.6,
       "blue": 16.6,
-      "green": 5.5,
+      "green": 5.6,
       "khaki": 0,
       "brown": 8.9,
       "purple": 5.9,
@@ -10433,7 +10523,7 @@
       "orange": 0,
       "red": 0,
       "yellow": 0,
-      "other": 0
+      "other": 0.5
     },
     {
       "brand": "schiek",
@@ -10535,7 +10625,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,661 competitor products tracked. Vuori's 5,647 = 10% share of tracked catalog."
+      "text": "Market context: 53,671 competitor products tracked. Vuori's 5,647 = 10% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -10543,7 +10633,7 @@
       {
         "metric": "Color Depth",
         "value": "1.4 colors/style",
-        "comparison": "+0.0 vs industry avg"
+        "comparison": "+0.1 vs industry avg"
       },
       {
         "metric": "Gender Balance",
@@ -10643,7 +10733,7 @@
       {
         "category": "Leggings",
         "vuori": 253,
-        "competitor": 393,
+        "competitor": 394,
         "winner": "competitor"
       },
       {
@@ -10679,10 +10769,10 @@
       {
         "category": "Women's Products",
         "vuori": 2673,
-        "competitor": 1621,
+        "competitor": 1623,
         "winner": "vuori"
       }
     ]
   },
-  "generated_at": "2026-12-11T14:15:09.061Z"
+  "generated_at": "2026-12-12T14:15:11.203Z"
 }
