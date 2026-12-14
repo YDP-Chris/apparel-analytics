@@ -4,7 +4,7 @@
       "name": "Alo Yoga",
       "platform": "greenhouse",
       "total_jobs": 434,
-      "change_from_last": -1,
+      "change_from_last": 0,
       "departments": {
         "finance": 7,
         "other": 112,
@@ -27,26 +27,26 @@
         "senior": 28
       },
       "locations": [
-        "Las Vegas, Nevada, United States",
-        "Seoul, Seoul, South Korea",
-        "Brea, California, United States",
-        "Detroit, Michigan, United States",
-        "Newtown Lane, East Hampton, NY (10215)",
-        "Calle XXII Marzo, Venice (50134)",
-        "Wolvenstraat 9 Streets, Amsterdam (50069)",
+        "Rue Faubourg Saint Honore, Paris (50132)",
+        "Fashion Place Mall, Murray, UT (10179)",
+        "Promenade 7, Gstaad (50153)",
+        "Los Angeles Metro Area",
+        "Tucson, Arizona, United States",
+        "Kierland Commons, Scottsdale, AZ (10024)",
+        "Chicago, Illinois, United States",
+        "Koenigsallee, D\u00fcsseldorf (50112)",
+        "North Hills, Raleigh, NC (10100)",
+        "Columbus, Ohio, United States",
         "Cherry Hill, New Jersey, United States",
-        "Maximillianstrasse, Munich (50110)",
-        "Walnut Creek, California, United States",
-        "The Domain, Austin, TX (10038)",
-        "Leeds, England, United Kingdom",
-        "Gilbert, Arizona, United States",
-        "Garden State Plaza, Paramus, NJ (10044)",
-        "Dublin, Dublin, Ireland",
-        "Texas Distribution Center, Fort Worth, TX (WH-TX)",
-        "Rue Gambetta, Saint-Tropez (50123)",
-        "London, England, United Kingdom",
-        "Somerset Collection, Troy, MI (10072)",
-        "Beverly Hills LAND, Beverly Hills, CA (HQ-L)"
+        "Thousand Oaks, California, United States",
+        "Calle XXII Marzo, Venice (50134)",
+        "Mall at Short Hills, Millburn, NJ (10043)",
+        "Hamburg, Hamburg, Germany",
+        "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
+        "White Plains, New York, United States",
+        "Williamsburg, Brooklyn, NY (10006)",
+        "Old Orchard, Skokie, IL (10016)",
+        "Newtown Lane, East Hampton, NY (10215)"
       ],
       "jobs": [
         {
@@ -550,7 +550,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-13T05:30:07.881090"
+      "checked_at": "2026-12-14T05:30:06.883593"
     },
     "gymshark": {
       "name": "Gymshark",
@@ -566,8 +566,8 @@
         "manager": 1
       },
       "locations": [
-        "London, England, United Kingdom",
-        "New York"
+        "New York",
+        "London, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -591,7 +591,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-13T05:30:10.018743"
+      "checked_at": "2026-12-14T05:30:09.010446"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -649,8 +649,8 @@
     "on_running": {
       "name": "On Running",
       "platform": "greenhouse",
-      "total_jobs": 101,
-      "change_from_last": 0,
+      "total_jobs": 100,
+      "change_from_last": -1,
       "departments": {
         "retail": 81,
         "marketing": 8,
@@ -658,28 +658,28 @@
         "other": 5,
         "product": 1,
         "engineering": 1,
-        "design": 3
+        "design": 2
       },
       "seniority": {
-        "lead": 59,
+        "lead": 58,
         "c-suite": 2,
         "mid": 39,
         "senior": 1
       },
       "locations": [
-        "Shanghai",
-        "Shenzhen",
         "Wuhan",
-        "Tokyo",
-        "Guangzhou",
-        "New York City",
-        "Nanjing",
-        "Tianjin",
-        "Seoul",
-        "Chengdu",
         "Hong Kong",
-        "Beijing",
+        "Shanghai",
         "Macao",
+        "New York City",
+        "Seoul",
+        "Nanjing",
+        "Guangzhou",
+        "Chengdu",
+        "Tianjin",
+        "Beijing",
+        "Shenzhen",
+        "Tokyo",
         "Zurich"
       ],
       "jobs": [
@@ -814,16 +814,6 @@
           "seniority": "lead"
         },
         {
-          "id": "7742550",
-          "title": "Lead - Footwear Material Designer",
-          "location": "Zurich",
-          "department": "",
-          "url": "https://boards.greenhouse.io/onrunning/jobs/7742550?gh_jid=7742550",
-          "posted_at": "2026-09-04T02:52:57-04:00",
-          "category": "design",
-          "seniority": "lead"
-        },
-        {
           "id": "6017601",
           "title": "Lead Store Advisor\uff08Florence CHE\uff09",
           "location": "Chengdu",
@@ -954,21 +944,21 @@
           "seniority": "lead"
         },
         {
-          "id": "5959444",
-          "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
-          "location": "Shanghai",
-          "department": "",
-          "url": "https://boards.greenhouse.io/onrunning/jobs/5959444?gh_jid=5959444",
-          "posted_at": "2026-09-04T02:52:57-04:00",
-          "category": "retail",
-          "seniority": "lead"
-        },
-        {
           "id": "5310578",
           "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
           "location": "Shanghai",
           "department": "",
           "url": "https://boards.greenhouse.io/onrunning/jobs/5310578?gh_jid=5310578",
+          "posted_at": "2026-09-04T02:52:57-04:00",
+          "category": "retail",
+          "seniority": "lead"
+        },
+        {
+          "id": "5959444",
+          "title": "Retail - Lead Store Advisor\uff08Bicester\uff09",
+          "location": "Shanghai",
+          "department": "",
+          "url": "https://boards.greenhouse.io/onrunning/jobs/5959444?gh_jid=5959444",
           "posted_at": "2026-09-04T02:52:57-04:00",
           "category": "retail",
           "seniority": "lead"
@@ -1182,10 +1172,20 @@
           "posted_at": "2026-09-04T02:52:57-04:00",
           "category": "retail",
           "seniority": "lead"
+        },
+        {
+          "id": "6977107",
+          "title": "Retail - Lead Store Advisor(Qiantan TaikooLi Shanghai) ",
+          "location": "Shanghai",
+          "department": "",
+          "url": "https://boards.greenhouse.io/onrunning/jobs/6977107?gh_jid=6977107",
+          "posted_at": "2026-09-04T02:52:57-04:00",
+          "category": "retail",
+          "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-13T05:30:19.115357"
+      "checked_at": "2026-12-14T05:30:18.776406"
     }
   },
-  "generated_at": "2026-12-13T05:30:21.115559"
+  "generated_at": "2026-12-14T05:30:20.776562"
 }
