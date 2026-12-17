@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 428,
-      "change_from_last": -5,
+      "total_jobs": 430,
+      "change_from_last": 2,
       "departments": {
         "finance": 7,
-        "other": 115,
-        "retail": 114,
-        "design": 61,
+        "other": 116,
+        "retail": 113,
+        "design": 63,
         "marketing": 2,
         "product": 6,
-        "engineering": 19,
-        "operations": 95,
+        "engineering": 20,
+        "operations": 94,
         "hr": 6,
         "executive": 3
       },
       "seniority": {
         "manager": 119,
-        "mid": 33,
-        "junior": 135,
-        "lead": 95,
+        "mid": 34,
+        "junior": 132,
+        "lead": 99,
         "c-suite": 14,
         "intern": 4,
         "senior": 28
       },
       "locations": [
         "Chadstone, Chadstone (50092)",
-        "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon, California, United States",
-        "Aspen, Aspen, CO (10020)",
-        "Brompton Road, London (50014)",
-        "Market Mall, Calgary, AB (10070)",
-        "Memphis Distribution Center, Southaven, MS (DC-MS)",
-        "Ashburn, Virginia, United States",
-        "Bloomington, Minnesota, United States",
+        "North Hills, Raleigh, NC (10100)",
+        "Dallas Galleria, Dallas, TX (10154)",
         "Macau",
-        "San Ramon Office, San Ramon, CA (LO-SF)",
-        "San Ramon, California, United States",
-        "White Plains, New York, United States",
-        "Birmingham, Alabama, United States",
-        "West Palm Beach, Florida, United States",
-        "New York Metro Area",
-        "Cherry Hill, New Jersey, United States",
-        "Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center)",
-        "Williamsburg, Brooklyn, NY (10006)",
-        "Seaport Square, Boston, MA (10017)",
-        "Kenwood Towne Centre, Cincinnati, OH (10082)"
+        "The Domain, Austin, TX (10038)",
+        "Bloomington, Minnesota, United States",
+        "Detroit, Michigan, United States",
+        "Milwaukee Ave, Chicago, IL (10199)",
+        "Rue Faubourg Saint Honore, Paris (50132)",
+        "Georgetown, Washington, DC (10029)",
+        "Remote",
+        "North East, Maryland, United States",
+        "Berkeley, California, United States",
+        "North Park Center, Dallas, TX (10019)",
+        "Paris, Paris, France",
+        "Fashion Mall at Keystone, Indianapolis, IN (10059)",
+        "Koebmagergade, Copenhagen (50140)",
+        "Columbus Ave, New York, NY (10188)",
+        "Hong Kong",
+        "Tucson, Arizona, United States"
       ],
       "jobs": [
         {
@@ -400,6 +400,16 @@
           "seniority": "lead"
         },
         {
+          "id": "6279325004",
+          "title": "DevSecOps Engineer",
+          "location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6279325004?gh_jid=6279325004",
+          "posted_at": "2026-12-16T15:21:08-05:00",
+          "category": "engineering",
+          "seniority": "mid"
+        },
+        {
           "id": "5745395004",
           "title": "Director, Asset Protection & Safety - International",
           "location": "London, England, United Kingdom",
@@ -500,6 +510,16 @@
           "seniority": "mid"
         },
         {
+          "id": "6296546004",
+          "title": "Engagement Manager- North East, MD",
+          "location": "North East, Maryland, United States",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6296546004?gh_jid=6296546004",
+          "posted_at": "2026-12-16T18:17:10-05:00",
+          "category": "other",
+          "seniority": "manager"
+        },
+        {
           "id": "5779064004",
           "title": "Engineering Manager, Performance Engineering",
           "location": "San Ramon, California, United States",
@@ -528,48 +548,28 @@
           "posted_at": "2026-12-10T18:04:04-05:00",
           "category": "other",
           "seniority": "manager"
-        },
-        {
-          "id": "6274034004",
-          "title": "Facilities Supervisor, DC",
-          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6274034004?gh_jid=6274034004",
-          "posted_at": "2026-12-10T18:04:04-05:00",
-          "category": "other",
-          "seniority": "mid"
-        },
-        {
-          "id": "6146472004",
-          "title": "Flagship Sales & Service Manager - Regent Street",
-          "location": "London, England, United Kingdom",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6146472004?gh_jid=6146472004",
-          "posted_at": "2026-12-10T18:04:04-05:00",
-          "category": "other",
-          "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-16T05:30:07.875745"
+      "checked_at": "2026-12-17T05:30:07.397563"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 3,
-      "change_from_last": 0,
+      "total_jobs": 4,
+      "change_from_last": 1,
       "departments": {
         "marketing": 2,
-        "retail": 1
+        "retail": 2
       },
       "seniority": {
         "junior": 1,
-        "lead": 1,
+        "lead": 2,
         "manager": 1
       },
       "locations": [
-        "London, England, United Kingdom",
+        "New York, New York, United States",
         "Solihull, England, United Kingdom",
-        "New York, New York, United States"
+        "London, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -581,6 +581,16 @@
           "posted_at": "2026-12-14T10:23:57-05:00",
           "category": "marketing",
           "seniority": "junior"
+        },
+        {
+          "id": "5042226101",
+          "title": "Floor Lead - Retail Operations",
+          "location": "New York, New York, United States",
+          "department": "",
+          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
+          "posted_at": "2026-12-16T13:31:37-05:00",
+          "category": "retail",
+          "seniority": "lead"
         },
         {
           "id": "5044086101",
@@ -603,7 +613,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-16T05:30:10.003992"
+      "checked_at": "2026-12-17T05:30:09.529494"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -662,7 +672,7 @@
       "name": "On Running",
       "platform": "greenhouse",
       "total_jobs": 92,
-      "change_from_last": -8,
+      "change_from_last": 0,
       "departments": {
         "retail": 78,
         "executive": 2,
@@ -679,19 +689,19 @@
         "senior": 1
       },
       "locations": [
+        "Macao",
+        "Beijing",
         "Wuhan",
         "Guangzhou",
+        "New York City",
         "Shanghai",
-        "Zurich",
+        "Tianjin",
+        "Nanjing",
+        "Shenzhen",
         "Hong Kong",
-        "Beijing",
         "Chengdu",
         "Tokyo",
-        "Nanjing",
-        "New York City",
-        "Shenzhen",
-        "Tianjin",
-        "Macao"
+        "Zurich"
       ],
       "jobs": [
         {
@@ -1195,8 +1205,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-16T05:30:19.038880"
+      "checked_at": "2026-12-17T05:30:18.726945"
     }
   },
-  "generated_at": "2026-12-16T05:30:21.039052"
+  "generated_at": "2026-12-17T05:30:20.727108"
 }

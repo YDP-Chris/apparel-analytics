@@ -906,10 +906,10 @@
     "venum": {
       "name": "venum",
       "slug": "venum",
-      "total": 2953,
+      "total": 2954,
       "categories": {
         "accessories": 553,
-        "other": 971,
+        "other": 972,
         "tops": 288,
         "bottoms": 740,
         "footwear": 44,
@@ -917,7 +917,7 @@
         "sports_bras": 34
       },
       "subcategories": {
-        "other": 1764,
+        "other": 1765,
         "shorts": 477,
         "training": 7,
         "bags": 90,
@@ -937,7 +937,7 @@
         "fleece": 10
       },
       "genders": {
-        "unisex": 2349,
+        "unisex": 2350,
         "womens": 246,
         "mens": 358
       },
@@ -958,7 +958,7 @@
         "navy": 24,
         "rust": 27
       },
-      "colorCoverage": 92.4,
+      "colorCoverage": 92.3,
       "avgColorsPerStyle": 1.3,
       "uniqueStyles": 1937
     },
@@ -1072,7 +1072,7 @@
     }
   },
   "totals": {
-    "products": 59416,
+    "products": 59417,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
@@ -1129,6 +1129,20 @@
           "url": "https://www.aloyoga.com/products/w51119r-airbrush-high-waist-7-8-bootcut-legging-white",
           "category": "bottoms",
           "gender": "womens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "brand": "venum",
+      "brandSlug": "venum",
+      "count": 1,
+      "products": [
+        {
+          "name": "venum lineup junior football",
+          "url": "https://www.venum.com/products/venum-lineup-junior-football",
+          "category": "other",
+          "gender": "unisex"
         }
       ]
     },
@@ -7830,7 +7844,8 @@
       "2026-12-03": 19,
       "2026-12-08": 8,
       "2026-12-10": 12,
-      "2026-12-15": 6
+      "2026-12-15": 6,
+      "2026-12-16": 1
     },
     "everlast": {
       "2026-08-30": 315,
@@ -7952,7 +7967,7 @@
       "optimum_nutrition": 1722,
       "ghost": 388,
       "hayabusa": 91,
-      "venum": 971,
+      "venum": 972,
       "everlast": 117,
       "dfyne": 337
     },
@@ -8119,7 +8134,7 @@
       "optimum_nutrition": 1722,
       "ghost": 398,
       "hayabusa": 192,
-      "venum": 1764,
+      "venum": 1765,
       "everlast": 215,
       "dfyne": 609
     },
@@ -8742,7 +8757,7 @@
     {
       "brand": "venum",
       "bottoms": 25.1,
-      "tops": 9.8,
+      "tops": 9.7,
       "outerwear": 10.9,
       "dresses": 0,
       "sports_bras": 1.2,
@@ -9297,7 +9312,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,766 competitor products tracked. Vuori's 5,650 = 10% share of tracked catalog."
+      "text": "Market context: 53,767 competitor products tracked. Vuori's 5,650 = 10% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -9446,5 +9461,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-16T14:15:10.961Z"
+  "generated_at": "2026-12-17T14:15:10.556Z"
 }
