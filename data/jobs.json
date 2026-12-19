@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 427,
-      "change_from_last": -3,
+      "total_jobs": 423,
+      "change_from_last": -4,
       "departments": {
         "finance": 7,
-        "other": 121,
-        "retail": 108,
+        "other": 122,
+        "retail": 106,
         "design": 63,
         "marketing": 3,
         "product": 6,
         "engineering": 20,
-        "operations": 90,
+        "operations": 87,
         "hr": 6,
         "executive": 3
       },
       "seniority": {
-        "manager": 121,
+        "manager": 120,
         "mid": 35,
-        "junior": 124,
+        "junior": 120,
         "lead": 101,
         "c-suite": 14,
         "intern": 4,
-        "senior": 28
+        "senior": 29
       },
       "locations": [
-        "Brickell City Centre, Miami, FL (10077)",
-        "Battersea Power Station, London (50079)",
-        "Calle XXII Marzo, Venice (50134)",
-        "Macau",
-        "Old Orchard, Skokie, IL (10016)",
-        "Columbus, Ohio, United States",
-        "New York Metro Area",
-        "Brompton Road, London (50014)",
-        "Memphis Distribution Center, Southaven, MS (DC-MS)",
-        "SoHo, New York, NY (10004)",
-        "Wolvenstraat 9 Streets, Amsterdam (50069)",
-        "Vail Village, Vail, CO (10167)",
+        "Dublin, Dublin, Ireland",
         "Louisville, Kentucky, United States",
-        "Austin House at Music, Austin, TX (10010)",
-        "Southpark Mall, Charlotte, NC (10032)",
-        "Oakridge Centre, Vancouver, BC (10080)",
-        "Garden State Plaza, Paramus, NJ (10044)",
-        "Amherst, New York, United States",
-        "Rockefeller Center, New York, NY (10022)",
-        "Cologne, North Rhine-Westphalia, Germany"
+        "Leeds, England, United Kingdom",
+        "Miami, Miami, FL (10013)",
+        "Hong Kong",
+        "Brickell City Centre, Miami, FL (10077)",
+        "Richmond, Virginia, United States",
+        "Los Angeles Metro Area",
+        "Multrees Walk, Edinburgh (50043)",
+        "San Diego, California, United States",
+        "Texas Distribution Center, Fort Worth, TX (WH-TX)",
+        "Commerce, California, United States",
+        "Venice, California, United States",
+        "Aventura, Florida, United States",
+        "Corte Madera, California, United States",
+        "Koenigsallee, D\u00fcsseldorf (50112)",
+        "Park City, Park City, UT (10192)",
+        "Vancouver, British Columbia, Canada",
+        "Macau",
+        "North East, Maryland, United States"
       ],
       "jobs": [
         {
@@ -360,16 +360,6 @@
           "seniority": "mid"
         },
         {
-          "id": "6241458004",
-          "title": "DC- Security Supervisor",
-          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6241458004?gh_jid=6241458004",
-          "posted_at": "2026-12-17T12:04:55-05:00",
-          "category": "other",
-          "seniority": "mid"
-        },
-        {
           "id": "6112595004",
           "title": "Designer, Sweaters",
           "location": "Beverly Hills, California, United States",
@@ -548,30 +538,42 @@
           "posted_at": "2026-12-10T18:04:04-05:00",
           "category": "engineering",
           "seniority": "manager"
+        },
+        {
+          "id": "6296559004",
+          "title": "Facilities Manager",
+          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6296559004?gh_jid=6296559004",
+          "posted_at": "2026-12-18T08:04:25-05:00",
+          "category": "other",
+          "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-18T05:30:07.568692"
+      "checked_at": "2026-12-19T05:30:07.498685"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 5,
+      "total_jobs": 6,
       "change_from_last": 1,
       "departments": {
         "marketing": 2,
         "operations": 1,
         "product": 1,
-        "retail": 1
+        "retail": 1,
+        "design": 1
       },
       "seniority": {
         "junior": 1,
         "lead": 2,
-        "manager": 2
+        "manager": 2,
+        "senior": 1
       },
       "locations": [
-        "Solihull, England, United Kingdom",
         "London, England, United Kingdom",
-        "New York, New York, United States"
+        "New York, New York, United States",
+        "Solihull, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -610,7 +612,7 @@
           "location": "New York, New York, United States",
           "department": "",
           "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4779989101",
-          "posted_at": "2026-12-17T12:35:16-05:00",
+          "posted_at": "2026-12-18T13:27:13-05:00",
           "category": "product",
           "seniority": "manager"
         },
@@ -623,9 +625,19 @@
           "posted_at": "2026-12-09T06:44:02-05:00",
           "category": "retail",
           "seniority": "manager"
+        },
+        {
+          "id": "5084304101",
+          "title": "Senior Spatial Designer ",
+          "location": "New York, New York, United States",
+          "department": "",
+          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5084304101",
+          "posted_at": "2026-12-18T11:37:05-05:00",
+          "category": "design",
+          "seniority": "senior"
         }
       ],
-      "checked_at": "2026-12-18T05:30:09.720394"
+      "checked_at": "2026-12-19T05:30:09.618400"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -701,19 +713,19 @@
         "senior": 1
       },
       "locations": [
-        "New York City",
-        "Shanghai",
-        "Beijing",
         "Nanjing",
-        "Zurich",
-        "Macao",
+        "Shanghai",
         "Shenzhen",
-        "Guangzhou",
-        "Hong Kong",
-        "Tianjin",
         "Wuhan",
+        "Chengdu",
+        "Tianjin",
+        "New York City",
+        "Macao",
+        "Hong Kong",
         "Tokyo",
-        "Chengdu"
+        "Guangzhou",
+        "Zurich",
+        "Beijing"
       ],
       "jobs": [
         {
@@ -1217,8 +1229,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-18T05:30:18.988280"
+      "checked_at": "2026-12-19T05:30:18.709761"
     }
   },
-  "generated_at": "2026-12-18T05:30:20.988421"
+  "generated_at": "2026-12-19T05:30:20.709910"
 }

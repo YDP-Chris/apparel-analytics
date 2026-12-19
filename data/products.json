@@ -139,11 +139,11 @@
     "tenthousand": {
       "name": "Ten Thousand",
       "slug": "tenthousand",
-      "total": 198,
+      "total": 200,
       "categories": {
         "bottoms": 91,
         "other": 20,
-        "tops": 51,
+        "tops": 53,
         "outerwear": 24,
         "accessories": 12
       },
@@ -157,14 +157,14 @@
         "vests": 4,
         "hoodies": 11,
         "joggers": 9,
-        "tees": 17,
+        "tees": 19,
         "leggings": 4,
         "socks": 5,
         "sweatpants": 2,
         "hats": 4
       },
       "genders": {
-        "mens": 196,
+        "mens": 198,
         "womens": 2
       },
       "colors": {
@@ -312,10 +312,10 @@
     "gymshark": {
       "name": "Gymshark",
       "slug": "gymshark",
-      "total": 14234,
+      "total": 14236,
       "categories": {
         "bottoms": 5409,
-        "tops": 4531,
+        "tops": 4533,
         "other": 971,
         "accessories": 744,
         "outerwear": 1391,
@@ -326,7 +326,7 @@
         "shorts": 2066,
         "leggings": 1564,
         "crop_tops": 230,
-        "other": 4624,
+        "other": 4626,
         "long_sleeve": 808,
         "socks": 304,
         "tanks": 1266,
@@ -351,14 +351,14 @@
         "quarter_zips": 4
       },
       "genders": {
-        "unisex": 6373,
+        "unisex": 6375,
         "womens": 5033,
         "mens": 2828
       },
       "colors": {
         "green": 788,
         "pink": 1328,
-        "black": 3281,
+        "black": 3283,
         "white": 1029,
         "navy": 92,
         "gray": 1550,
@@ -373,7 +373,7 @@
       },
       "colorCoverage": 93.7,
       "avgColorsPerStyle": 1.7,
-      "uniqueStyles": 3602
+      "uniqueStyles": 3603
     },
     "on_running": {
       "name": "On Running",
@@ -906,9 +906,9 @@
     "venum": {
       "name": "venum",
       "slug": "venum",
-      "total": 2978,
+      "total": 2979,
       "categories": {
-        "accessories": 557,
+        "accessories": 558,
         "other": 981,
         "tops": 289,
         "bottoms": 740,
@@ -917,7 +917,7 @@
         "sports_bras": 34
       },
       "subcategories": {
-        "other": 1778,
+        "other": 1779,
         "shorts": 477,
         "training": 7,
         "bags": 90,
@@ -937,7 +937,7 @@
         "fleece": 10
       },
       "genders": {
-        "unisex": 2373,
+        "unisex": 2374,
         "womens": 247,
         "mens": 358
       },
@@ -947,7 +947,7 @@
         "white": 504,
         "blue": 276,
         "gray": 233,
-        "yellow": 293,
+        "yellow": 294,
         "purple": 60,
         "camo": 32,
         "khaki": 102,
@@ -1072,17 +1072,31 @@
     }
   },
   "totals": {
-    "products": 59456,
+    "products": 59461,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
   },
   "recentLaunches": [
     {
+      "date": "2026-12-19",
+      "brand": "Ten Thousand",
+      "brandSlug": "tenthousand",
+      "count": 1,
+      "products": [
+        {
+          "name": "takeshi wada core tee",
+          "url": "https://www.tenthousand.cc/products/takeshi-wada-core-tee",
+          "category": "tops",
+          "gender": "mens"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "brand": "Gymshark",
       "brandSlug": "gymshark",
-      "count": 2,
+      "count": 4,
       "products": [
         {
           "name": "gymshark barbell pad equipment",
@@ -1095,6 +1109,18 @@
           "url": "https://www.gymshark.com/es-US/products/gymshark-barbell-pad-equipment-black-aw26",
           "category": "other",
           "gender": "unisex"
+        },
+        {
+          "name": "gymshark waffle oversized t shirt",
+          "url": "https://www.gymshark.com/products/gymshark-waffle-oversized-t-shirt-black-ss25",
+          "category": "tops",
+          "gender": "unisex"
+        },
+        {
+          "name": "gymshark waffle oversized t shirt",
+          "url": "https://www.gymshark.com/es-US/products/gymshark-waffle-oversized-t-shirt-black-ss25",
+          "category": "tops",
+          "gender": "unisex"
         }
       ]
     },
@@ -1102,13 +1128,33 @@
       "date": "2026-12-18",
       "brand": "Ten Thousand",
       "brandSlug": "tenthousand",
-      "count": 1,
+      "count": 2,
       "products": [
         {
           "name": "icon tee",
           "url": "https://www.tenthousand.cc/products/icon-tee",
           "category": "tops",
           "gender": "mens"
+        },
+        {
+          "name": "dj7l core tee",
+          "url": "https://www.tenthousand.cc/products/dj7l-core-tee",
+          "category": "tops",
+          "gender": "mens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "brand": "venum",
+      "brandSlug": "venum",
+      "count": 1,
+      "products": [
+        {
+          "name": "venum shield pro boxing gloves with laces black",
+          "url": "https://www.venum.com/products/venum-shield-pro-boxing-gloves-with-laces-black-gold",
+          "category": "accessories",
+          "gender": "unisex"
         }
       ]
     },
@@ -4745,818 +4791,6 @@
           "gender": "unisex"
         }
       ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "Gymshark",
-      "brandSlug": "gymshark",
-      "count": 208,
-      "products": [
-        {
-          "name": "gymshark distance seamless t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-distance-seamless-t-shirt-ss-tops-blue-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark distance seamless t shirt ss tops",
-          "url": "https://www.gymshark.com/es-US/products/gymshark-distance-seamless-t-shirt-ss-tops-blue-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital seamless 2 0 shorts vintage",
-          "url": "https://www.gymshark.com/products/gymshark-vital-seamless-2-0-shorts-vintage-pink-marl-ss24",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants tall pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-tall-pants-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-pants-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cropped sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cropped-sweatshirt-pullovers-brown-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants short pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-short-pants-brown-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-pants-brown-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants tall pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-tall-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cropped sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cropped-sweatshirt-pullovers-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants short pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-short-pants-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cinched full zip pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cinched-full-zip-pullovers-blue-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cinched full zip pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cinched-full-zip-pullovers-black-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-pants-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe full zip pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-full-zip-pullovers-purple-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants tall pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-tall-pants-brown-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants short pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-short-pants-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants tall pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-tall-pants-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cropped sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cropped-sweatshirt-pullovers-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cinched full zip pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cinched-full-zip-pullovers-brown-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg pants short pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-pants-short-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cropped sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cropped-sweatshirt-pullovers-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark straight leg pumper pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-straight-leg-pumper-pants-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark pumper pants pants aw26 a6a3r gb7r",
-          "url": "https://www.gymshark.com/products/gymshark-pumper-pants-pants-grey-aw26-a6a3r-gb7r",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark pumper pants pants aw26 a6a3r ndky",
-          "url": "https://www.gymshark.com/products/gymshark-pumper-pants-pants-brown-aw26-a6a3r-ndky",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark pumper pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-pumper-pants-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark everyday bowling bag bags",
-          "url": "https://www.gymshark.com/products/gymshark-everyday-bowling-bag-bags-black-aw26",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifting mesh 5 shorts shorts",
-          "url": "https://www.gymshark.com/products/gymshark-lifting-mesh-5-shorts-shorts-red-aw26",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark geo seamless iteration t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-geo-seamless-iteration-t-shirt-ss-tops-blue-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark cosy luxe hoodie pullovers aw26 a5b8t bb2j",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic wide leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-wide-leg-pants-pants-white-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-blue-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifestyle club graphic hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-lifestyle-club-graphic-hoodie-pullovers-black-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifestyle club graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-lifestyle-club-graphic-t-shirt-ss-tops-purple-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic wide leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-wide-leg-pants-pants-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic tank sleeveless tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-tank-sleeveless-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic baby tee ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-baby-tee-ss-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifestyle club graphic hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-lifestyle-club-graphic-hoodie-pullovers-purple-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-grey-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifestyle club graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-lifestyle-club-graphic-t-shirt-ss-tops-blue-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark clean rotation stripe short shorts",
-          "url": "https://www.gymshark.com/products/gymshark-clean-rotation-stripe-short-shorts-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-long-sleeve-t-shirt-ls-tops-black-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cuffed jogger pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg jogger pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-jogger-pants-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cuffed jogger pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark collegiate graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-collegiate-graphic-t-shirt-ss-tops-black-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe zip through hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-zip-through-hoodie-pullovers-grey-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-long-sleeve-t-shirt-ls-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cost luxe t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-cost-luxe-t-shirt-ss-tops-black-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark collegiate graphic sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-collegiate-graphic-sweatshirt-pullovers-black-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe cuffed jogger pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-grey-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark collegiate graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-collegiate-graphic-t-shirt-ss-tops-purple-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark collegiate graphic sweatshirt pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-collegiate-graphic-sweatshirt-pullovers-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic baby tee ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-baby-tee-ss-tops-purple-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark clean rotation lifting longline sweat short shorts",
-          "url": "https://www.gymshark.com/products/gymshark-clean-rotation-lifting-longline-sweat-short-shorts-black-aw26",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark lifestyle club graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-lifestyle-club-graphic-t-shirt-ss-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic wide leg pants pants",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-wide-leg-pants-pants-red-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic tank sleeveless tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-tank-sleeveless-tops-purple-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe zip through hoodie pullovers aw26 a5b8q bb2j",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-zip-through-hoodie-pullovers-black-aw26-a5b8q-bb2j",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark clean rotation lifting longline sweat short shorts",
-          "url": "https://www.gymshark.com/products/gymshark-clean-rotation-lifting-longline-sweat-short-shorts-grey-aw26",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark multi graphic pullover pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-pullover-pullovers-red-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic tank sleeveless tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-tank-sleeveless-tops-red-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark clean rotation stripe short shorts",
-          "url": "https://www.gymshark.com/products/gymshark-clean-rotation-stripe-short-shorts-purple-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark geo seamless iteration t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-geo-seamless-iteration-t-shirt-ss-tops-red-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark multi graphic pullover pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-pullover-pullovers-purple-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark the ones who show up graphic hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-the-ones-who-show-up-graphic-hoodie-pullovers-brown-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic baby tee ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-baby-tee-ss-tops-red-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark collegiate graphic t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-collegiate-graphic-t-shirt-ss-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cost luxe t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-cost-luxe-t-shirt-ss-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark geo seamless iteration t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-geo-seamless-iteration-t-shirt-ss-tops-grey-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark cosy luxe barrel leg jogger pants",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-barrel-leg-jogger-pants-grey-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic pullover pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-pullover-pullovers-white-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark cosy luxe long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-long-sleeve-t-shirt-ls-tops-blue-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark raglan 3 4 sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-raglan-3-4-sleeve-t-shirt-ls-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark raglan 3 4 sleeve t shirt ls tops aw26 a5c7i wfzj",
-          "url": "https://www.gymshark.com/products/gymshark-raglan-3-4-sleeve-t-shirt-ls-tops-white-aw26-a5c7i-wfzj",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark boxy long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-boxy-long-sleeve-t-shirt-ls-tops-white-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark boxy long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-boxy-long-sleeve-t-shirt-ls-tops-grey-aw26",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark multi graphic sports bra sports bras",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-sports-bra-sports-bras-red-aw26",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark multi graphic sports bra sports bras",
-          "url": "https://www.gymshark.com/products/gymshark-multi-graphic-sports-bra-sports-bras-white-aw26",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark jersey pumper pant pants",
-          "url": "https://www.gymshark.com/products/gymshark-jersey-pumper-pant-pants-blue-aw26",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark essentials duffle bag bags",
-          "url": "https://www.gymshark.com/products/gymshark-essentials-duffle-bag-bags-brown-aw26",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark tactical backpack bags",
-          "url": "https://www.gymshark.com/products/gymshark-tactical-backpack-bags-blue-aw26",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark mode travel tote bags",
-          "url": "https://www.gymshark.com/products/gymshark-mode-travel-tote-bags-brown-aw26",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark essentials tote bags",
-          "url": "https://www.gymshark.com/products/gymshark-essentials-tote-bags-brown-aw26",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark everyday holdall small bags",
-          "url": "https://www.gymshark.com/products/gymshark-everyday-holdall-small-bags-blue-aw26",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark midi frill socks 3pk socks",
-          "url": "https://www.gymshark.com/products/gymshark-midi-frill-socks-3pk-socks-blue-aw26",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark mode duffle bag bags",
-          "url": "https://www.gymshark.com/products/gymshark-mode-duffle-bag-bags-blue-aw26",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark lifting mesh 5 shorts shorts",
-          "url": "https://www.gymshark.com/products/gymshark-lifting-mesh-5-shorts-shorts-blue-aw26",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark lifting mesh 5 shorts shorts aw26 a4b7v gdl2",
-          "url": "https://www.gymshark.com/products/gymshark-lifting-mesh-5-shorts-shorts-grey-aw26-a4b7v-gdl2",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark shadow seamless t shirt ss tops",
-          "url": "https://www.gymshark.com/products/gymshark-shadow-seamless-t-shirt-ss-tops-teal-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark shadow seamless long sleeve t shirt ls tops",
-          "url": "https://www.gymshark.com/products/gymshark-shadow-seamless-long-sleeve-t-shirt-ls-tops-teal-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark lever lifting belt equipment",
-          "url": "https://www.gymshark.com/products/gymshark-lever-lifting-belt-equipment-black-aw26",
-          "category": "accessories",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark silicone lifting straps equipment",
-          "url": "https://www.gymshark.com/products/gymshark-silicone-lifting-straps-equipment-black-aw26",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark vital seamless 2 0 shorts shorts",
-          "url": "https://www.gymshark.com/products/gymshark-vital-seamless-2-0-shorts-shorts-green-aw26",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital sports bra sports bras",
-          "url": "https://www.gymshark.com/products/gymshark-vital-sports-bra-sports-bras-green-aw26",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital seamless tank with shelf sleeveless tops",
-          "url": "https://www.gymshark.com/products/gymshark-vital-seamless-tank-with-shelf-sleeveless-tops-green-aw26",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital seamless 2 0 leggings leggings",
-          "url": "https://www.gymshark.com/products/gymshark-vital-seamless-2-0-leggings-leggings-green-aw26",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital seamless tank with shelf sleeveless tops aw26 b4c6d kb0w",
-          "url": "https://www.gymshark.com/products/gymshark-vital-seamless-tank-with-shelf-sleeveless-tops-pink-aw26-b4c6d-kb0w",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark vital sports bra sports bras aw26 b5c7s kb0w",
-          "url": "https://www.gymshark.com/products/gymshark-vital-sports-bra-sports-bras-pink-aw26-b5c7s-kb0w",
-          "category": "sports_bras",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "venum",
-      "brandSlug": "venum",
-      "count": 19,
-      "products": [
-        {
-          "name": "contender dry tech",
-          "url": "https://www.venum.com/products/contender-dry-tech-black",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "contender long sleeve dry tech black",
-          "url": "https://www.venum.com/products/contender-long-sleeve-dry-tech-black-copper",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender men s long sleeve rashguard black",
-          "url": "https://www.venum.com/products/venum-contender-men-s-long-sleeve-rashguard-black-copper",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "venum contender men s long sleeve rashguard",
-          "url": "https://www.venum.com/products/venum-contender-men-s-long-sleeve-rashguard-green",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "venum contender men s short sleeve rashguard",
-          "url": "https://www.venum.com/products/venum-contender-men-s-short-sleeve-rashguard-green",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "venum contender men s fight shorts black",
-          "url": "https://www.venum.com/products/venum-contender-men-s-fight-shorts-black-copper",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "venum essential fleece straight joggers",
-          "url": "https://www.venum.com/products/venum-essential-fleece-straight-joggers-black",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender men s short sleeve rashguard black",
-          "url": "https://www.venum.com/products/venum-contender-men-s-short-sleeve-rashguard-black-copper",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "venum contender long training shorts",
-          "url": "https://www.venum.com/products/venum-contender-long-training-shorts-green",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender men s fight shorts",
-          "url": "https://www.venum.com/products/venum-contender-men-s-fight-shorts-green",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "venum contender long training shorts",
-          "url": "https://www.venum.com/products/venum-contender-long-training-shorts-black",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender long training shorts black",
-          "url": "https://www.venum.com/products/venum-contender-long-training-shorts-black-copper",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender training shorts short version",
-          "url": "https://www.venum.com/products/venum-contender-training-shorts-short-version-black",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender dry tech t shirt black",
-          "url": "https://www.venum.com/products/venum-contender-dry-tech-t-shirt-black-copper",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender training shorts short version",
-          "url": "https://www.venum.com/products/venum-contender-training-shorts-short-version-green",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender dry tech t shirt",
-          "url": "https://www.venum.com/products/venum-contender-dry-tech-t-shirt-green",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender long sleeve dry tech t shirt",
-          "url": "https://www.venum.com/products/venum-contender-long-sleeve-dry-tech-t-shirt-black",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender training shorts short version black",
-          "url": "https://www.venum.com/products/venum-contender-training-shorts-short-version-black-copper",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "venum contender long sleeve dry tech t shirt",
-          "url": "https://www.venum.com/products/venum-contender-long-sleeve-dry-tech-t-shirt-green",
-          "category": "tops",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "Vuori",
-      "brandSlug": "vuori",
-      "count": 2,
-      "products": [
-        {
-          "name": "modal sleep set",
-          "url": "https://vuoriclothing.com/products/womens-modal-sleep-set-bone",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "modal sleep set maraschino",
-          "url": "https://vuoriclothing.com/products/womens-modal-sleep-set-maraschino",
-          "category": "other",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "ghost",
-      "brandSlug": "ghost",
-      "count": 2,
-      "products": [
-        {
-          "name": "ghost sherpa blanket",
-          "url": "https://www.ghostlifestyle.com/products/ghost-sherpa-blanket",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ghost thermos",
-          "url": "https://www.ghostlifestyle.com/products/ghost-thermos",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "Alo Yoga",
-      "brandSlug": "alo",
-      "count": 1,
-      "products": [
-        {
-          "name": "airlift double trouble bra wild",
-          "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-wild-berry",
-          "category": "sports_bras",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "schiek",
-      "brandSlug": "schiek",
-      "count": 1,
-      "products": [
-        {
-          "name": "model t5008 dip belt",
-          "url": "https://schiek.com/products/model-t5008-dip-belt",
-          "category": "accessories",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "brand": "optimum_nutrition",
-      "brandSlug": "optimum_nutrition",
-      "count": 1,
-      "products": [
-        {
-          "name": "standard 100 whey protein powder irfu",
-          "url": "https://www.optimumnutrition.com/products/gold-standard-100-whey-protein-powder-irfu",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
     }
   ],
   "launchVelocity": {
@@ -5783,7 +5017,8 @@
       "2026-11-24": 5,
       "2026-12-02": 1,
       "2026-12-11": 5,
-      "2026-12-18": 1
+      "2026-12-18": 2,
+      "2026-12-19": 1
     },
     "lululemon": {
       "2026-02-03": 2379,
@@ -6188,7 +5423,7 @@
       "2026-12-14": 10,
       "2026-12-16": 2,
       "2026-12-17": 12,
-      "2026-12-18": 2
+      "2026-12-18": 4
     },
     "on_running": {
       "2026-02-05": 3508,
@@ -6517,7 +5752,8 @@
       "2026-12-10": 12,
       "2026-12-15": 6,
       "2026-12-16": 1,
-      "2026-12-17": 24
+      "2026-12-17": 24,
+      "2026-12-18": 1
     },
     "everlast": {
       "2026-08-30": 315,
@@ -6584,10 +5820,10 @@
     "tops": {
       "vuori": 871,
       "outdoor_voices": 87,
-      "tenthousand": 51,
+      "tenthousand": 53,
       "lululemon": 835,
       "alo": 622,
-      "gymshark": 4531,
+      "gymshark": 4533,
       "on_running": 745,
       "gymreapers": 318,
       "sbd": 173,
@@ -6689,7 +5925,7 @@
       "goruck": 247,
       "ghost": 72,
       "hayabusa": 94,
-      "venum": 557,
+      "venum": 558,
       "everlast": 120,
       "dfyne": 18
     },
@@ -6759,7 +5995,7 @@
     "tees": {
       "vuori": 306,
       "outdoor_voices": 16,
-      "tenthousand": 17,
+      "tenthousand": 19,
       "lululemon": 22,
       "alo": 56,
       "gymshark": 132,
@@ -6794,7 +6030,7 @@
       "tenthousand": 46,
       "lululemon": 1593,
       "alo": 1777,
-      "gymshark": 4624,
+      "gymshark": 4626,
       "on_running": 3679,
       "gymreapers": 627,
       "sbd": 269,
@@ -6806,7 +6042,7 @@
       "optimum_nutrition": 1722,
       "ghost": 398,
       "hayabusa": 192,
-      "venum": 1778,
+      "venum": 1779,
       "everlast": 215,
       "dfyne": 609
     },
@@ -7139,7 +6375,7 @@
       "vuori": 1036,
       "outdoor_voices": 112,
       "alo": 1110,
-      "gymshark": 3281,
+      "gymshark": 3283,
       "on_running": 1689,
       "gymreapers": 148,
       "sbd": 6,
@@ -7310,7 +6546,7 @@
       "optimum_nutrition": 496,
       "ghost": 13,
       "hayabusa": 3,
-      "venum": 293,
+      "venum": 294,
       "everlast": 2,
       "dfyne": 19
     },
@@ -7538,13 +6774,13 @@
     },
     {
       "brand": "Ten Thousand",
-      "bottoms": 46,
-      "tops": 25.8,
-      "outerwear": 12.1,
+      "bottoms": 45.5,
+      "tops": 26.5,
+      "outerwear": 12,
       "dresses": 0,
       "sports_bras": 0,
-      "accessories": 6.1,
-      "other": 10.1
+      "accessories": 6,
+      "other": 10
     },
     {
       "brand": "schiek",
@@ -7682,7 +6918,7 @@
     },
     {
       "brand": "venum",
-      "black": 21.3,
+      "black": 21.2,
       "white": 16.9,
       "gray": 7.8,
       "navy": 0.8,
@@ -7694,7 +6930,7 @@
       "pink": 1,
       "orange": 1.7,
       "red": 11.3,
-      "yellow": 9.8,
+      "yellow": 9.9,
       "other": 2
     },
     {
@@ -7984,7 +7220,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,806 competitor products tracked. Vuori's 5,650 = 10% share of tracked catalog."
+      "text": "Market context: 53,811 competitor products tracked. Vuori's 5,650 = 10% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -8133,5 +7369,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T14:15:10.425Z"
+  "generated_at": "2026-12-19T14:15:11.226Z"
 }
