@@ -242,9 +242,9 @@
     "alo": {
       "name": "Alo Yoga",
       "slug": "alo",
-      "total": 5125,
+      "total": 5127,
       "categories": {
-        "other": 877,
+        "other": 879,
         "bottoms": 1897,
         "tops": 622,
         "sports_bras": 367,
@@ -254,7 +254,7 @@
         "dresses": 139
       },
       "subcategories": {
-        "other": 1777,
+        "other": 1779,
         "leggings": 395,
         "tanks": 294,
         "shorts": 445,
@@ -282,15 +282,15 @@
         "high_support": 3
       },
       "genders": {
-        "unisex": 3186,
-        "womens": 1624,
+        "unisex": 3187,
+        "womens": 1625,
         "mens": 315
       },
       "colors": {
         "navy": 206,
-        "black": 1110,
+        "black": 1111,
         "white": 970,
-        "gray": 534,
+        "gray": 535,
         "khaki": 140,
         "pink": 261,
         "blue": 265,
@@ -305,9 +305,9 @@
         "multi": 4,
         "camo": 1
       },
-      "colorCoverage": 88.4,
+      "colorCoverage": 88.5,
       "avgColorsPerStyle": 1.4,
-      "uniqueStyles": 3147
+      "uniqueStyles": 3149
     },
     "gymshark": {
       "name": "Gymshark",
@@ -715,9 +715,9 @@
     "goruck": {
       "name": "goruck",
       "slug": "goruck",
-      "total": 3883,
+      "total": 3889,
       "categories": {
-        "other": 2130,
+        "other": 2136,
         "accessories": 247,
         "tops": 546,
         "bottoms": 210,
@@ -726,7 +726,7 @@
         "sports_bras": 24
       },
       "subcategories": {
-        "other": 2412,
+        "other": 2418,
         "hats": 66,
         "shorts": 72,
         "quarter_zips": 42,
@@ -748,7 +748,7 @@
         "sweatpants": 6
       },
       "genders": {
-        "unisex": 3037,
+        "unisex": 3043,
         "mens": 498,
         "womens": 348
       },
@@ -769,22 +769,22 @@
         "green": 6,
         "camo": 6
       },
-      "colorCoverage": 15.8,
+      "colorCoverage": 15.7,
       "avgColorsPerStyle": 1,
       "uniqueStyles": 80
     },
     "optimum_nutrition": {
       "name": "optimum_nutrition",
       "slug": "optimum_nutrition",
-      "total": 1722,
+      "total": 1728,
       "categories": {
-        "other": 1722
+        "other": 1728
       },
       "subcategories": {
-        "other": 1722
+        "other": 1728
       },
       "genders": {
-        "unisex": 1637,
+        "unisex": 1643,
         "womens": 77,
         "mens": 8
       },
@@ -796,7 +796,7 @@
         "black": 10,
         "green": 10
       },
-      "colorCoverage": 37.6,
+      "colorCoverage": 37.4,
       "avgColorsPerStyle": 1,
       "uniqueStyles": 90
     },
@@ -1072,12 +1072,128 @@
     }
   },
   "totals": {
-    "products": 59461,
+    "products": 59475,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
   },
   "recentLaunches": [
+    {
+      "date": "2026-12-21",
+      "brand": "optimum_nutrition",
+      "brandSlug": "optimum_nutrition",
+      "count": 6,
+      "products": [
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/fr-fr/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/en-gb/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/en-se/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/de-de/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "lean muscle gainer powder",
+          "url": "https://www.optimumnutrition.com/nl-nl/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "brand": "Alo Yoga",
+      "brandSlug": "alo",
+      "count": 1,
+      "products": [
+        {
+          "name": "high waist pursuit trouser cosmic",
+          "url": "https://www.aloyoga.com/products/w51208r-high-waist-pursuit-trouser-cosmic-grey",
+          "category": "other",
+          "gender": "womens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "brand": "goruck",
+      "brandSlug": "goruck",
+      "count": 6,
+      "products": [
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/en-gb/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/en-ca/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/en-au/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/en-sg/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "ruck or die 007 st augustine fl",
+          "url": "https://www.goruck.com/en-eu/products/ruck-or-die-007-st-augustine-fl",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "brand": "Alo Yoga",
+      "brandSlug": "alo",
+      "count": 1,
+      "products": [
+        {
+          "name": "mindful meditation round cushion",
+          "url": "https://www.aloyoga.com/products/a0441u-mindful-meditation-round-cushion-black",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "brand": "Ten Thousand",
@@ -4249,548 +4365,6 @@
           "gender": "unisex"
         }
       ]
-    },
-    {
-      "date": "2026-12-06",
-      "brand": "bear_grips",
-      "brandSlug": "bear_grips",
-      "count": 5,
-      "products": [
-        {
-          "name": "5mm leather weightlifting belt stealth",
-          "url": "https://www.beargrips.com/products/5mm-leather-weightlifting-belt-stealth-black",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "7mm leather contour belt",
-          "url": "https://www.beargrips.com/products/7mm-leather-contour-belt-pink",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "strength wraps adjustable wrist support",
-          "url": "https://www.beargrips.com/products/strength-wraps-adjustable-wrist-support",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "weight lifting armor gloves",
-          "url": "https://www.beargrips.com/products/weight-lifting-armor-gloves",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "wod hand grips carbon and",
-          "url": "https://www.beargrips.com/products/wod-hand-grips-carbon-and-honey",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "brand": "goruck",
-      "brandSlug": "goruck",
-      "count": 78,
-      "products": [
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/en-ca/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/en-au/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/en-sg/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/en-gb/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck plate carrier plate bundle",
-          "url": "https://www.goruck.com/en-eu/products/ruck-plate-carrier-plate-bundle",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/en-ca/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/en-ca/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/en-ca/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/en-ca/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-ca/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-ca/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/en-ca/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/en-ca/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/en-ca/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/en-ca/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/en-ca/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/en-au/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/en-au/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/en-au/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/en-au/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-au/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-au/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/en-au/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/en-au/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/en-au/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/en-au/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/en-au/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/en-sg/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/en-sg/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/en-sg/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/en-sg/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-sg/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-sg/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/en-sg/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/en-sg/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/en-sg/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/en-sg/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/en-sg/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/en-gb/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/en-gb/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/en-gb/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/en-gb/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-gb/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-gb/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/en-gb/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/en-gb/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/en-gb/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/en-gb/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/en-gb/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "bragg 2027 biscoe nc",
-          "url": "https://www.goruck.com/en-eu/products/bragg-2027-biscoe-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "capstone tactical weekend 2027 greenville sc",
-          "url": "https://www.goruck.com/en-eu/products/capstone-tactical-weekend-2027-greenville-sc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "costa rica ruck flow 2027 osa peninsula costa rica",
-          "url": "https://www.goruck.com/en-eu/products/costa-rica-ruck-flow-2027-osa-peninsula-costa-rica",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "sandy hook memorial 2026 sandy hook ct",
-          "url": "https://www.goruck.com/en-eu/products/sandy-hook-memorial-2026-sandy-hook-ct",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "currahee challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-eu/products/currahee-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "camp toccoa challenge 2027 toccoa ga",
-          "url": "https://www.goruck.com/en-eu/products/camp-toccoa-challenge-2027-toccoa-ga",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ranger creed double tough 2027 bryson city nc",
-          "url": "https://www.goruck.com/en-eu/products/ranger-creed-double-tough-2027-bryson-city-nc",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "cadre dan weekend 2027 tampa fl",
-          "url": "https://www.goruck.com/en-eu/products/cadre-dan-weekend-2027-tampa-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "goruck x ingress weekend 2026 tokyo japan",
-          "url": "https://www.goruck.com/en-eu/products/goruck-x-ingress-weekend-2026-tokyo-japan",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "timeless adventure 2027 sanford fl",
-          "url": "https://www.goruck.com/en-eu/products/timeless-adventure-2027-sanford-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "garrett opper memorial rucks 2027 jacksonville beach fl",
-          "url": "https://www.goruck.com/en-eu/products/garrett-opper-memorial-rucks-2027-jacksonville-beach-fl",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/en-ca/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/en-au/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/en-sg/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/en-gb/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        },
-        {
-          "name": "ruck or die™ 006 tokyo jp",
-          "url": "https://www.goruck.com/en-eu/products/ruck-or-die%E2%84%A2-006-tokyo-jp",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "brand": "Alo Yoga",
-      "brandSlug": "alo",
-      "count": 1,
-      "products": [
-        {
-          "name": "w9351rg splendor bra golden olive branch",
-          "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-golden-olive-branch-white",
-          "category": "sports_bras",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "brand": "everlast",
-      "brandSlug": "everlast",
-      "count": 1,
-      "products": [
-        {
-          "name": "1910 leather gym duffel bag and bag mitt bundle",
-          "url": "https://www.everlast.com/products/1910-leather-gym-duffel-bag-and-bag-mitt-bundle",
-          "category": "accessories",
-          "gender": "unisex"
-        }
-      ]
     }
   ],
   "launchVelocity": {
@@ -5219,7 +4793,9 @@
       "2026-12-04": 1,
       "2026-12-10": 20,
       "2026-12-11": 3,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-20": 1,
+      "2026-12-21": 1
     },
     "gymshark": {
       "2026-02-03": 3581,
@@ -5645,7 +5221,8 @@
       "2026-12-04": 78,
       "2026-12-08": 6,
       "2026-12-09": 204,
-      "2026-12-15": 12
+      "2026-12-15": 12,
+      "2026-12-20": 6
     },
     "optimum_nutrition": {
       "2026-08-30": 529,
@@ -5669,7 +5246,8 @@
       "2026-11-01": 1148,
       "2026-11-16": 5,
       "2026-12-03": 1,
-      "2026-12-11": 1
+      "2026-12-11": 1,
+      "2026-12-21": 6
     },
     "ghost": {
       "2026-08-30": 486,
@@ -5862,7 +5440,7 @@
       "outdoor_voices": 77,
       "tenthousand": 20,
       "lululemon": 917,
-      "alo": 877,
+      "alo": 879,
       "gymshark": 971,
       "on_running": 3234,
       "gymreapers": 379,
@@ -5871,8 +5449,8 @@
       "schiek": 60,
       "bear_grips": 256,
       "asrv": 359,
-      "goruck": 2130,
-      "optimum_nutrition": 1722,
+      "goruck": 2136,
+      "optimum_nutrition": 1728,
       "ghost": 388,
       "hayabusa": 91,
       "venum": 981,
@@ -6029,7 +5607,7 @@
       "outdoor_voices": 203,
       "tenthousand": 46,
       "lululemon": 1593,
-      "alo": 1777,
+      "alo": 1779,
       "gymshark": 4626,
       "on_running": 3679,
       "gymreapers": 627,
@@ -6038,8 +5616,8 @@
       "schiek": 112,
       "bear_grips": 476,
       "asrv": 477,
-      "goruck": 2412,
-      "optimum_nutrition": 1722,
+      "goruck": 2418,
+      "optimum_nutrition": 1728,
       "ghost": 398,
       "hayabusa": 192,
       "venum": 1779,
@@ -6342,7 +5920,7 @@
     "gray": {
       "vuori": 696,
       "outdoor_voices": 37,
-      "alo": 534,
+      "alo": 535,
       "gymshark": 1550,
       "on_running": 356,
       "gymreapers": 91,
@@ -6374,7 +5952,7 @@
     "black": {
       "vuori": 1036,
       "outdoor_voices": 112,
-      "alo": 1110,
+      "alo": 1111,
       "gymshark": 3283,
       "on_running": 1689,
       "gymreapers": 148,
@@ -6655,8 +6233,8 @@
     {
       "brand": "goruck",
       "bottoms": 5.4,
-      "tops": 14.1,
-      "outerwear": 5.3,
+      "tops": 14,
+      "outerwear": 5.2,
       "dresses": 0,
       "sports_bras": 0.6,
       "accessories": 6.4,
@@ -6981,7 +6559,7 @@
       "pink": 0,
       "orange": 0,
       "red": 0.9,
-      "yellow": 28.8,
+      "yellow": 28.7,
       "other": 0
     },
     {
@@ -7220,7 +6798,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,811 competitor products tracked. Vuori's 5,650 = 10% share of tracked catalog."
+      "text": "Market context: 53,825 competitor products tracked. Vuori's 5,650 = 9% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -7364,10 +6942,10 @@
       {
         "category": "Women's Products",
         "vuori": 2673,
-        "competitor": 1624,
+        "competitor": 1625,
         "winner": "vuori"
       }
     ]
   },
-  "generated_at": "2026-12-20T14:15:10.008Z"
+  "generated_at": "2026-12-21T14:15:10.262Z"
 }
