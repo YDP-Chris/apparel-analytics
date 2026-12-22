@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 419,
-      "change_from_last": -2,
+      "total_jobs": 414,
+      "change_from_last": -5,
       "departments": {
         "finance": 7,
-        "other": 122,
-        "retail": 104,
-        "design": 63,
+        "other": 123,
+        "retail": 101,
+        "design": 61,
         "marketing": 3,
         "product": 6,
-        "engineering": 20,
+        "engineering": 19,
         "operations": 85,
         "hr": 6,
         "executive": 3
       },
       "seniority": {
-        "manager": 120,
+        "manager": 119,
         "mid": 35,
-        "junior": 116,
-        "lead": 101,
+        "junior": 113,
+        "lead": 100,
         "c-suite": 14,
         "intern": 4,
         "senior": 29
       },
       "locations": [
-        "Gilbert, Arizona, United States",
-        "Walnut Creek, California, United States",
-        "Paris, Paris, France",
-        "Multrees Walk, Edinburgh (50043)",
-        "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon, California, United States",
-        "North Hills, Raleigh, NC (10100)",
-        "Southgate Centre, Edmonton, AB (10071)",
-        "Lee Gardens II, Wan Chai District (50100)",
-        "Waterside Shops, Naples, FL (10106)",
-        "Brompton Road, London (50014)",
-        "Commerce, California, United States",
-        "Santa Clara, California, United States",
         "New York, New York, United States",
-        "Century City, Los Angeles, CA (10101)",
-        "Chestnut Hill, Massachusetts, United States",
-        "International Plaza, Tampa, FL (10039)",
-        "Aventura, Florida, United States",
+        "Florence, Italy",
         "Mall at Green Hills, Nashville, TN (10079)",
+        "Vail Village, Vail, CO (10167)",
+        "Las Vegas, Nevada, United States; Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center); North East, Maryland, United States; Texas Distribution Center, Fort Worth, TX (WH-TX)",
+        "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon Office, San Ramon, CA (LO-SF)",
+        "Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center)",
         "Leeds, England, United Kingdom",
-        "Thousand Oaks, California, United States"
+        "Waterside Shops, Naples, FL (10106)",
+        "North Hills, Raleigh, NC (10100)",
+        "Louisville, Kentucky, United States",
+        "Old Orchard, Skokie, IL (10016)",
+        "Beverly Hills, California, United States; San Ramon Office, San Ramon, CA (LO-SF)",
+        "Saint Catherine Street, Montr\u00e9al, QC (10086)",
+        "Somerset Collection, Troy, MI (10072)",
+        "Dallas Galleria, Dallas, TX (10154)",
+        "Rockefeller Center, New York, NY (10022)",
+        "Seoul, Seoul, South Korea",
+        "Park City, Park City, UT (10192)",
+        "Brea, California, United States"
       ],
       "jobs": [
         {
@@ -78,16 +78,6 @@
           "posted_at": "2026-12-10T18:04:04-05:00",
           "category": "other",
           "seniority": "mid"
-        },
-        {
-          "id": "6203841004",
-          "title": "AMER Template - Sales Associate (Part-Time)",
-          "location": "Plaza at Frotenac, St. Louis, MO (10051)",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6203841004?gh_jid=6203841004",
-          "posted_at": "2026-12-15T12:46:50-05:00",
-          "category": "retail",
-          "seniority": "junior"
         },
         {
           "id": "5623418004",
@@ -230,16 +220,6 @@
           "seniority": "manager"
         },
         {
-          "id": "6103827004",
-          "title": "Assistant Store Manager (Visual) - K\u00f6ln",
-          "location": "Cologne, North Rhine-Westphalia, Germany",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6103827004?gh_jid=6103827004",
-          "posted_at": "2026-12-10T18:04:04-05:00",
-          "category": "design",
-          "seniority": "manager"
-        },
-        {
           "id": "6103865004",
           "title": "Assistant Store Manager (Visual) - K\u00f6nigsallee, D\u00fcsseldorf",
           "location": "Koenigsallee, D\u00fcsseldorf (50112)",
@@ -322,10 +302,10 @@
         {
           "id": "6281133004",
           "title": "Counter-Adversary Engineer ",
-          "location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
+          "location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon, California, United States",
           "department": "",
           "url": "https://boards.greenhouse.io/aloyoga/jobs/6281133004?gh_jid=6281133004",
-          "posted_at": "2026-12-10T18:04:04-05:00",
+          "posted_at": "2026-12-21T19:41:18-05:00",
           "category": "engineering",
           "seniority": "mid"
         },
@@ -548,19 +528,40 @@
           "posted_at": "2026-12-18T08:04:25-05:00",
           "category": "other",
           "seniority": "manager"
+        },
+        {
+          "id": "6111124004",
+          "title": "Facilities Manager - Europe",
+          "location": "London, England, United Kingdom",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6111124004?gh_jid=6111124004",
+          "posted_at": "2026-12-10T18:04:04-05:00",
+          "category": "other",
+          "seniority": "manager"
+        },
+        {
+          "id": "6274034004",
+          "title": "Facilities Supervisor, DC",
+          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6274034004?gh_jid=6274034004",
+          "posted_at": "2026-12-17T12:04:58-05:00",
+          "category": "other",
+          "seniority": "mid"
         }
       ],
-      "checked_at": "2026-12-21T05:30:07.637595"
+      "checked_at": "2026-12-22T05:30:07.440791"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 6,
-      "change_from_last": 0,
+      "total_jobs": 7,
+      "change_from_last": 1,
       "departments": {
         "marketing": 2,
         "operations": 1,
         "product": 1,
+        "executive": 1,
         "retail": 1,
         "design": 1
       },
@@ -568,12 +569,14 @@
         "junior": 1,
         "lead": 2,
         "manager": 2,
+        "c-suite": 1,
         "senior": 1
       },
       "locations": [
-        "London, England, United Kingdom",
+        "New York, New York, United States",
         "Solihull, England, United Kingdom",
-        "New York, New York, United States"
+        "London, England, United Kingdom",
+        "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -617,6 +620,16 @@
           "seniority": "manager"
         },
         {
+          "id": "5085595101",
+          "title": "Product Development Director",
+          "location": "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom",
+          "department": "",
+          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085595101",
+          "posted_at": "2026-12-21T08:33:34-05:00",
+          "category": "executive",
+          "seniority": "c-suite"
+        },
+        {
           "id": "5072855101",
           "title": "Retail Department Manager",
           "location": "London, England, United Kingdom",
@@ -632,12 +645,12 @@
           "location": "New York, New York, United States",
           "department": "",
           "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5084304101",
-          "posted_at": "2026-12-18T11:37:05-05:00",
+          "posted_at": "2026-12-21T08:12:56-05:00",
           "category": "design",
           "seniority": "senior"
         }
       ],
-      "checked_at": "2026-12-21T05:30:09.767746"
+      "checked_at": "2026-12-22T05:30:09.567710"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -713,19 +726,19 @@
         "senior": 1
       },
       "locations": [
-        "Guangzhou",
-        "Shenzhen",
-        "Tianjin",
-        "Wuhan",
         "Nanjing",
+        "Wuhan",
+        "Beijing",
+        "Shenzhen",
+        "Tokyo",
         "Shanghai",
+        "Chengdu",
+        "Tianjin",
         "Zurich",
         "New York City",
-        "Beijing",
+        "Guangzhou",
         "Macao",
-        "Hong Kong",
-        "Tokyo",
-        "Chengdu"
+        "Hong Kong"
       ],
       "jobs": [
         {
@@ -1229,8 +1242,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-21T05:30:19.370868"
+      "checked_at": "2026-12-22T05:30:19.649284"
     }
   },
-  "generated_at": "2026-12-21T05:30:21.371018"
+  "generated_at": "2026-12-22T05:30:21.649452"
 }

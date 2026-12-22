@@ -139,16 +139,16 @@
     "tenthousand": {
       "name": "Ten Thousand",
       "slug": "tenthousand",
-      "total": 200,
+      "total": 203,
       "categories": {
-        "bottoms": 91,
+        "bottoms": 92,
         "other": 20,
-        "tops": 53,
+        "tops": 55,
         "outerwear": 24,
         "accessories": 12
       },
       "subcategories": {
-        "shorts": 55,
+        "shorts": 56,
         "other": 46,
         "long_sleeve": 6,
         "tanks": 6,
@@ -157,14 +157,14 @@
         "vests": 4,
         "hoodies": 11,
         "joggers": 9,
-        "tees": 19,
+        "tees": 21,
         "leggings": 4,
         "socks": 5,
         "sweatpants": 2,
         "hats": 4
       },
       "genders": {
-        "mens": 198,
+        "mens": 201,
         "womens": 2
       },
       "colors": {
@@ -312,11 +312,11 @@
     "gymshark": {
       "name": "Gymshark",
       "slug": "gymshark",
-      "total": 14236,
+      "total": 14238,
       "categories": {
         "bottoms": 5409,
         "tops": 4533,
-        "other": 971,
+        "other": 973,
         "accessories": 744,
         "outerwear": 1391,
         "sports_bras": 1176,
@@ -326,7 +326,7 @@
         "shorts": 2066,
         "leggings": 1564,
         "crop_tops": 230,
-        "other": 4626,
+        "other": 4628,
         "long_sleeve": 808,
         "socks": 304,
         "tanks": 1266,
@@ -351,7 +351,7 @@
         "quarter_zips": 4
       },
       "genders": {
-        "unisex": 6375,
+        "unisex": 6377,
         "womens": 5033,
         "mens": 2828
       },
@@ -361,7 +361,7 @@
         "black": 3283,
         "white": 1029,
         "navy": 92,
-        "gray": 1550,
+        "gray": 1552,
         "brown": 1268,
         "blue": 2366,
         "red": 509,
@@ -373,7 +373,7 @@
       },
       "colorCoverage": 93.7,
       "avgColorsPerStyle": 1.7,
-      "uniqueStyles": 3603
+      "uniqueStyles": 3604
     },
     "on_running": {
       "name": "On Running",
@@ -658,18 +658,18 @@
     "asrv": {
       "name": "asrv",
       "slug": "asrv",
-      "total": 1971,
+      "total": 1975,
       "categories": {
         "accessories": 251,
         "other": 359,
-        "bottoms": 647,
-        "outerwear": 257,
+        "bottoms": 649,
+        "outerwear": 259,
         "tops": 434,
         "sports_bras": 23
       },
       "subcategories": {
         "bags": 48,
-        "other": 477,
+        "other": 479,
         "socks": 12,
         "hats": 145,
         "joggers": 119,
@@ -677,7 +677,7 @@
         "pants": 47,
         "shorts": 361,
         "tees": 288,
-        "hoodies": 141,
+        "hoodies": 143,
         "sweatpants": 8,
         "quarter_zips": 26,
         "tanks": 134,
@@ -690,18 +690,18 @@
         "polos": 4
       },
       "genders": {
-        "unisex": 1852,
+        "unisex": 1856,
         "womens": 108,
         "mens": 11
       },
       "colors": {
         "black": 553,
-        "red": 82,
+        "red": 84,
         "white": 218,
         "purple": 2,
         "camo": 84,
         "green": 131,
-        "navy": 81,
+        "navy": 83,
         "gray": 318,
         "pink": 1,
         "khaki": 46,
@@ -709,8 +709,8 @@
         "blue": 72
       },
       "colorCoverage": 82.6,
-      "avgColorsPerStyle": 1.4,
-      "uniqueStyles": 1094
+      "avgColorsPerStyle": 1.5,
+      "uniqueStyles": 1096
     },
     "goruck": {
       "name": "goruck",
@@ -1072,12 +1072,70 @@
     }
   },
   "totals": {
-    "products": 59475,
+    "products": 59484,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
   },
   "recentLaunches": [
+    {
+      "date": "2026-12-22",
+      "brand": "asrv",
+      "brandSlug": "asrv",
+      "count": 4,
+      "products": [
+        {
+          "name": "1120 tech terry mesh panel sweats blade td",
+          "url": "https://asrv.com/products/1120-tech-terry-mesh-panel-sweats-merlot-blade-td",
+          "category": "bottoms",
+          "gender": "unisex"
+        },
+        {
+          "name": "1120 tech terry mesh panel sweats blade td",
+          "url": "https://asrv.com/products/1120-tech-terry-mesh-panel-sweats-navy-blade-td",
+          "category": "bottoms",
+          "gender": "unisex"
+        },
+        {
+          "name": "1121 tech terry training hoodie sun fade blade",
+          "url": "https://asrv.com/products/1121-tech-terry-training-hoodie-merlot-sun-fade-blade",
+          "category": "outerwear",
+          "gender": "unisex"
+        },
+        {
+          "name": "1121 tech terry training hoodie sun fade blade",
+          "url": "https://asrv.com/products/1121-tech-terry-training-hoodie-navy-sun-fade-blade",
+          "category": "outerwear",
+          "gender": "unisex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "brand": "Ten Thousand",
+      "brandSlug": "tenthousand",
+      "count": 3,
+      "products": [
+        {
+          "name": "ajc core tee",
+          "url": "https://www.tenthousand.cc/products/ajc-core-tee",
+          "category": "tops",
+          "gender": "mens"
+        },
+        {
+          "name": "neen williams core tee",
+          "url": "https://www.tenthousand.cc/products/neen-williams-core-tee",
+          "category": "tops",
+          "gender": "mens"
+        },
+        {
+          "name": "neen williams interval short",
+          "url": "https://www.tenthousand.cc/products/neen-williams-interval-short",
+          "category": "bottoms",
+          "gender": "mens"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "brand": "optimum_nutrition",
@@ -1117,6 +1175,26 @@
         {
           "name": "lean muscle gainer powder",
           "url": "https://www.optimumnutrition.com/nl-nl/products/lean-muscle-gainer-powder",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "brand": "Gymshark",
+      "brandSlug": "gymshark",
+      "count": 2,
+      "products": [
+        {
+          "name": "gymshark active holdall medium ice",
+          "url": "https://www.gymshark.com/products/gymshark-active-holdall-medium-ice-grey-aw24",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "gymshark active holdall medium ice",
+          "url": "https://www.gymshark.com/es-US/products/gymshark-active-holdall-medium-ice-grey-aw24",
           "category": "other",
           "gender": "unisex"
         }
@@ -3727,644 +3805,6 @@
           "gender": "mens"
         }
       ]
-    },
-    {
-      "date": "2026-12-07",
-      "brand": "Vuori",
-      "brandSlug": "vuori",
-      "count": 95,
-      "products": [
-        {
-          "name": "pose plyo tank coast",
-          "url": "https://vuoriclothing.com/products/womens-pose-plyo-tank-blue-coast",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "strato tech hoodie atmosphere",
-          "url": "https://vuoriclothing.com/products/strato-tech-hoodie-atmosphere-heather",
-          "category": "outerwear",
-          "gender": "mens"
-        },
-        {
-          "name": "short sleeve clearview seamless tee alpine",
-          "url": "https://vuoriclothing.com/products/short-sleeve-clearview-seamless-tee-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "short sleeve ponto performance tee atmosphere",
-          "url": "https://vuoriclothing.com/products/short-sleeve-ponto-performance-tee-atmosphere-heather",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "long sleeve midweight flannel shirt bleached",
-          "url": "https://vuoriclothing.com/products/long-sleeve-midweight-flannel-shirt-bleached-sand",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "vuori lifestyle graphic tee",
-          "url": "https://vuoriclothing.com/products/vuori-lifestyle-graphic-tee-black",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "vuori lifestyle graphic tee",
-          "url": "https://vuoriclothing.com/products/vuori-lifestyle-graphic-tee-salt",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "coronado shirt jacket",
-          "url": "https://vuoriclothing.com/products/coronado-shirt-jacket-dark-pewter-heather",
-          "category": "tops",
-          "gender": "mens"
-        },
-        {
-          "name": "coronado shirt jacket",
-          "url": "https://vuoriclothing.com/products/coronado-shirt-jacket-ink-heather",
-          "category": "tops",
-          "gender": "mens"
-        },
-        {
-          "name": "berik cashmere quarter zip",
-          "url": "https://vuoriclothing.com/products/berik-cashmere-quarter-zip-black",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "berik cashmere quarter zip acorn",
-          "url": "https://vuoriclothing.com/products/berik-cashmere-quarter-zip-acorn-heather",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "berik cashmere quarter zip pomegranate",
-          "url": "https://vuoriclothing.com/products/berik-cashmere-quarter-zip-pomegranate",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "seaside pullover hoodie 2 0 blueprint",
-          "url": "https://vuoriclothing.com/products/seaside-pullover-hoodie-2-0-blueprint",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "seaside full zip hoodie",
-          "url": "https://vuoriclothing.com/products/seaside-full-zip-hoodie-dark-pewter",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "vuori hardkore short lined 7 boulder",
-          "url": "https://vuoriclothing.com/products/vuori-hardkore-short-lined-7-boulder",
-          "category": "bottoms",
-          "gender": "mens"
-        },
-        {
-          "name": "seaside sweatpant blueprint",
-          "url": "https://vuoriclothing.com/products/seaside-sweatpant-blueprint",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "seaside sweatpant long blueprint",
-          "url": "https://vuoriclothing.com/products/seaside-sweatpant-long-blueprint",
-          "category": "bottoms",
-          "gender": "unisex"
-        },
-        {
-          "name": "shirt jacket acorn heather",
-          "url": "https://vuoriclothing.com/products/glacier-shirt-jacket-acorn-heather",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "glacier shirt jacket",
-          "url": "https://vuoriclothing.com/products/glacier-shirt-jacket-black-heather",
-          "category": "tops",
-          "gender": "unisex"
-        },
-        {
-          "name": "half crew sock 2 0 alpine",
-          "url": "https://vuoriclothing.com/products/half-crew-sock-2-0-alpine",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "monterey beanie 2 0 alpine",
-          "url": "https://vuoriclothing.com/products/monterey-beanie-2-0-alpine",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "signal golf hat alpine",
-          "url": "https://vuoriclothing.com/products/signal-golf-hat-alpine",
-          "category": "accessories",
-          "gender": "unisex"
-        },
-        {
-          "name": "long sleeve feather tee alpine",
-          "url": "https://vuoriclothing.com/products/womens-long-sleeve-feather-tee-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels bra alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-bra-alpine",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "energy top long alpine",
-          "url": "https://vuoriclothing.com/products/womens-energy-top-long-alpine-heather",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "halo essential scoop tank alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-essential-scoop-tank-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "halo essential scoop tank long alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-essential-scoop-tank-long-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "energy top alpine",
-          "url": "https://vuoriclothing.com/products/womens-energy-top-alpine-heather",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "energy tee long alpine",
-          "url": "https://vuoriclothing.com/products/womens-energy-tee-long-alpine-heather",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "halo triangle bra alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-triangle-bra-alpine",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "daydream crew alpine",
-          "url": "https://vuoriclothing.com/products/womens-daydream-crew-alpine-heather",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "v1 bra alpine",
-          "url": "https://vuoriclothing.com/products/womens-v1-bra-alpine",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels support tank 2 0 alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-support-tank-2-0-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "daily form bra light alpine",
-          "url": "https://vuoriclothing.com/products/womens-daily-form-bra-light-alpine",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "long sleeve modal top alpine",
-          "url": "https://vuoriclothing.com/products/womens-long-sleeve-modal-top-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "long sleeve halo essential crew tee alpine",
-          "url": "https://vuoriclothing.com/products/womens-long-sleeve-halo-essential-crew-tee-alpine",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels twist bra alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-twist-bra-alpine",
-          "category": "sports_bras",
-          "gender": "womens"
-        },
-        {
-          "name": "elevation square neck cami alpine",
-          "url": "https://vuoriclothing.com/products/womens-elevation-square-neck-cami-alpine-heather",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "daily layered bra alpine",
-          "url": "https://vuoriclothing.com/products/womens-daily-layered-bra-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "long sleeve heavyweight cotton crew tee alpine",
-          "url": "https://vuoriclothing.com/products/womens-long-sleeve-heavyweight-cotton-crew-tee-alpine-stripe",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "restore oversized hoodie alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-oversized-hoodie-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "halo modern full zip hoodie alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-modern-full-zip-hoodie-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "seams crew alpine",
-          "url": "https://vuoriclothing.com/products/womens-sedona-seams-crew-alpine",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "halo mini full zip hoodie alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-mini-full-zip-hoodie-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "halo mini full zip hoodie long alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-mini-full-zip-hoodie-long-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "oversized cotton waffle sweater alpine",
-          "url": "https://vuoriclothing.com/products/womens-oversized-cotton-waffle-sweater-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "emilie cashmere cable knit sweater dark french roast",
-          "url": "https://vuoriclothing.com/products/womens-emilie-cashmere-cable-knit-sweater-dark-french-roast",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "emilie cashmere cable knit sweater porcelain",
-          "url": "https://vuoriclothing.com/products/womens-emilie-cashmere-cable-knit-sweater-porcelain",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "chunky knit crew alpine",
-          "url": "https://vuoriclothing.com/products/womens-chunky-knit-crew-alpine",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "chunky knit crew sea",
-          "url": "https://vuoriclothing.com/products/womens-chunky-knit-crew-sea-salt",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "restore rugby pullover alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-rugby-pullover-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "restore essential full zip hoodie alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-essential-full-zip-hoodie-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "rib funnel neck half zip alpine",
-          "url": "https://vuoriclothing.com/products/womens-sedona-rib-funnel-neck-half-zip-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona rib funnel neck half zip",
-          "url": "https://vuoriclothing.com/products/womens-sedona-rib-funnel-neck-half-zip-black",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona rib funnel neck half zip",
-          "url": "https://vuoriclothing.com/products/womens-sedona-rib-funnel-neck-half-zip-bone",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona rib funnel neck half zip sea",
-          "url": "https://vuoriclothing.com/products/womens-sedona-rib-funnel-neck-half-zip-sea-salt",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "chunky knit cardigan",
-          "url": "https://vuoriclothing.com/products/womens-chunky-knit-cardigan-black",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "chunky knit cardigan",
-          "url": "https://vuoriclothing.com/products/womens-chunky-knit-cardigan-pale-grey-heather",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "performance jogger alpine",
-          "url": "https://vuoriclothing.com/products/womens-performance-jogger-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "performance jogger long alpine",
-          "url": "https://vuoriclothing.com/products/womens-performance-jogger-long-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "daily skirt 14 alpine",
-          "url": "https://vuoriclothing.com/products/womens-daily-skirt-14-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "daily speed short 2 5 alpine",
-          "url": "https://vuoriclothing.com/products/womens-daily-speed-short-2-5-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels legging alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-legging-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels legging long alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-legging-long-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels legging short alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-legging-short-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "halo essential wideleg pant alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-essential-wideleg-pant-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "halo essential wideleg pant long alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-essential-wideleg-pant-long-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "halo essential wideleg pant short alpine",
-          "url": "https://vuoriclothing.com/products/womens-halo-essential-wideleg-pant-short-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels slim flare alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-slim-flare-alpine",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels slim flare long alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-slim-flare-long-alpine",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori allthefeels slim flare short alpine",
-          "url": "https://vuoriclothing.com/products/womens-vuori-allthefeels-slim-flare-short-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore ultra wideleg sweatpant alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-ultra-wideleg-sweatpant-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore ultra wideleg sweatpant long alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-ultra-wideleg-sweatpant-long-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore ultra wideleg sweatpant short alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-ultra-wideleg-sweatpant-short-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "elevation rhythm flare alpine",
-          "url": "https://vuoriclothing.com/products/womens-elevation-rhythm-flare-alpine-heather",
-          "category": "other",
-          "gender": "womens"
-        },
-        {
-          "name": "formrefined legging light alpine",
-          "url": "https://vuoriclothing.com/products/womens-formrefined-legging-light-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "cashmere cable knit pant dark french roast",
-          "url": "https://vuoriclothing.com/products/womens-cashmere-cable-knit-pant-dark-french-roast",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "cashmere cable knit pant porcelain",
-          "url": "https://vuoriclothing.com/products/womens-cashmere-cable-knit-pant-porcelain",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore straight leg track sweatpant alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-straight-leg-track-sweatpant-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore straight leg track sweatpant long alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-straight-leg-track-sweatpant-long-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "restore straight leg track sweatpant short alpine",
-          "url": "https://vuoriclothing.com/products/womens-restore-straight-leg-track-sweatpant-short-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "daily track legging alpine",
-          "url": "https://vuoriclothing.com/products/womens-daily-track-legging-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "relaxed sweatpant alpine",
-          "url": "https://vuoriclothing.com/products/womens-sedona-relaxed-sweatpant-alpine",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona relaxed sweatpant",
-          "url": "https://vuoriclothing.com/products/womens-sedona-relaxed-sweatpant-black",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona relaxed sweatpant",
-          "url": "https://vuoriclothing.com/products/womens-sedona-relaxed-sweatpant-bone",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "sedona relaxed sweatpant sea",
-          "url": "https://vuoriclothing.com/products/womens-sedona-relaxed-sweatpant-sea-salt",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "alpine jacket alpine",
-          "url": "https://vuoriclothing.com/products/womens-alpine-jacket-alpine",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "ember down jacket",
-          "url": "https://vuoriclothing.com/products/womens-ember-down-jacket-talc",
-          "category": "outerwear",
-          "gender": "womens"
-        },
-        {
-          "name": "vuori meta trouser classic 30",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-classic-30-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "vuori meta trouser classic 34",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-classic-34-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "vuori meta trouser classic 32",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-classic-32-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "vuori meta trouser athletic slim 30",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-athletic-slim-30-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "vuori meta trouser athletic slim 34",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-athletic-slim-34-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "vuori meta trouser athletic slim 32",
-          "url": "https://vuoriclothing.com/products/vuori-meta-trouser-athletic-slim-32-dark-salt",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "sunday track jacket ink",
-          "url": "https://vuoriclothing.com/products/sunday-track-jacket-ink-white",
-          "category": "outerwear",
-          "gender": "mens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "brand": "Gymshark",
-      "brandSlug": "gymshark",
-      "count": 4,
-      "products": [
-        {
-          "name": "gymshark leather lifting straps asphalt",
-          "url": "https://www.gymshark.com/products/gymshark-leather-lifting-straps-asphalt-grey-ss25",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark the ones who show up graphic hoodie pullovers",
-          "url": "https://www.gymshark.com/products/gymshark-the-ones-who-show-up-graphic-hoodie-pullovers-black-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        },
-        {
-          "name": "gymshark leather lifting straps asphalt",
-          "url": "https://www.gymshark.com/es-US/products/gymshark-leather-lifting-straps-asphalt-grey-ss25",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "gymshark the ones who show up graphic hoodie pullovers",
-          "url": "https://www.gymshark.com/es-US/products/gymshark-the-ones-who-show-up-graphic-hoodie-pullovers-black-aw26",
-          "category": "outerwear",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "brand": "ghost",
-      "brandSlug": "ghost",
-      "count": 1,
-      "products": [
-        {
-          "name": "ghost snow globe v2",
-          "url": "https://www.ghostlifestyle.com/products/ghost-snow-globe-black-v2",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "brand": "everlast",
-      "brandSlug": "everlast",
-      "count": 1,
-      "products": [
-        {
-          "name": "coney island athletic mesh jersey",
-          "url": "https://www.everlast.com/products/coney-island-athletic-mesh-jersey",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
     }
   ],
   "launchVelocity": {
@@ -4592,7 +4032,8 @@
       "2026-12-02": 1,
       "2026-12-11": 5,
       "2026-12-18": 2,
-      "2026-12-19": 1
+      "2026-12-19": 1,
+      "2026-12-22": 3
     },
     "lululemon": {
       "2026-02-03": 2379,
@@ -4999,7 +4440,8 @@
       "2026-12-14": 10,
       "2026-12-16": 2,
       "2026-12-17": 12,
-      "2026-12-18": 4
+      "2026-12-18": 4,
+      "2026-12-21": 2
     },
     "on_running": {
       "2026-02-05": 3508,
@@ -5170,7 +4612,8 @@
       "2026-11-18": 1,
       "2026-11-19": 5,
       "2026-11-20": 7,
-      "2026-11-30": 1
+      "2026-11-30": 1,
+      "2026-12-22": 4
     },
     "goruck": {
       "2026-08-30": 1921,
@@ -5378,7 +4821,7 @@
     "bottoms": {
       "vuori": 2550,
       "outdoor_voices": 352,
-      "tenthousand": 91,
+      "tenthousand": 92,
       "lululemon": 1732,
       "alo": 1897,
       "gymshark": 5409,
@@ -5387,7 +4830,7 @@
       "sbd": 53,
       "schiek": 2,
       "bear_grips": 330,
-      "asrv": 647,
+      "asrv": 649,
       "goruck": 210,
       "ghost": 9,
       "hayabusa": 70,
@@ -5398,7 +4841,7 @@
     "tops": {
       "vuori": 871,
       "outdoor_voices": 87,
-      "tenthousand": 53,
+      "tenthousand": 55,
       "lululemon": 835,
       "alo": 622,
       "gymshark": 4533,
@@ -5427,7 +4870,7 @@
       "sbd": 7,
       "schiek": 1,
       "bear_grips": 453,
-      "asrv": 257,
+      "asrv": 259,
       "goruck": 204,
       "ghost": 74,
       "hayabusa": 11,
@@ -5441,7 +4884,7 @@
       "tenthousand": 20,
       "lululemon": 917,
       "alo": 879,
-      "gymshark": 971,
+      "gymshark": 973,
       "on_running": 3234,
       "gymreapers": 379,
       "sbd": 120,
@@ -5537,7 +4980,7 @@
     "shorts": {
       "vuori": 927,
       "outdoor_voices": 112,
-      "tenthousand": 55,
+      "tenthousand": 56,
       "lululemon": 528,
       "alo": 445,
       "gymshark": 2066,
@@ -5573,7 +5016,7 @@
     "tees": {
       "vuori": 306,
       "outdoor_voices": 16,
-      "tenthousand": 19,
+      "tenthousand": 21,
       "lululemon": 22,
       "alo": 56,
       "gymshark": 132,
@@ -5608,14 +5051,14 @@
       "tenthousand": 46,
       "lululemon": 1593,
       "alo": 1779,
-      "gymshark": 4626,
+      "gymshark": 4628,
       "on_running": 3679,
       "gymreapers": 627,
       "sbd": 269,
       "harbinger": 56,
       "schiek": 112,
       "bear_grips": 476,
-      "asrv": 477,
+      "asrv": 479,
       "goruck": 2418,
       "optimum_nutrition": 1728,
       "ghost": 398,
@@ -5717,7 +5160,7 @@
       "sbd": 7,
       "schiek": 1,
       "bear_grips": 259,
-      "asrv": 141,
+      "asrv": 143,
       "goruck": 18,
       "ghost": 57,
       "hayabusa": 3,
@@ -5921,7 +5364,7 @@
       "vuori": 696,
       "outdoor_voices": 37,
       "alo": 535,
-      "gymshark": 1550,
+      "gymshark": 1552,
       "on_running": 356,
       "gymreapers": 91,
       "sbd": 22,
@@ -5942,7 +5385,7 @@
       "on_running": 318,
       "gymreapers": 45,
       "sbd": 7,
-      "asrv": 81,
+      "asrv": 83,
       "goruck": 24,
       "ghost": 4,
       "venum": 24,
@@ -5992,7 +5435,7 @@
       "gymreapers": 63,
       "sbd": 3,
       "harbinger": 2,
-      "asrv": 82,
+      "asrv": 84,
       "goruck": 48,
       "optimum_nutrition": 16,
       "ghost": 26,
@@ -6262,9 +5705,9 @@
     },
     {
       "brand": "asrv",
-      "bottoms": 32.8,
+      "bottoms": 32.9,
       "tops": 22,
-      "outerwear": 13,
+      "outerwear": 13.1,
       "dresses": 0,
       "sports_bras": 1.2,
       "accessories": 12.7,
@@ -6352,13 +5795,13 @@
     },
     {
       "brand": "Ten Thousand",
-      "bottoms": 45.5,
-      "tops": 26.5,
-      "outerwear": 12,
+      "bottoms": 45.3,
+      "tops": 27.1,
+      "outerwear": 11.8,
       "dresses": 0,
       "sports_bras": 0,
-      "accessories": 6,
-      "other": 10
+      "accessories": 5.9,
+      "other": 9.9
     },
     {
       "brand": "schiek",
@@ -6530,18 +5973,18 @@
     },
     {
       "brand": "asrv",
-      "black": 28.1,
-      "white": 11.1,
+      "black": 28,
+      "white": 11,
       "gray": 16.1,
-      "navy": 4.1,
-      "blue": 3.7,
+      "navy": 4.2,
+      "blue": 3.6,
       "green": 6.6,
       "khaki": 2.3,
       "brown": 0,
       "purple": 0.1,
       "pink": 0.1,
       "orange": 0,
-      "red": 4.2,
+      "red": 4.3,
       "yellow": 0,
       "other": 6.3
     },
@@ -6798,7 +6241,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,825 competitor products tracked. Vuori's 5,650 = 9% share of tracked catalog."
+      "text": "Market context: 53,834 competitor products tracked. Vuori's 5,650 = 9% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -6806,7 +6249,7 @@
       {
         "metric": "Color Depth",
         "value": "1.4 colors/style",
-        "comparison": "+0.1 vs industry avg"
+        "comparison": "+0.0 vs industry avg"
       },
       {
         "metric": "Gender Balance",
@@ -6947,5 +6390,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-21T14:15:10.262Z"
+  "generated_at": "2026-12-22T14:15:10.225Z"
 }

@@ -1,5 +1,152 @@
 {
   "products": {
+    "tenthousand:ajc-core-tee": {
+      "handle": "ajc-core-tee",
+      "title": "AJC Core Tee",
+      "product_type": "",
+      "any_available": true,
+      "available_count": 5,
+      "total_variants": 6,
+      "availability_pct": 83,
+      "created_at": "2026-12-15T10:37:42-05:00",
+      "variants": [
+        {
+          "id": 44986440712279,
+          "title": "White / XS",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44986440745047,
+          "title": "White / S",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44986440777815,
+          "title": "White / M",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44986440810583,
+          "title": "White / L",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44986440843351,
+          "title": "White / XL",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44986440876119,
+          "title": "White / XXL",
+          "available": false,
+          "price": "68.00"
+        }
+      ],
+      "checked_at": "2026-12-22T05:58:33.356690"
+    },
+    "tenthousand:neen-williams-interval-short": {
+      "handle": "neen-williams-interval-short",
+      "title": "Neen Williams Interval Short",
+      "product_type": "",
+      "any_available": true,
+      "available_count": 6,
+      "total_variants": 6,
+      "availability_pct": 100,
+      "created_at": "2026-12-15T15:25:32-05:00",
+      "variants": [
+        {
+          "id": 44988755640407,
+          "title": "Black / XS / Lined",
+          "available": true,
+          "price": "104.00"
+        },
+        {
+          "id": 44988758786135,
+          "title": "Black / S / Lined",
+          "available": true,
+          "price": "104.00"
+        },
+        {
+          "id": 44988758818903,
+          "title": "Black / M / Lined",
+          "available": true,
+          "price": "104.00"
+        },
+        {
+          "id": 44988758851671,
+          "title": "Black / L / Lined",
+          "available": true,
+          "price": "104.00"
+        },
+        {
+          "id": 44988758884439,
+          "title": "Black / XL / Lined",
+          "available": true,
+          "price": "104.00"
+        },
+        {
+          "id": 44988758917207,
+          "title": "Black / XXL / Lined",
+          "available": true,
+          "price": "104.00"
+        }
+      ],
+      "checked_at": "2026-12-22T05:58:33.356744"
+    },
+    "tenthousand:neen-williams-core-tee": {
+      "handle": "neen-williams-core-tee",
+      "title": "Neen Williams Core Tee",
+      "product_type": "",
+      "any_available": true,
+      "available_count": 5,
+      "total_variants": 6,
+      "availability_pct": 83,
+      "created_at": "2026-12-15T15:24:09-05:00",
+      "variants": [
+        {
+          "id": 44988747939927,
+          "title": "Black / XS",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44988749938775,
+          "title": "Black / S",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44988749971543,
+          "title": "Black / M",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44988750004311,
+          "title": "Black / L",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44988750037079,
+          "title": "Black / XL",
+          "available": true,
+          "price": "68.00"
+        },
+        {
+          "id": 44988750069847,
+          "title": "Black / XXL",
+          "available": false,
+          "price": "68.00"
+        }
+      ],
+      "checked_at": "2026-12-22T05:58:33.356767"
+    },
     "tenthousand:takeshi-wada-core-tee": {
       "handle": "takeshi-wada-core-tee",
       "title": "Takeshi Wada Core Tee",
@@ -41,7 +188,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.641876"
+      "checked_at": "2026-12-22T05:58:33.356787"
     },
     "tenthousand:dj7l-core-tee": {
       "handle": "dj7l-core-tee",
@@ -84,7 +231,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.641931"
+      "checked_at": "2026-12-22T05:58:33.356805"
     },
     "tenthousand:icon-tee": {
       "handle": "icon-tee",
@@ -205,7 +352,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.641971"
+      "checked_at": "2026-12-22T05:58:33.356843"
     },
     "tenthousand:boxy-core-hoodie": {
       "handle": "boxy-core-hoodie",
@@ -290,16 +437,16 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642004"
+      "checked_at": "2026-12-22T05:58:33.356873"
     },
     "tenthousand:boxy-core-tee": {
       "handle": "boxy-core-tee",
       "title": "Boxy Core Tee",
       "product_type": "Core Tee",
       "any_available": true,
-      "available_count": 11,
+      "available_count": 9,
       "total_variants": 12,
-      "availability_pct": 92,
+      "availability_pct": 75,
       "created_at": "2025-10-14T12:34:05-04:00",
       "variants": [
         {
@@ -335,7 +482,7 @@
         {
           "id": 44743038566487,
           "title": "Black / XXL",
-          "available": true,
+          "available": false,
           "price": "68.00"
         },
         {
@@ -371,11 +518,11 @@
         {
           "id": 44743038763095,
           "title": "Medium Heather Grey / XXL",
-          "available": true,
+          "available": false,
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642035"
+      "checked_at": "2026-12-22T05:58:33.356905"
     },
     "tenthousand:5-6-panel-snapback": {
       "handle": "5-6-panel-snapback",
@@ -400,7 +547,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642048"
+      "checked_at": "2026-12-22T05:58:33.356918"
     },
     "tenthousand:5-panel-hat": {
       "handle": "5-panel-hat",
@@ -425,7 +572,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642063"
+      "checked_at": "2026-12-22T05:58:33.356932"
     },
     "tenthousand:camo-patch-5-panel-hat": {
       "handle": "camo-patch-5-panel-hat",
@@ -444,7 +591,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642075"
+      "checked_at": "2026-12-22T05:58:33.356944"
     },
     "tenthousand:nylone-snapback": {
       "handle": "nylone-snapback",
@@ -463,7 +610,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642087"
+      "checked_at": "2026-12-22T05:58:33.356957"
     },
     "tenthousand:interval-track-jacket": {
       "handle": "interval-track-jacket",
@@ -548,7 +695,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642115"
+      "checked_at": "2026-12-22T05:58:33.356988"
     },
     "tenthousand:waffle-beanie": {
       "handle": "waffle-beanie",
@@ -579,7 +726,7 @@
           "price": "44.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642130"
+      "checked_at": "2026-12-22T05:58:33.357003"
     },
     "tenthousand:nalgene-bottle": {
       "handle": "nalgene-bottle",
@@ -610,7 +757,7 @@
           "price": "28.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642147"
+      "checked_at": "2026-12-22T05:58:33.357018"
     },
     "tenthousand:engineered-training-crew-sock": {
       "handle": "engineered-training-crew-sock",
@@ -647,7 +794,7 @@
           "price": "28.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642164"
+      "checked_at": "2026-12-22T05:58:33.357036"
     },
     "tenthousand:engineered-training-quarter-sock": {
       "handle": "engineered-training-quarter-sock",
@@ -684,7 +831,7 @@
           "price": "24.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642180"
+      "checked_at": "2026-12-22T05:58:33.357054"
     },
     "tenthousand:engineered-training-tab-sock": {
       "handle": "engineered-training-tab-sock",
@@ -721,7 +868,7 @@
           "price": "22.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642198"
+      "checked_at": "2026-12-22T05:58:33.357071"
     },
     "tenthousand:rep-pant": {
       "handle": "rep-pant",
@@ -842,7 +989,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642239"
+      "checked_at": "2026-12-22T05:58:33.357110"
     },
     "tenthousand:heavyweight-cotton-hoodie": {
       "handle": "heavyweight-cotton-hoodie",
@@ -963,7 +1110,7 @@
           "price": "178.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642278"
+      "checked_at": "2026-12-22T05:58:33.357148"
     },
     "tenthousand:tactical-utility-pant-straight-fit": {
       "handle": "tactical-utility-pant-straight-fit",
@@ -1066,16 +1213,16 @@
           "price": "178.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642311"
+      "checked_at": "2026-12-22T05:58:33.357181"
     },
     "tenthousand:merino-tech-jogger": {
       "handle": "merino-tech-jogger",
       "title": "Merino Tech Jogger",
       "product_type": "C1\u00d8 Tech Jogger",
       "any_available": true,
-      "available_count": 10,
+      "available_count": 8,
       "total_variants": 12,
-      "availability_pct": 83,
+      "availability_pct": 67,
       "created_at": "2025-10-14T02:22:12-04:00",
       "variants": [
         {
@@ -1117,7 +1264,7 @@
         {
           "id": 44571989639255,
           "title": "Navy / XS",
-          "available": true,
+          "available": false,
           "price": "168.00"
         },
         {
@@ -1147,11 +1294,11 @@
         {
           "id": 44571989803095,
           "title": "Navy / XXL",
-          "available": true,
+          "available": false,
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642342"
+      "checked_at": "2026-12-22T05:58:33.357210"
     },
     "tenthousand:lined-shirt-jacket": {
       "handle": "lined-shirt-jacket",
@@ -1236,7 +1383,7 @@
           "price": "228.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642371"
+      "checked_at": "2026-12-22T05:58:33.357242"
     },
     "tenthousand:field-pant": {
       "handle": "field-pant",
@@ -1321,7 +1468,7 @@
           "price": "198.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642400"
+      "checked_at": "2026-12-22T05:58:33.357271"
     },
     "tenthousand:merino-tech-full-zip-hoodie": {
       "handle": "merino-tech-full-zip-hoodie",
@@ -1406,7 +1553,7 @@
           "price": "228.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642429"
+      "checked_at": "2026-12-22T05:58:33.357301"
     },
     "tenthousand:interval-pant-shorter-inseam": {
       "handle": "interval-pant-shorter-inseam",
@@ -1527,7 +1674,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642470"
+      "checked_at": "2026-12-22T05:58:33.357340"
     },
     "tenthousand:go-short": {
       "handle": "go-short",
@@ -1612,7 +1759,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642500"
+      "checked_at": "2026-12-22T05:58:33.357369"
     },
     "tenthousand:co-roam-short": {
       "handle": "co-roam-short",
@@ -1661,7 +1808,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642520"
+      "checked_at": "2026-12-22T05:58:33.357389"
     },
     "tenthousand:daily-ripstop-tote": {
       "handle": "daily-ripstop-tote",
@@ -1680,7 +1827,7 @@
           "price": "74.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642532"
+      "checked_at": "2026-12-22T05:58:33.357401"
     },
     "tenthousand:core-logo-hat": {
       "handle": "core-logo-hat",
@@ -1699,7 +1846,7 @@
           "price": "54.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642543"
+      "checked_at": "2026-12-22T05:58:33.357413"
     },
     "tenthousand:foundation-shirt": {
       "handle": "foundation-shirt",
@@ -1820,7 +1967,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642582"
+      "checked_at": "2026-12-22T05:58:33.357452"
     },
     "tenthousand:midweight-tech-crew": {
       "handle": "midweight-tech-crew",
@@ -2049,7 +2196,7 @@
           "price": "148.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642647"
+      "checked_at": "2026-12-22T05:58:33.357520"
     },
     "tenthousand:interval-jogger": {
       "handle": "interval-jogger",
@@ -2242,7 +2389,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642704"
+      "checked_at": "2026-12-22T05:58:33.357577"
     },
     "tenthousand:insulated-vest": {
       "handle": "insulated-vest",
@@ -2291,7 +2438,7 @@
           "price": "238.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642723"
+      "checked_at": "2026-12-22T05:58:33.357597"
     },
     "tenthousand:sherpa-tech-vest-2-0": {
       "handle": "sherpa-tech-vest-2-0",
@@ -2376,7 +2523,7 @@
           "price": "188.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642752"
+      "checked_at": "2026-12-22T05:58:33.357625"
     },
     "tenthousand:tt-bandana": {
       "handle": "tt-bandana",
@@ -2395,16 +2542,16 @@
           "price": "24.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642764"
+      "checked_at": "2026-12-22T05:58:33.357636"
     },
     "tenthousand:insulated-tech-jacket": {
       "handle": "insulated-tech-jacket",
       "title": "Insulated Tech Jacket",
       "product_type": "Tactical Insulated Jacket",
       "any_available": true,
-      "available_count": 7,
+      "available_count": 6,
       "total_variants": 12,
-      "availability_pct": 58,
+      "availability_pct": 50,
       "created_at": "2026-01-13T14:00:55-05:00",
       "variants": [
         {
@@ -2464,7 +2611,7 @@
         {
           "id": 44687410462807,
           "title": "Black / L",
-          "available": true,
+          "available": false,
           "price": "298.00"
         },
         {
@@ -2480,7 +2627,7 @@
           "price": "298.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642793"
+      "checked_at": "2026-12-22T05:58:33.357664"
     },
     "tenthousand:elite-plus": {
       "handle": "elite-plus",
@@ -2499,7 +2646,7 @@
           "price": "100.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642804"
+      "checked_at": "2026-12-22T05:58:33.357676"
     },
     "tenthousand:sherpa-tech-jacket-2-0": {
       "handle": "sherpa-tech-jacket-2-0",
@@ -2764,7 +2911,7 @@
           "price": "198.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642877"
+      "checked_at": "2026-12-22T05:58:33.357752"
     },
     "tenthousand:tt-yeti-water-bottle": {
       "handle": "tt-yeti-water-bottle",
@@ -2783,7 +2930,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642889"
+      "checked_at": "2026-12-22T05:58:33.357764"
     },
     "tenthousand:resistance-bands": {
       "handle": "resistance-bands",
@@ -2802,7 +2949,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642901"
+      "checked_at": "2026-12-22T05:58:33.357777"
     },
     "tenthousand:swiftwick-x-ten-thousand-sock": {
       "handle": "swiftwick-x-ten-thousand-sock",
@@ -2851,7 +2998,7 @@
           "price": "28.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.642921"
+      "checked_at": "2026-12-22T05:58:33.357797"
     },
     "tenthousand:tactical-utility-short": {
       "handle": "tactical-utility-short",
@@ -3206,16 +3353,16 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643018"
+      "checked_at": "2026-12-22T05:58:33.357896"
     },
     "tenthousand:tech-hoodie": {
       "handle": "tech-hoodie",
       "title": "Interval Fleece Hoodie",
       "product_type": "Tech Hoodie",
       "any_available": true,
-      "available_count": 29,
+      "available_count": 27,
       "total_variants": 48,
-      "availability_pct": 60,
+      "availability_pct": 56,
       "created_at": "2025-10-14T01:40:39-04:00",
       "variants": [
         {
@@ -3491,13 +3638,13 @@
         {
           "id": 44510860410967,
           "title": "Pine / L",
-          "available": true,
+          "available": false,
           "price": "158.00"
         },
         {
           "id": 44510860443735,
           "title": "Pine / XL",
-          "available": true,
+          "available": false,
           "price": "158.00"
         },
         {
@@ -3507,7 +3654,7 @@
           "price": "158.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643101"
+      "checked_at": "2026-12-22T05:58:33.358079"
     },
     "tenthousand:midweight-tech-fleece-short": {
       "handle": "midweight-tech-fleece-short",
@@ -3700,7 +3847,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643156"
+      "checked_at": "2026-12-22T05:58:33.358134"
     },
     "tenthousand:rep-shirt": {
       "handle": "rep-shirt",
@@ -3893,7 +4040,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643214"
+      "checked_at": "2026-12-22T05:58:33.358194"
     },
     "tenthousand:midweight-tech-fleece-jogger": {
       "handle": "midweight-tech-fleece-jogger",
@@ -4194,7 +4341,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643399"
+      "checked_at": "2026-12-22T05:58:33.358280"
     },
     "tenthousand:aaron-levine-tee": {
       "handle": "aaron-levine-tee",
@@ -4243,7 +4390,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643422"
+      "checked_at": "2026-12-22T05:58:33.358300"
     },
     "tenthousand:distance-short-3-inch": {
       "handle": "distance-short-3-inch",
@@ -4292,7 +4439,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643442"
+      "checked_at": "2026-12-22T05:58:33.358320"
     },
     "tenthousand:double-knee-work-pant": {
       "handle": "double-knee-work-pant",
@@ -4353,7 +4500,7 @@
           "price": "178.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643465"
+      "checked_at": "2026-12-22T05:58:33.358343"
     },
     "tenthousand:recover-short": {
       "handle": "recover-short",
@@ -4438,7 +4585,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643492"
+      "checked_at": "2026-12-22T05:58:33.358372"
     },
     "tenthousand:recover-shirt": {
       "handle": "recover-shirt",
@@ -4631,7 +4778,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643602"
+      "checked_at": "2026-12-22T05:58:33.358430"
     },
     "tenthousand:co14-insulated-coaches-jacket": {
       "handle": "co14-insulated-coaches-jacket",
@@ -4716,7 +4863,7 @@
           "price": "248.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643639"
+      "checked_at": "2026-12-22T05:58:33.358461"
     },
     "tenthousand:interval-short-9-inch": {
       "handle": "interval-short-9-inch",
@@ -4837,7 +4984,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643675"
+      "checked_at": "2026-12-22T05:58:33.358499"
     },
     "tenthousand:little-x-interval-short-7-inch": {
       "handle": "little-x-interval-short-7-inch",
@@ -5102,7 +5249,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643744"
+      "checked_at": "2026-12-22T05:58:33.358572"
     },
     "tenthousand:little-x-interval-short-5-inch": {
       "handle": "little-x-interval-short-5-inch",
@@ -5331,7 +5478,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643805"
+      "checked_at": "2026-12-22T05:58:33.358639"
     },
     "tenthousand:little-x-interval-short-9-inch": {
       "handle": "little-x-interval-short-9-inch",
@@ -5380,7 +5527,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643825"
+      "checked_at": "2026-12-22T05:58:33.358659"
     },
     "tenthousand:session-tank": {
       "handle": "session-tank",
@@ -5429,7 +5576,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643845"
+      "checked_at": "2026-12-22T05:58:33.358679"
     },
     "tenthousand:3-4-tight": {
       "handle": "3-4-tight",
@@ -5478,7 +5625,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643863"
+      "checked_at": "2026-12-22T05:58:33.358699"
     },
     "tenthousand:interval-tank": {
       "handle": "interval-tank",
@@ -5857,7 +6004,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.643961"
+      "checked_at": "2026-12-22T05:58:33.358800"
     },
     "tenthousand:interval-muscle-tee": {
       "handle": "interval-muscle-tee",
@@ -6020,7 +6167,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644013"
+      "checked_at": "2026-12-22T05:58:33.358851"
     },
     "tenthousand:tech-hoodie-full-zip": {
       "handle": "tech-hoodie-full-zip",
@@ -6285,7 +6432,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644090"
+      "checked_at": "2026-12-22T05:58:33.358927"
     },
     "tenthousand:delivery-guarantee": {
       "handle": "delivery-guarantee",
@@ -6436,7 +6583,7 @@
           "price": "16.50"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644134"
+      "checked_at": "2026-12-22T05:58:33.358969"
     },
     "tenthousand:digital-gift-card": {
       "handle": "digital-gift-card",
@@ -6473,7 +6620,7 @@
           "price": "200.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644150"
+      "checked_at": "2026-12-22T05:58:33.358984"
     },
     "tenthousand:tactical-short": {
       "handle": "tactical-short",
@@ -6846,7 +6993,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644288"
+      "checked_at": "2026-12-22T05:58:33.359079"
     },
     "tenthousand:tactical-short-5-inch": {
       "handle": "tactical-short-5-inch",
@@ -7219,7 +7366,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644391"
+      "checked_at": "2026-12-22T05:58:33.359174"
     },
     "tenthousand:full-length-tight": {
       "handle": "full-length-tight",
@@ -7268,7 +7415,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644411"
+      "checked_at": "2026-12-22T05:58:33.359194"
     },
     "tenthousand:overzip": {
       "handle": "overzip",
@@ -7485,7 +7632,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644469"
+      "checked_at": "2026-12-22T05:58:33.359258"
     },
     "tenthousand:tactical-hoodie": {
       "handle": "tactical-hoodie",
@@ -7606,7 +7753,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644507"
+      "checked_at": "2026-12-22T05:58:33.359296"
     },
     "tenthousand:hand-grips": {
       "handle": "hand-grips",
@@ -7625,7 +7772,7 @@
           "price": "64.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644519"
+      "checked_at": "2026-12-22T05:58:33.359309"
     },
     "tenthousand:wrist-wraps": {
       "handle": "wrist-wraps",
@@ -7644,7 +7791,7 @@
           "price": "44.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644531"
+      "checked_at": "2026-12-22T05:58:33.359321"
     },
     "tenthousand:al-boxer": {
       "handle": "al-boxer",
@@ -7909,7 +8056,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644605"
+      "checked_at": "2026-12-22T05:58:33.359396"
     },
     "tenthousand:co5-boxer": {
       "handle": "co5-boxer",
@@ -7994,7 +8141,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644632"
+      "checked_at": "2026-12-22T05:58:33.359424"
     },
     "tenthousand:compression-short": {
       "handle": "compression-short",
@@ -8079,7 +8226,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644659"
+      "checked_at": "2026-12-22T05:58:33.359451"
     },
     "tenthousand:distance-full-length-tight": {
       "handle": "distance-full-length-tight",
@@ -8128,7 +8275,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644679"
+      "checked_at": "2026-12-22T05:58:33.359469"
     },
     "tenthousand:session-short-5-inch": {
       "handle": "session-short-5-inch",
@@ -8537,7 +8684,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644790"
+      "checked_at": "2026-12-22T05:58:33.359642"
     },
     "tenthousand:session-short": {
       "handle": "session-short",
@@ -8946,7 +9093,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.644900"
+      "checked_at": "2026-12-22T05:58:33.359777"
     },
     "tenthousand:interval-short-5-inch": {
       "handle": "interval-short-5-inch",
@@ -10003,7 +10150,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645274"
+      "checked_at": "2026-12-22T05:58:33.360159"
     },
     "tenthousand:interval-long-sleeve-shirt": {
       "handle": "interval-long-sleeve-shirt",
@@ -10268,7 +10415,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645355"
+      "checked_at": "2026-12-22T05:58:33.360241"
     },
     "tenthousand:interval-shirt": {
       "handle": "interval-shirt",
@@ -10785,16 +10932,16 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645487"
+      "checked_at": "2026-12-22T05:58:33.360380"
     },
     "tenthousand:interval-short": {
       "handle": "interval-short",
       "title": "Interval Short | 7-inch",
       "product_type": "Interval Short",
       "any_available": true,
-      "available_count": 168,
+      "available_count": 167,
       "total_variants": 228,
-      "availability_pct": 74,
+      "availability_pct": 73,
       "created_at": "2025-10-14T01:19:01-04:00",
       "variants": [
         {
@@ -11292,7 +11439,7 @@
         {
           "id": 43966892572759,
           "title": "Maroon / M / Lined",
-          "available": true,
+          "available": false,
           "price": "98.00"
         },
         {
@@ -12166,7 +12313,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645848"
+      "checked_at": "2026-12-22T05:58:33.360733"
     },
     "tenthousand:rep-short-5-inch": {
       "handle": "rep-short-5-inch",
@@ -12287,7 +12434,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645889"
+      "checked_at": "2026-12-22T05:58:33.360775"
     },
     "tenthousand:rep-short": {
       "handle": "rep-short",
@@ -12552,7 +12699,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.645964"
+      "checked_at": "2026-12-22T05:58:33.360851"
     },
     "tenthousand:foundation-short": {
       "handle": "foundation-short",
@@ -12673,7 +12820,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646000"
+      "checked_at": "2026-12-22T05:58:33.361076"
     },
     "tenthousand:set-short-5-inch": {
       "handle": "set-short-5-inch",
@@ -13118,7 +13265,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646305"
+      "checked_at": "2026-12-22T05:58:33.361237"
     },
     "tenthousand:set-short": {
       "handle": "set-short",
@@ -13455,7 +13602,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646401"
+      "checked_at": "2026-12-22T05:58:33.361329"
     },
     "tenthousand:core-tee": {
       "handle": "core-tee",
@@ -13720,16 +13867,16 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646476"
+      "checked_at": "2026-12-22T05:58:33.361413"
     },
     "tenthousand:field-tee": {
       "handle": "field-tee",
       "title": "Field Tee",
       "product_type": "Tactical Cotton Tee",
       "any_available": true,
-      "available_count": 52,
+      "available_count": 51,
       "total_variants": 66,
-      "availability_pct": 79,
+      "availability_pct": 77,
       "created_at": "2025-10-14T02:05:42-04:00",
       "variants": [
         {
@@ -13945,7 +14092,7 @@
         {
           "id": 42648000594007,
           "title": "Mesa Red / XXL",
-          "available": true,
+          "available": false,
           "price": "68.00"
         },
         {
@@ -14129,7 +14276,7 @@
           "price": "74.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646583"
+      "checked_at": "2026-12-22T05:58:33.361524"
     },
     "tenthousand:session-shirt": {
       "handle": "session-shirt",
@@ -14214,7 +14361,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646611"
+      "checked_at": "2026-12-22T05:58:33.361554"
     },
     "tenthousand:tactical-shirt": {
       "handle": "tactical-shirt",
@@ -14515,7 +14662,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646703"
+      "checked_at": "2026-12-22T05:58:33.361634"
     },
     "tenthousand:interval-pant": {
       "handle": "interval-pant",
@@ -14852,7 +14999,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646793"
+      "checked_at": "2026-12-22T05:58:33.361725"
     },
     "tenthousand:tactical-utility-pant-tall-fit": {
       "handle": "tactical-utility-pant-tall-fit",
@@ -14925,7 +15072,7 @@
           "price": "178.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646820"
+      "checked_at": "2026-12-22T05:58:33.361752"
     },
     "tenthousand:tactical-utility-pant": {
       "handle": "tactical-utility-pant",
@@ -15136,7 +15283,7 @@
           "price": "178.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646877"
+      "checked_at": "2026-12-22T05:58:33.361815"
     },
     "tenthousand:tactical-5-pocket-pant": {
       "handle": "tactical-5-pocket-pant",
@@ -15341,7 +15488,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646936"
+      "checked_at": "2026-12-22T05:58:33.361875"
     },
     "tenthousand:tactical-5-pocket-pant-tall-fit": {
       "handle": "tactical-5-pocket-pant-tall-fit",
@@ -15402,7 +15549,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646959"
+      "checked_at": "2026-12-22T05:58:33.361898"
     },
     "tenthousand:tactical-5-pocket-pant-straight-fit": {
       "handle": "tactical-5-pocket-pant-straight-fit",
@@ -15511,7 +15658,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.646993"
+      "checked_at": "2026-12-22T05:58:33.361933"
     },
     "tenthousand:tactical-waterproof-shell-jacket": {
       "handle": "tactical-waterproof-shell-jacket",
@@ -15632,7 +15779,7 @@
           "price": "298.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.647029"
+      "checked_at": "2026-12-22T05:58:33.361972"
     },
     "tenthousand:tactical-waterproof-hoodie": {
       "handle": "tactical-waterproof-hoodie",
@@ -15717,7 +15864,7 @@
           "price": "298.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:10.647056"
+      "checked_at": "2026-12-22T05:58:33.362000"
     },
     "outdoor_voices:w-echo-3-5-short-surf": {
       "handle": "w-echo-3-5-short-surf",
@@ -15760,7 +15907,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915028"
+      "checked_at": "2026-12-22T05:58:35.039700"
     },
     "outdoor_voices:gemini-high-rise-short-grass": {
       "handle": "gemini-high-rise-short-grass",
@@ -15803,7 +15950,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915084"
+      "checked_at": "2026-12-22T05:58:35.039756"
     },
     "outdoor_voices:w-jog-jacket-rainstorm-blur": {
       "handle": "w-jog-jacket-rainstorm-blur",
@@ -15864,7 +16011,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915110"
+      "checked_at": "2026-12-22T05:58:35.039781"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-surf": {
       "handle": "w-lightspeed-minimal-3-skort-surf",
@@ -15907,7 +16054,7 @@
           "price": "54.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915130"
+      "checked_at": "2026-12-22T05:58:35.039800"
     },
     "outdoor_voices:recfleece-snap-jacket-sorbet": {
       "handle": "recfleece-snap-jacket-sorbet",
@@ -15950,7 +16097,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915150"
+      "checked_at": "2026-12-22T05:58:35.039818"
     },
     "outdoor_voices:recfleece-1-4-zip-balsam": {
       "handle": "recfleece-1-4-zip-balsam",
@@ -15993,7 +16140,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915167"
+      "checked_at": "2026-12-22T05:58:35.039837"
     },
     "outdoor_voices:w-candy-fleece-snap-jacket-storm": {
       "handle": "w-candy-fleece-snap-jacket-storm",
@@ -16066,7 +16213,7 @@
           "price": "56.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915195"
+      "checked_at": "2026-12-22T05:58:35.039864"
     },
     "outdoor_voices:w-recfleece-snap-jacket-moonstone": {
       "handle": "w-recfleece-snap-jacket-moonstone",
@@ -16139,7 +16286,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915222"
+      "checked_at": "2026-12-22T05:58:35.039891"
     },
     "outdoor_voices:recfleece-snap-jacket-soil": {
       "handle": "recfleece-snap-jacket-soil",
@@ -16182,7 +16329,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915241"
+      "checked_at": "2026-12-22T05:58:35.039910"
     },
     "outdoor_voices:w-ride-pant-storm": {
       "handle": "w-ride-pant-storm",
@@ -16225,7 +16372,7 @@
           "price": "56.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915259"
+      "checked_at": "2026-12-22T05:58:35.039928"
     },
     "outdoor_voices:w-doing-things-3-skort-black": {
       "handle": "w-doing-things-3-skort-black",
@@ -16268,7 +16415,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915277"
+      "checked_at": "2026-12-22T05:58:35.039946"
     },
     "outdoor_voices:w-doing-things-3-skort-yucca": {
       "handle": "w-doing-things-3-skort-yucca",
@@ -16311,7 +16458,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915296"
+      "checked_at": "2026-12-22T05:58:35.039964"
     },
     "outdoor_voices:w-rectrek-pant-laurel-wreath": {
       "handle": "w-rectrek-pant-laurel-wreath",
@@ -16372,7 +16519,7 @@
           "price": "19.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915319"
+      "checked_at": "2026-12-22T05:58:35.039987"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-kelp-khaki-bone": {
       "handle": "w-rectrek-zip-off-pant-kelp-khaki-bone",
@@ -16433,7 +16580,7 @@
           "price": "29.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915342"
+      "checked_at": "2026-12-22T05:58:35.040009"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-bone": {
       "handle": "w-rectrek-zip-off-pant-bone",
@@ -16524,7 +16671,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915371"
+      "checked_at": "2026-12-22T05:58:35.040038"
     },
     "outdoor_voices:w-court-skort-4-5in-delphinium": {
       "handle": "w-court-skort-4-5in-delphinium",
@@ -16585,7 +16732,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915393"
+      "checked_at": "2026-12-22T05:58:35.040060"
     },
     "outdoor_voices:w-frostknit-7-8-legging-ov-blue": {
       "handle": "w-frostknit-7-8-legging-ov-blue",
@@ -16646,7 +16793,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915415"
+      "checked_at": "2026-12-22T05:58:35.040080"
     },
     "outdoor_voices:w-cloudknit-hoodie-navy": {
       "handle": "w-cloudknit-hoodie-navy",
@@ -16707,7 +16854,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915437"
+      "checked_at": "2026-12-22T05:58:35.040103"
     },
     "outdoor_voices:m-rectrek-pant-space": {
       "handle": "m-rectrek-pant-space",
@@ -16768,7 +16915,7 @@
           "price": "29.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915459"
+      "checked_at": "2026-12-22T05:58:35.040123"
     },
     "outdoor_voices:w-doing-things-2-5in-short-ov-blue": {
       "handle": "w-doing-things-2-5in-short-ov-blue",
@@ -16829,7 +16976,7 @@
           "price": "9.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915481"
+      "checked_at": "2026-12-22T05:58:35.040144"
     },
     "outdoor_voices:w-cloudknit-wide-pant-oatmeal": {
       "handle": "w-cloudknit-wide-pant-oatmeal",
@@ -16890,7 +17037,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915505"
+      "checked_at": "2026-12-22T05:58:35.040166"
     },
     "outdoor_voices:w-cloudknit-wide-pant-mocha": {
       "handle": "w-cloudknit-wide-pant-mocha",
@@ -16951,7 +17098,7 @@
           "price": "39.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915528"
+      "checked_at": "2026-12-22T05:58:35.040188"
     },
     "outdoor_voices:m-cloudknit-tank-herbaceous": {
       "handle": "m-cloudknit-tank-herbaceous",
@@ -16994,7 +17141,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915609"
+      "checked_at": "2026-12-22T05:58:35.040208"
     },
     "outdoor_voices:w-superformtm-rib-kick-flare-java": {
       "handle": "w-superformtm-rib-kick-flare-java",
@@ -17055,7 +17202,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915635"
+      "checked_at": "2026-12-22T05:58:35.040231"
     },
     "outdoor_voices:m-primofleece-full-zip-2-pickle-olive-branch": {
       "handle": "m-primofleece-full-zip-2-pickle-olive-branch",
@@ -17116,7 +17263,7 @@
           "price": "29.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915659"
+      "checked_at": "2026-12-22T05:58:35.040254"
     },
     "outdoor_voices:m-cloudknit-lounge-pant-charcoal": {
       "handle": "m-cloudknit-lounge-pant-charcoal",
@@ -17171,7 +17318,7 @@
           "price": "29.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915679"
+      "checked_at": "2026-12-22T05:58:35.040275"
     },
     "outdoor_voices:recfleece-kids-snap-up-oyster": {
       "handle": "recfleece-kids-snap-up-oyster",
@@ -17214,7 +17361,7 @@
           "price": "9.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915698"
+      "checked_at": "2026-12-22T05:58:35.040293"
     },
     "outdoor_voices:m-windbreaker-jacket-3-tea-tree-elmwood-seaside": {
       "handle": "m-windbreaker-jacket-3-tea-tree-elmwood-seaside",
@@ -17275,7 +17422,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915722"
+      "checked_at": "2026-12-22T05:58:35.040315"
     },
     "outdoor_voices:w-cloudknit-high-rise-wide-leg-pant-charcoal": {
       "handle": "w-cloudknit-high-rise-wide-leg-pant-charcoal",
@@ -17318,7 +17465,7 @@
           "price": "54.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915741"
+      "checked_at": "2026-12-22T05:58:35.040333"
     },
     "outdoor_voices:w-seamlesssmooth-45-short-black-evergreen": {
       "handle": "w-seamlesssmooth-45-short-black-evergreen",
@@ -17367,7 +17514,7 @@
           "price": "23.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915763"
+      "checked_at": "2026-12-22T05:58:35.040353"
     },
     "outdoor_voices:w-jog-pant-black": {
       "handle": "w-jog-pant-black",
@@ -17428,7 +17575,7 @@
           "price": "29.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915785"
+      "checked_at": "2026-12-22T05:58:35.040375"
     },
     "outdoor_voices:w-zephyr-3-skort-mojave-haze": {
       "handle": "w-zephyr-3-skort-mojave-haze",
@@ -17489,7 +17636,7 @@
           "price": "16.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915808"
+      "checked_at": "2026-12-22T05:58:35.040397"
     },
     "outdoor_voices:w-nimbus-relaxed-sweatpant-faded-sky": {
       "handle": "w-nimbus-relaxed-sweatpant-faded-sky",
@@ -17550,7 +17697,7 @@
           "price": "44.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915831"
+      "checked_at": "2026-12-22T05:58:35.040419"
     },
     "outdoor_voices:w-seamlesssmooth-78-legging-black-evergreen": {
       "handle": "w-seamlesssmooth-78-legging-black-evergreen",
@@ -17599,7 +17746,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915850"
+      "checked_at": "2026-12-22T05:58:35.040437"
     },
     "outdoor_voices:m-jog-pant-reservoir": {
       "handle": "m-jog-pant-reservoir",
@@ -17660,7 +17807,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915871"
+      "checked_at": "2026-12-22T05:58:35.040459"
     },
     "outdoor_voices:m-jog-pant-dark-olive": {
       "handle": "m-jog-pant-dark-olive",
@@ -17721,7 +17868,7 @@
           "price": "19.95"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915893"
+      "checked_at": "2026-12-22T05:58:35.040480"
     },
     "outdoor_voices:w-puffer-vest-war-plum": {
       "handle": "w-puffer-vest-war-plum",
@@ -17770,7 +17917,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915913"
+      "checked_at": "2026-12-22T05:58:35.040500"
     },
     "outdoor_voices:w-puffer-vest-nacreous-clouds": {
       "handle": "w-puffer-vest-nacreous-clouds",
@@ -17819,7 +17966,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915932"
+      "checked_at": "2026-12-22T05:58:35.040519"
     },
     "outdoor_voices:w-puffer-vest-mocha": {
       "handle": "w-puffer-vest-mocha",
@@ -17868,7 +18015,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915950"
+      "checked_at": "2026-12-22T05:58:35.040539"
     },
     "outdoor_voices:w-puffer-vest-black": {
       "handle": "w-puffer-vest-black",
@@ -17917,7 +18064,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915970"
+      "checked_at": "2026-12-22T05:58:35.040557"
     },
     "outdoor_voices:m-insulated-jacket-navy-iris": {
       "handle": "m-insulated-jacket-navy-iris",
@@ -17960,7 +18107,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.915987"
+      "checked_at": "2026-12-22T05:58:35.040574"
     },
     "outdoor_voices:m-insulated-jacket-forged-iron": {
       "handle": "m-insulated-jacket-forged-iron",
@@ -18003,7 +18150,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916006"
+      "checked_at": "2026-12-22T05:58:35.040593"
     },
     "outdoor_voices:m-insulated-jacket-black": {
       "handle": "m-insulated-jacket-black",
@@ -18046,7 +18193,7 @@
           "price": "102.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916025"
+      "checked_at": "2026-12-22T05:58:35.040610"
     },
     "outdoor_voices:m-sherpa-jacket-red-mahogany-navy": {
       "handle": "m-sherpa-jacket-red-mahogany-navy",
@@ -18095,7 +18242,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916284"
+      "checked_at": "2026-12-22T05:58:35.040647"
     },
     "outdoor_voices:m-sherpa-jacket-navy-iris": {
       "handle": "m-sherpa-jacket-navy-iris",
@@ -18144,7 +18291,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916307"
+      "checked_at": "2026-12-22T05:58:35.040666"
     },
     "outdoor_voices:m-sherpa-jacket-chinois-green-mediterranean": {
       "handle": "m-sherpa-jacket-chinois-green-mediterranean",
@@ -18193,7 +18340,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916327"
+      "checked_at": "2026-12-22T05:58:35.040686"
     },
     "outdoor_voices:m-sherpa-jacket-black": {
       "handle": "m-sherpa-jacket-black",
@@ -18242,7 +18389,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916346"
+      "checked_at": "2026-12-22T05:58:35.040706"
     },
     "outdoor_voices:m-rectrek-jacket-navy-iris": {
       "handle": "m-rectrek-jacket-navy-iris",
@@ -18291,7 +18438,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916366"
+      "checked_at": "2026-12-22T05:58:35.040725"
     },
     "outdoor_voices:m-rectrek-jacket-forest-night": {
       "handle": "m-rectrek-jacket-forest-night",
@@ -18340,7 +18487,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916385"
+      "checked_at": "2026-12-22T05:58:35.040744"
     },
     "outdoor_voices:m-rectrek-jacket-black": {
       "handle": "m-rectrek-jacket-black",
@@ -18389,7 +18536,7 @@
           "price": "88.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916405"
+      "checked_at": "2026-12-22T05:58:35.040762"
     },
     "outdoor_voices:m-sunday-short-earth": {
       "handle": "m-sunday-short-earth",
@@ -18432,7 +18579,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916424"
+      "checked_at": "2026-12-22T05:58:35.040779"
     },
     "outdoor_voices:m-sunday-sweatpant-earth": {
       "handle": "m-sunday-sweatpant-earth",
@@ -18475,7 +18622,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916443"
+      "checked_at": "2026-12-22T05:58:35.040797"
     },
     "outdoor_voices:gloss-puffer-moonlight": {
       "handle": "gloss-puffer-moonlight",
@@ -18491,34 +18638,34 @@
           "id": 44334008008782,
           "title": "Moonlight / XS",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334008041550,
           "title": "Moonlight / S",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334008074318,
           "title": "Moonlight / M",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334008107086,
           "title": "Moonlight / L",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334008139854,
           "title": "Moonlight / XL",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916501"
+      "checked_at": "2026-12-22T05:58:35.040816"
     },
     "outdoor_voices:gloss-puffer-lilac-swirl": {
       "handle": "gloss-puffer-lilac-swirl",
@@ -18534,34 +18681,34 @@
           "id": 44334007844942,
           "title": "Lilac Swirl / XS",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007877710,
           "title": "Lilac Swirl / S",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007910478,
           "title": "Lilac Swirl / M",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007943246,
           "title": "Lilac Swirl / L",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007976014,
           "title": "Lilac Swirl / XL",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916519"
+      "checked_at": "2026-12-22T05:58:35.040832"
     },
     "outdoor_voices:gloss-puffer-berry-baby": {
       "handle": "gloss-puffer-berry-baby",
@@ -18577,34 +18724,34 @@
           "id": 44334007681102,
           "title": "Berry Baby / XS",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007713870,
           "title": "Berry Baby / S",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007746638,
           "title": "Berry Baby / M",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007779406,
           "title": "Berry Baby / L",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007812174,
           "title": "Berry Baby / XL",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916538"
+      "checked_at": "2026-12-22T05:58:35.040850"
     },
     "outdoor_voices:gloss-puffer-baby": {
       "handle": "gloss-puffer-baby",
@@ -18620,34 +18767,34 @@
           "id": 44334007484494,
           "title": "Baby / XS",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007517262,
           "title": "Baby / S",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007550030,
           "title": "Baby / M",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007582798,
           "title": "Baby / L",
           "available": false,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 44334007615566,
           "title": "Baby / XL",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916556"
+      "checked_at": "2026-12-22T05:58:35.040868"
     },
     "outdoor_voices:gloss-puffer-black": {
       "handle": "gloss-puffer-black",
@@ -18663,34 +18810,34 @@
           "id": 43037632200782,
           "title": "Black / XS",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 43037632233550,
           "title": "Black / S",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 43037632266318,
           "title": "Black / M",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 43037632299086,
           "title": "Black / L",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         },
         {
           "id": 43037632331854,
           "title": "Black / XL",
           "available": true,
-          "price": "248.00"
+          "price": "237.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916574"
+      "checked_at": "2026-12-22T05:58:35.040886"
     },
     "outdoor_voices:w-rectrek-29-pant-soil": {
       "handle": "w-rectrek-29-pant-soil",
@@ -18733,7 +18880,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916591"
+      "checked_at": "2026-12-22T05:58:35.040904"
     },
     "outdoor_voices:w-rectrek-26-pant-mint-dust": {
       "handle": "w-rectrek-26-pant-mint-dust",
@@ -18776,7 +18923,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916610"
+      "checked_at": "2026-12-22T05:58:35.040924"
     },
     "outdoor_voices:w-rectrek-cargo-short-soil": {
       "handle": "w-rectrek-cargo-short-soil",
@@ -18819,7 +18966,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916629"
+      "checked_at": "2026-12-22T05:58:35.040942"
     },
     "outdoor_voices:w-rectrek-cargo-short-dark-storm": {
       "handle": "w-rectrek-cargo-short-dark-storm",
@@ -18862,7 +19009,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916647"
+      "checked_at": "2026-12-22T05:58:35.040960"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-soil": {
       "handle": "w-rectrek-zip-off-pant-soil",
@@ -18905,7 +19052,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916666"
+      "checked_at": "2026-12-22T05:58:35.040978"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-eucalyptus-sky-mint-dust": {
       "handle": "w-rectrek-zip-off-pant-eucalyptus-sky-mint-dust",
@@ -18948,7 +19095,7 @@
           "price": "158.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916685"
+      "checked_at": "2026-12-22T05:58:35.040997"
     },
     "outdoor_voices:w-rectrek-zip-pant-pink-dust-soil": {
       "handle": "w-rectrek-zip-pant-pink-dust-soil",
@@ -18991,7 +19138,7 @@
           "price": "148.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916703"
+      "checked_at": "2026-12-22T05:58:35.041014"
     },
     "outdoor_voices:w-rectrek-zip-pant-pink-dust-black-multi": {
       "handle": "w-rectrek-zip-pant-pink-dust-black-multi",
@@ -19034,7 +19181,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916721"
+      "checked_at": "2026-12-22T05:58:35.041032"
     },
     "outdoor_voices:w-rectrek-cargo-pant-soil": {
       "handle": "w-rectrek-cargo-pant-soil",
@@ -19077,7 +19224,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916740"
+      "checked_at": "2026-12-22T05:58:35.041051"
     },
     "outdoor_voices:w-rectrek-cargo-pant-mint-dust": {
       "handle": "w-rectrek-cargo-pant-mint-dust",
@@ -19120,7 +19267,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916758"
+      "checked_at": "2026-12-22T05:58:35.041069"
     },
     "outdoor_voices:w-rectrek-cargo-pant-dark-storm": {
       "handle": "w-rectrek-cargo-pant-dark-storm",
@@ -19163,7 +19310,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916775"
+      "checked_at": "2026-12-22T05:58:35.041087"
     },
     "outdoor_voices:m-rectrek-zip-off-pant-soil": {
       "handle": "m-rectrek-zip-off-pant-soil",
@@ -19206,7 +19353,7 @@
           "price": "188.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916794"
+      "checked_at": "2026-12-22T05:58:35.041104"
     },
     "outdoor_voices:m-rectrek-pant-soil": {
       "handle": "m-rectrek-pant-soil",
@@ -19249,7 +19396,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916812"
+      "checked_at": "2026-12-22T05:58:35.041121"
     },
     "outdoor_voices:m-rectrek-pant-dark-storm": {
       "handle": "m-rectrek-pant-dark-storm",
@@ -19292,7 +19439,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916830"
+      "checked_at": "2026-12-22T05:58:35.041139"
     },
     "outdoor_voices:m-rectrek-cargo-pant-soil": {
       "handle": "m-rectrek-cargo-pant-soil",
@@ -19335,7 +19482,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916849"
+      "checked_at": "2026-12-22T05:58:35.041157"
     },
     "outdoor_voices:m-rectrek-cargo-pant-dark-storm": {
       "handle": "m-rectrek-cargo-pant-dark-storm",
@@ -19378,7 +19525,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916866"
+      "checked_at": "2026-12-22T05:58:35.041175"
     },
     "outdoor_voices:m-rectrek-cargo-short-soil": {
       "handle": "m-rectrek-cargo-short-soil",
@@ -19421,7 +19568,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916883"
+      "checked_at": "2026-12-22T05:58:35.041192"
     },
     "outdoor_voices:m-rectrek-cargo-short-dark-storm": {
       "handle": "m-rectrek-cargo-short-dark-storm",
@@ -19464,7 +19611,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916901"
+      "checked_at": "2026-12-22T05:58:35.041208"
     },
     "outdoor_voices:w-everyday-shortsleeve-mint-dust": {
       "handle": "w-everyday-shortsleeve-mint-dust",
@@ -19507,7 +19654,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916920"
+      "checked_at": "2026-12-22T05:58:35.041226"
     },
     "outdoor_voices:w-everyday-shortsleeve-blue-gum": {
       "handle": "w-everyday-shortsleeve-blue-gum",
@@ -19550,7 +19697,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916938"
+      "checked_at": "2026-12-22T05:58:35.041244"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-eucalyptus": {
       "handle": "m-everyday-classic-shortsleeve-eucalyptus",
@@ -19593,7 +19740,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916957"
+      "checked_at": "2026-12-22T05:58:35.041262"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-blue-gum": {
       "handle": "m-everyday-classic-shortsleeve-blue-gum",
@@ -19636,7 +19783,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.916975"
+      "checked_at": "2026-12-22T05:58:35.041279"
     },
     "outdoor_voices:w-rectrek-cargo-pant-milk-stone": {
       "handle": "w-rectrek-cargo-pant-milk-stone",
@@ -19709,7 +19856,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917001"
+      "checked_at": "2026-12-22T05:58:35.041305"
     },
     "outdoor_voices:w-rectrek-cargo-pant-black": {
       "handle": "w-rectrek-cargo-pant-black",
@@ -19782,7 +19929,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917029"
+      "checked_at": "2026-12-22T05:58:35.041331"
     },
     "outdoor_voices:m-rectrek-zip-off-pant-navy": {
       "handle": "m-rectrek-zip-off-pant-navy",
@@ -19825,7 +19972,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917048"
+      "checked_at": "2026-12-22T05:58:35.041349"
     },
     "outdoor_voices:m-thinkfast-mesh-muscle-tank-black": {
       "handle": "m-thinkfast-mesh-muscle-tank-black",
@@ -19916,7 +20063,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917078"
+      "checked_at": "2026-12-22T05:58:35.041380"
     },
     "outdoor_voices:w-cloudknit-cami-charcoal": {
       "handle": "w-cloudknit-cami-charcoal",
@@ -19989,7 +20136,7 @@
           "price": "34.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917104"
+      "checked_at": "2026-12-22T05:58:35.041406"
     },
     "outdoor_voices:w-thinkfast-mesh-muscle-tank-black": {
       "handle": "w-thinkfast-mesh-muscle-tank-black",
@@ -20032,7 +20179,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917123"
+      "checked_at": "2026-12-22T05:58:35.041426"
     },
     "outdoor_voices:w-doing-things-bra-forest": {
       "handle": "w-doing-things-bra-forest",
@@ -20075,7 +20222,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917140"
+      "checked_at": "2026-12-22T05:58:35.041445"
     },
     "outdoor_voices:w-techsweat-3-5-short-darkbay-polka-dot": {
       "handle": "w-techsweat-3-5-short-darkbay-polka-dot",
@@ -20118,7 +20265,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917337"
+      "checked_at": "2026-12-22T05:58:35.041891"
     },
     "outdoor_voices:w-hudson-2-5-short-forest": {
       "handle": "w-hudson-2-5-short-forest",
@@ -20161,7 +20308,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917359"
+      "checked_at": "2026-12-22T05:58:35.041921"
     },
     "outdoor_voices:w-doing-things-bra-darkbay-polka-dot": {
       "handle": "w-doing-things-bra-darkbay-polka-dot",
@@ -20204,7 +20351,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917379"
+      "checked_at": "2026-12-22T05:58:35.041940"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-forest": {
       "handle": "w-techsweat-core-7-8-legging-forest",
@@ -20247,7 +20394,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917397"
+      "checked_at": "2026-12-22T05:58:35.041959"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-darkbay-polka-dot": {
       "handle": "w-techsweat-core-7-8-legging-darkbay-polka-dot",
@@ -20290,7 +20437,7 @@
           "price": "128.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917416"
+      "checked_at": "2026-12-22T05:58:35.041978"
     },
     "outdoor_voices:w-techsweat-3-5-short-polka-dot": {
       "handle": "w-techsweat-3-5-short-polka-dot",
@@ -20333,7 +20480,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917434"
+      "checked_at": "2026-12-22T05:58:35.041997"
     },
     "outdoor_voices:w-doing-things-bra-polka-dot": {
       "handle": "w-doing-things-bra-polka-dot",
@@ -20376,7 +20523,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917452"
+      "checked_at": "2026-12-22T05:58:35.042016"
     },
     "outdoor_voices:w-cloudknit-sweatpant-navy": {
       "handle": "w-cloudknit-sweatpant-navy",
@@ -20497,7 +20644,7 @@
           "price": "52.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917490"
+      "checked_at": "2026-12-22T05:58:35.042054"
     },
     "outdoor_voices:w-cloudknit-flared-legging-black": {
       "handle": "w-cloudknit-flared-legging-black",
@@ -20540,7 +20687,7 @@
           "price": "60.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917508"
+      "checked_at": "2026-12-22T05:58:35.042073"
     },
     "outdoor_voices:w-cloudknit-flared-legging-dark-storm": {
       "handle": "w-cloudknit-flared-legging-dark-storm",
@@ -20583,7 +20730,7 @@
           "price": "60.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917526"
+      "checked_at": "2026-12-22T05:58:35.042093"
     },
     "outdoor_voices:w-cloudknit-off-shoulder-black": {
       "handle": "w-cloudknit-off-shoulder-black",
@@ -20626,22 +20773,22 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917544"
+      "checked_at": "2026-12-22T05:58:35.042111"
     },
     "outdoor_voices:w-cloudknit-off-shoulder-dark-storm": {
       "handle": "w-cloudknit-off-shoulder-dark-storm",
       "title": "CloudKnit Off Shoulder Top",
       "product_type": "Shortsleeve",
       "any_available": true,
-      "available_count": 3,
+      "available_count": 4,
       "total_variants": 5,
-      "availability_pct": 60,
+      "availability_pct": 80,
       "created_at": "2026-09-10T10:33:04-04:00",
       "variants": [
         {
           "id": 44304820961358,
           "title": "Dark Storm / XS",
-          "available": false,
+          "available": true,
           "price": "58.00"
         },
         {
@@ -20669,7 +20816,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917562"
+      "checked_at": "2026-12-22T05:58:35.042129"
     },
     "outdoor_voices:w-techsweat-3-5-short-night": {
       "handle": "w-techsweat-3-5-short-night",
@@ -20712,7 +20859,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917581"
+      "checked_at": "2026-12-22T05:58:35.042148"
     },
     "outdoor_voices:w-desert-shirt-salt": {
       "handle": "w-desert-shirt-salt",
@@ -20755,7 +20902,7 @@
           "price": "57.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917598"
+      "checked_at": "2026-12-22T05:58:35.042166"
     },
     "outdoor_voices:w-desert-pant-salt": {
       "handle": "w-desert-pant-salt",
@@ -20798,7 +20945,7 @@
           "price": "67.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917618"
+      "checked_at": "2026-12-22T05:58:35.042185"
     },
     "outdoor_voices:w-ride-pant-plaid": {
       "handle": "w-ride-pant-plaid",
@@ -20841,16 +20988,16 @@
           "price": "198.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917636"
+      "checked_at": "2026-12-22T05:58:35.042203"
     },
     "outdoor_voices:w-rectrek-zip-pant-pink-dust": {
       "handle": "w-rectrek-zip-pant-pink-dust",
       "title": "RecTrek Zip Pant",
       "product_type": "Pants",
       "any_available": true,
-      "available_count": 4,
+      "available_count": 3,
       "total_variants": 5,
-      "availability_pct": 80,
+      "availability_pct": 60,
       "created_at": "2026-02-04T16:06:47-05:00",
       "variants": [
         {
@@ -20862,7 +21009,7 @@
         {
           "id": 43425609384014,
           "title": "Pink Dust / S",
-          "available": true,
+          "available": false,
           "price": "148.00"
         },
         {
@@ -20884,7 +21031,7 @@
           "price": "148.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917654"
+      "checked_at": "2026-12-22T05:58:35.042221"
     },
     "outdoor_voices:w-club-polo-dusty-pink-stripe": {
       "handle": "w-club-polo-dusty-pink-stripe",
@@ -20927,7 +21074,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917673"
+      "checked_at": "2026-12-22T05:58:35.042238"
     },
     "outdoor_voices:w-waffle-baby-tee-dusty-pink": {
       "handle": "w-waffle-baby-tee-dusty-pink",
@@ -20970,7 +21117,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917692"
+      "checked_at": "2026-12-22T05:58:35.042256"
     },
     "outdoor_voices:w-waffle-baby-tee-white": {
       "handle": "w-waffle-baby-tee-white",
@@ -21013,7 +21160,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917710"
+      "checked_at": "2026-12-22T05:58:35.042274"
     },
     "outdoor_voices:w-energy-dress-botanical": {
       "handle": "w-energy-dress-botanical",
@@ -21056,7 +21203,7 @@
           "price": "118.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917728"
+      "checked_at": "2026-12-22T05:58:35.042292"
     },
     "outdoor_voices:w-the-volley-dress-sea-green": {
       "handle": "w-the-volley-dress-sea-green",
@@ -21117,7 +21264,7 @@
           "price": "31.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917749"
+      "checked_at": "2026-12-22T05:58:35.042314"
     },
     "outdoor_voices:w-the-volley-dress-camellia": {
       "handle": "w-the-volley-dress-camellia",
@@ -21178,7 +21325,7 @@
           "price": "31.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917770"
+      "checked_at": "2026-12-22T05:58:35.042335"
     },
     "outdoor_voices:w-thinkfast-mesh-cropped-muscle-tank-snapdragon": {
       "handle": "w-thinkfast-mesh-cropped-muscle-tank-snapdragon",
@@ -21239,7 +21386,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917793"
+      "checked_at": "2026-12-22T05:58:35.042358"
     },
     "outdoor_voices:w-superform-crop-top-laurel-wreath": {
       "handle": "w-superform-crop-top-laurel-wreath",
@@ -21282,7 +21429,7 @@
           "price": "16.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917811"
+      "checked_at": "2026-12-22T05:58:35.042375"
     },
     "outdoor_voices:w-venus-crop-top-midnight": {
       "handle": "w-venus-crop-top-midnight",
@@ -21325,7 +21472,7 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917829"
+      "checked_at": "2026-12-22T05:58:35.042392"
     },
     "outdoor_voices:w-venus-crop-top-delphinium": {
       "handle": "w-venus-crop-top-delphinium",
@@ -21386,7 +21533,7 @@
           "price": "32.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917851"
+      "checked_at": "2026-12-22T05:58:35.042416"
     },
     "outdoor_voices:w-venus-crop-top-black-navy-graphite": {
       "handle": "w-venus-crop-top-black-navy-graphite",
@@ -21447,7 +21594,7 @@
           "price": "23.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917873"
+      "checked_at": "2026-12-22T05:58:35.042439"
     },
     "outdoor_voices:w-doing-things-bra-baltic": {
       "handle": "w-doing-things-bra-baltic",
@@ -21490,7 +21637,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917891"
+      "checked_at": "2026-12-22T05:58:35.042459"
     },
     "outdoor_voices:m-thinkfast-vent-tank-navy": {
       "handle": "m-thinkfast-vent-tank-navy",
@@ -21539,7 +21686,7 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917911"
+      "checked_at": "2026-12-22T05:58:35.042479"
     },
     "outdoor_voices:m-thinkfast-vent-tank-black": {
       "handle": "m-thinkfast-vent-tank-black",
@@ -21588,7 +21735,7 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917929"
+      "checked_at": "2026-12-22T05:58:35.042499"
     },
     "outdoor_voices:w-the-exercise-3in-skort-evergreen-floral": {
       "handle": "w-the-exercise-3in-skort-evergreen-floral",
@@ -21649,7 +21796,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917951"
+      "checked_at": "2026-12-22T05:58:35.042521"
     },
     "outdoor_voices:w-the-exercise-3in-skort-navy": {
       "handle": "w-the-exercise-3in-skort-navy",
@@ -21710,7 +21857,7 @@
           "price": "26.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917973"
+      "checked_at": "2026-12-22T05:58:35.042545"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-lava": {
       "handle": "w-lightspeed-minimal-3-skort-lava",
@@ -21771,7 +21918,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.917994"
+      "checked_at": "2026-12-22T05:58:35.042567"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-black": {
       "handle": "w-lightspeed-minimal-3-skort-black",
@@ -21832,7 +21979,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918016"
+      "checked_at": "2026-12-22T05:58:35.042588"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-dark-olive": {
       "handle": "w-lightspeed-minimal-3-skort-dark-olive",
@@ -21893,7 +22040,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918037"
+      "checked_at": "2026-12-22T05:58:35.042609"
     },
     "outdoor_voices:w-zephyr-3-skort-wildflower-haze": {
       "handle": "w-zephyr-3-skort-wildflower-haze",
@@ -21954,7 +22101,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918058"
+      "checked_at": "2026-12-22T05:58:35.042632"
     },
     "outdoor_voices:w-zephyr-3-short-lava": {
       "handle": "w-zephyr-3-short-lava",
@@ -22015,7 +22162,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918079"
+      "checked_at": "2026-12-22T05:58:35.042652"
     },
     "outdoor_voices:w-solarcool-3-short-unlined-orchid-check": {
       "handle": "w-solarcool-3-short-unlined-orchid-check",
@@ -22058,7 +22205,7 @@
           "price": "33.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918098"
+      "checked_at": "2026-12-22T05:58:35.042670"
     },
     "outdoor_voices:w-solarcool-3-short-unlined-coastal-shade": {
       "handle": "w-solarcool-3-short-unlined-coastal-shade",
@@ -22107,7 +22254,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918118"
+      "checked_at": "2026-12-22T05:58:35.042689"
     },
     "outdoor_voices:w-solarcool-3-short-unlined-stream": {
       "handle": "w-solarcool-3-short-unlined-stream",
@@ -22150,7 +22297,7 @@
           "price": "19.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918137"
+      "checked_at": "2026-12-22T05:58:35.042707"
     },
     "outdoor_voices:w-lightspeed-3-short-rainstorm-blur": {
       "handle": "w-lightspeed-3-short-rainstorm-blur",
@@ -22193,7 +22340,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918156"
+      "checked_at": "2026-12-22T05:58:35.042725"
     },
     "outdoor_voices:w-cloudknit-35-lounge-short-lemon-water": {
       "handle": "w-cloudknit-35-lounge-short-lemon-water",
@@ -22236,7 +22383,7 @@
           "price": "33.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918174"
+      "checked_at": "2026-12-22T05:58:35.042743"
     },
     "outdoor_voices:w-cloudknit-35-lounge-short-black": {
       "handle": "w-cloudknit-35-lounge-short-black",
@@ -22297,7 +22444,7 @@
           "price": "18.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918196"
+      "checked_at": "2026-12-22T05:58:35.042766"
     },
     "outdoor_voices:w-superformtm-rib-kick-flare-laurel-wreath": {
       "handle": "w-superformtm-rib-kick-flare-laurel-wreath",
@@ -22358,7 +22505,7 @@
           "price": "68.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918219"
+      "checked_at": "2026-12-22T05:58:35.042788"
     },
     "outdoor_voices:w-superformtm-rib-kick-flare-black": {
       "handle": "w-superformtm-rib-kick-flare-black",
@@ -22419,7 +22566,7 @@
           "price": "38.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918241"
+      "checked_at": "2026-12-22T05:58:35.042811"
     },
     "outdoor_voices:w-freeform-5in-short-black": {
       "handle": "w-freeform-5in-short-black",
@@ -22480,7 +22627,7 @@
           "price": "22.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918264"
+      "checked_at": "2026-12-22T05:58:35.042834"
     },
     "outdoor_voices:w-superform-rib-flare-pant-black": {
       "handle": "w-superform-rib-flare-pant-black",
@@ -22541,7 +22688,7 @@
           "price": "68.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918287"
+      "checked_at": "2026-12-22T05:58:35.042857"
     },
     "outdoor_voices:w-zephyr-pant-laurel-wreath": {
       "handle": "w-zephyr-pant-laurel-wreath",
@@ -22602,7 +22749,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918310"
+      "checked_at": "2026-12-22T05:58:35.042881"
     },
     "outdoor_voices:w-court-skort-4-5in-dove-ash": {
       "handle": "w-court-skort-4-5in-dove-ash",
@@ -22693,7 +22840,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918337"
+      "checked_at": "2026-12-22T05:58:35.042912"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-tea-tree-calcite-milk-stone": {
       "handle": "w-rectrek-zip-off-pant-tea-tree-calcite-milk-stone",
@@ -22754,7 +22901,7 @@
           "price": "82.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918361"
+      "checked_at": "2026-12-22T05:58:35.042935"
     },
     "outdoor_voices:w-cloudknit-sweatpant-burnt-sumac": {
       "handle": "w-cloudknit-sweatpant-burnt-sumac",
@@ -22797,7 +22944,7 @@
           "price": "61.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918380"
+      "checked_at": "2026-12-22T05:58:35.042953"
     },
     "outdoor_voices:w-cloudknit-sweatpant-heather-grey": {
       "handle": "w-cloudknit-sweatpant-heather-grey",
@@ -22858,7 +23005,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918403"
+      "checked_at": "2026-12-22T05:58:35.042974"
     },
     "outdoor_voices:w-warmup-dress-seafoam": {
       "handle": "w-warmup-dress-seafoam",
@@ -22919,7 +23066,7 @@
           "price": "31.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918424"
+      "checked_at": "2026-12-22T05:58:35.042996"
     },
     "outdoor_voices:w-techsweat-move-free-dress-grapefruit-helios": {
       "handle": "w-techsweat-move-free-dress-grapefruit-helios",
@@ -22980,7 +23127,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918447"
+      "checked_at": "2026-12-22T05:58:35.043017"
     },
     "outdoor_voices:w-cross-back-dress-grasshopper": {
       "handle": "w-cross-back-dress-grasshopper",
@@ -23041,7 +23188,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918469"
+      "checked_at": "2026-12-22T05:58:35.043039"
     },
     "outdoor_voices:w-thinkfast-jersey-baby-tee-black": {
       "handle": "w-thinkfast-jersey-baby-tee-black",
@@ -23084,7 +23231,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918487"
+      "checked_at": "2026-12-22T05:58:35.043057"
     },
     "outdoor_voices:w-thinkfast-jersey-baby-tee-brilliant-white": {
       "handle": "w-thinkfast-jersey-baby-tee-brilliant-white",
@@ -23127,7 +23274,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918505"
+      "checked_at": "2026-12-22T05:58:35.043075"
     },
     "outdoor_voices:w-coolform-tank-pistachio": {
       "handle": "w-coolform-tank-pistachio",
@@ -23188,7 +23335,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918528"
+      "checked_at": "2026-12-22T05:58:35.043097"
     },
     "outdoor_voices:w-cloudknit-cami-lemon-water": {
       "handle": "w-cloudknit-cami-lemon-water",
@@ -23231,7 +23378,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918546"
+      "checked_at": "2026-12-22T05:58:35.043114"
     },
     "outdoor_voices:w-superform-crop-top-hot-coral": {
       "handle": "w-superform-crop-top-hot-coral",
@@ -23274,7 +23421,7 @@
           "price": "16.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918564"
+      "checked_at": "2026-12-22T05:58:35.043132"
     },
     "outdoor_voices:w-solarcool-camp-collar-sage-brush": {
       "handle": "w-solarcool-camp-collar-sage-brush",
@@ -23323,7 +23470,7 @@
           "price": "54.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918584"
+      "checked_at": "2026-12-22T05:58:35.043150"
     },
     "outdoor_voices:w-solarcool-camp-collar-stream": {
       "handle": "w-solarcool-camp-collar-stream",
@@ -23366,7 +23513,7 @@
           "price": "22.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918602"
+      "checked_at": "2026-12-22T05:58:35.043168"
     },
     "outdoor_voices:w-solarcool-camp-collar-orchid-check": {
       "handle": "w-solarcool-camp-collar-orchid-check",
@@ -23409,7 +23556,7 @@
           "price": "38.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918621"
+      "checked_at": "2026-12-22T05:58:35.043186"
     },
     "outdoor_voices:w-solarcool-camp-collar-camellia": {
       "handle": "w-solarcool-camp-collar-camellia",
@@ -23458,7 +23605,7 @@
           "price": "38.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918641"
+      "checked_at": "2026-12-22T05:58:35.043206"
     },
     "outdoor_voices:w-superform-rib-longsleeve-black": {
       "handle": "w-superform-rib-longsleeve-black",
@@ -23537,7 +23684,7 @@
           "price": "47.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918668"
+      "checked_at": "2026-12-22T05:58:35.043233"
     },
     "outdoor_voices:amateur-sporting-club-graphic-shortsleeve-ivory": {
       "handle": "amateur-sporting-club-graphic-shortsleeve-ivory",
@@ -23580,7 +23727,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918686"
+      "checked_at": "2026-12-22T05:58:35.043251"
     },
     "outdoor_voices:m-cloudknit-classic-shortsleeve-charcoal": {
       "handle": "m-cloudknit-classic-shortsleeve-charcoal",
@@ -23677,7 +23824,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918718"
+      "checked_at": "2026-12-22T05:58:35.043282"
     },
     "outdoor_voices:m-solarcool-6-boardshort-apricot-floral": {
       "handle": "m-solarcool-6-boardshort-apricot-floral",
@@ -23738,7 +23885,7 @@
           "price": "25.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918740"
+      "checked_at": "2026-12-22T05:58:35.043306"
     },
     "outdoor_voices:m-solarcool-6-boardshort-navy-clover": {
       "handle": "m-solarcool-6-boardshort-navy-clover",
@@ -23799,7 +23946,7 @@
           "price": "25.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918763"
+      "checked_at": "2026-12-22T05:58:35.043329"
     },
     "outdoor_voices:m-high-stride-pant-black": {
       "handle": "m-high-stride-pant-black",
@@ -23848,7 +23995,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918782"
+      "checked_at": "2026-12-22T05:58:35.043348"
     },
     "outdoor_voices:m-recfleece-snap-up-hoodie-black": {
       "handle": "m-recfleece-snap-up-hoodie-black",
@@ -23909,7 +24056,7 @@
           "price": "79.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918804"
+      "checked_at": "2026-12-22T05:58:35.043371"
     },
     "outdoor_voices:solarcool-tourist-hat-grasshopper": {
       "handle": "solarcool-tourist-hat-grasshopper",
@@ -23928,7 +24075,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918816"
+      "checked_at": "2026-12-22T05:58:35.043383"
     },
     "outdoor_voices:ov-rec-ankle-sock-maize": {
       "handle": "ov-rec-ankle-sock-maize",
@@ -23953,7 +24100,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918829"
+      "checked_at": "2026-12-22T05:58:35.043396"
     },
     "outdoor_voices:ov-club-ankle-sock-blizzard": {
       "handle": "ov-club-ankle-sock-blizzard",
@@ -23978,7 +24125,7 @@
           "price": "5.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918843"
+      "checked_at": "2026-12-22T05:58:35.043409"
     },
     "outdoor_voices:no-show-sock-white-beachfire": {
       "handle": "no-show-sock-white-beachfire",
@@ -24003,7 +24150,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918856"
+      "checked_at": "2026-12-22T05:58:35.043422"
     },
     "outdoor_voices:ov-club-crew-sock-silt-green": {
       "handle": "ov-club-crew-sock-silt-green",
@@ -24028,7 +24175,7 @@
           "price": "6.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918869"
+      "checked_at": "2026-12-22T05:58:35.043435"
     },
     "outdoor_voices:pickleball-for-all-graphic-shortsleeve-teal": {
       "handle": "pickleball-for-all-graphic-shortsleeve-teal",
@@ -24071,7 +24218,7 @@
           "price": "18.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918888"
+      "checked_at": "2026-12-22T05:58:35.043453"
     },
     "outdoor_voices:w-rectrek-cropped-wide-leg-pant-bone": {
       "handle": "w-rectrek-cropped-wide-leg-pant-bone",
@@ -24114,7 +24261,7 @@
           "price": "38.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918907"
+      "checked_at": "2026-12-22T05:58:35.043470"
     },
     "outdoor_voices:w-orbit-bra-guava": {
       "handle": "w-orbit-bra-guava",
@@ -24157,7 +24304,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918924"
+      "checked_at": "2026-12-22T05:58:35.043487"
     },
     "outdoor_voices:w-orbit-bra-sand": {
       "handle": "w-orbit-bra-sand",
@@ -24200,7 +24347,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918942"
+      "checked_at": "2026-12-22T05:58:35.043505"
     },
     "outdoor_voices:w-superform-crop-top-delphinium": {
       "handle": "w-superform-crop-top-delphinium",
@@ -24243,7 +24390,7 @@
           "price": "22.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918959"
+      "checked_at": "2026-12-22T05:58:35.043521"
     },
     "outdoor_voices:w-the-exercise-dress-evergreen": {
       "handle": "w-the-exercise-dress-evergreen",
@@ -24304,7 +24451,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.918980"
+      "checked_at": "2026-12-22T05:58:35.043586"
     },
     "outdoor_voices:w-outdoor-4-skort-black": {
       "handle": "w-outdoor-4-skort-black",
@@ -24353,7 +24500,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919000"
+      "checked_at": "2026-12-22T05:58:35.043617"
     },
     "outdoor_voices:w-outdoor-4-skort-bosc": {
       "handle": "w-outdoor-4-skort-bosc",
@@ -24402,7 +24549,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919019"
+      "checked_at": "2026-12-22T05:58:35.043637"
     },
     "outdoor_voices:m-cloudknit-lounge-pant-navy": {
       "handle": "m-cloudknit-lounge-pant-navy",
@@ -24457,7 +24604,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919058"
+      "checked_at": "2026-12-22T05:58:35.043676"
     },
     "outdoor_voices:w-sporty-dress-blue-dust-multi": {
       "handle": "w-sporty-dress-blue-dust-multi",
@@ -24500,7 +24647,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919078"
+      "checked_at": "2026-12-22T05:58:35.043694"
     },
     "outdoor_voices:w-sporty-dress-black": {
       "handle": "w-sporty-dress-black",
@@ -24543,7 +24690,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919096"
+      "checked_at": "2026-12-22T05:58:35.043713"
     },
     "outdoor_voices:w-gemini-3-short-blue-dust": {
       "handle": "w-gemini-3-short-blue-dust",
@@ -24586,7 +24733,7 @@
           "price": "20.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919114"
+      "checked_at": "2026-12-22T05:58:35.043731"
     },
     "outdoor_voices:w-gemini-3-short-black": {
       "handle": "w-gemini-3-short-black",
@@ -24629,7 +24776,7 @@
           "price": "20.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919133"
+      "checked_at": "2026-12-22T05:58:35.043749"
     },
     "outdoor_voices:w-court-skort-2-5-black": {
       "handle": "w-court-skort-2-5-black",
@@ -24672,7 +24819,7 @@
           "price": "20.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919150"
+      "checked_at": "2026-12-22T05:58:35.043766"
     },
     "outdoor_voices:w-stardust-skirt-joggy-green": {
       "handle": "w-stardust-skirt-joggy-green",
@@ -24715,7 +24862,7 @@
           "price": "24.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919168"
+      "checked_at": "2026-12-22T05:58:35.043784"
     },
     "outdoor_voices:w-stardust-skirt-black": {
       "handle": "w-stardust-skirt-black",
@@ -24758,7 +24905,7 @@
           "price": "24.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919185"
+      "checked_at": "2026-12-22T05:58:35.043802"
     },
     "outdoor_voices:w-grass-capri-black": {
       "handle": "w-grass-capri-black",
@@ -24801,7 +24948,7 @@
           "price": "31.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919203"
+      "checked_at": "2026-12-22T05:58:35.043820"
     },
     "outdoor_voices:ov-club-crew-sock-melon-provence-sage": {
       "handle": "ov-club-crew-sock-melon-provence-sage",
@@ -24826,7 +24973,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919216"
+      "checked_at": "2026-12-22T05:58:35.043833"
     },
     "outdoor_voices:w-wildflower-dress-petal-patchwork": {
       "handle": "w-wildflower-dress-petal-patchwork",
@@ -24869,7 +25016,7 @@
           "price": "116.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919234"
+      "checked_at": "2026-12-22T05:58:35.043850"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-mineral-blue": {
       "handle": "w-techsweat-core-7-8-legging-mineral-blue",
@@ -24912,7 +25059,7 @@
           "price": "69.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919252"
+      "checked_at": "2026-12-22T05:58:35.043866"
     },
     "outdoor_voices:w-hudson-2-5-short-club-daisy-apricot": {
       "handle": "w-hudson-2-5-short-club-daisy-apricot",
@@ -24955,7 +25102,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919270"
+      "checked_at": "2026-12-22T05:58:35.043885"
     },
     "outdoor_voices:w-techsweat-3-5-short-met-blue": {
       "handle": "w-techsweat-3-5-short-met-blue",
@@ -24998,7 +25145,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919288"
+      "checked_at": "2026-12-22T05:58:35.043903"
     },
     "outdoor_voices:w-joggy-dress-canopy": {
       "handle": "w-joggy-dress-canopy",
@@ -25041,7 +25188,7 @@
           "price": "87.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919306"
+      "checked_at": "2026-12-22T05:58:35.043921"
     },
     "outdoor_voices:w-joggy-skort-canopy": {
       "handle": "w-joggy-skort-canopy",
@@ -25084,7 +25231,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919324"
+      "checked_at": "2026-12-22T05:58:35.043938"
     },
     "outdoor_voices:w-techsweat-3-5-short-feather": {
       "handle": "w-techsweat-3-5-short-feather",
@@ -25127,7 +25274,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919342"
+      "checked_at": "2026-12-22T05:58:35.043957"
     },
     "outdoor_voices:w-hudson-2-5-short-black": {
       "handle": "w-hudson-2-5-short-black",
@@ -25170,7 +25317,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919359"
+      "checked_at": "2026-12-22T05:58:35.043975"
     },
     "outdoor_voices:w-joggy-dress-floral-aura": {
       "handle": "w-joggy-dress-floral-aura",
@@ -25213,7 +25360,7 @@
           "price": "87.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919376"
+      "checked_at": "2026-12-22T05:58:35.043993"
     },
     "outdoor_voices:w-bloomer-botanical": {
       "handle": "w-bloomer-botanical",
@@ -25256,7 +25403,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919395"
+      "checked_at": "2026-12-22T05:58:35.044011"
     },
     "outdoor_voices:w-joggy-skort-floral-aura": {
       "handle": "w-joggy-skort-floral-aura",
@@ -25299,7 +25446,7 @@
           "price": "108.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919413"
+      "checked_at": "2026-12-22T05:58:35.044028"
     },
     "outdoor_voices:w-bloomer-black": {
       "handle": "w-bloomer-black",
@@ -25342,16 +25489,16 @@
           "price": "25.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919432"
+      "checked_at": "2026-12-22T05:58:35.044045"
     },
     "outdoor_voices:w-doing-things-bra-floral-aura": {
       "handle": "w-doing-things-bra-floral-aura",
       "title": "Doing Things Bra",
       "product_type": "Bras",
       "any_available": true,
-      "available_count": 3,
+      "available_count": 4,
       "total_variants": 5,
-      "availability_pct": 60,
+      "availability_pct": 80,
       "created_at": "2026-04-13T18:34:13-04:00",
       "variants": [
         {
@@ -25375,7 +25522,7 @@
         {
           "id": 43627958534222,
           "title": "Feather / L",
-          "available": false,
+          "available": true,
           "price": "53.99"
         },
         {
@@ -25385,7 +25532,7 @@
           "price": "53.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919449"
+      "checked_at": "2026-12-22T05:58:35.044063"
     },
     "outdoor_voices:w-wildflower-dress-floral-aura": {
       "handle": "w-wildflower-dress-floral-aura",
@@ -25428,7 +25575,7 @@
           "price": "99.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919467"
+      "checked_at": "2026-12-22T05:58:35.044081"
     },
     "outdoor_voices:m-thinkfast-mesh-shortsleeve-granite": {
       "handle": "m-thinkfast-mesh-shortsleeve-granite",
@@ -25471,7 +25618,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919484"
+      "checked_at": "2026-12-22T05:58:35.044099"
     },
     "outdoor_voices:w-club-dress-petal": {
       "handle": "w-club-dress-petal",
@@ -25514,7 +25661,7 @@
           "price": "81.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919502"
+      "checked_at": "2026-12-22T05:58:35.044116"
     },
     "outdoor_voices:m-thinkfast-mesh-shortsleeve-canopy": {
       "handle": "m-thinkfast-mesh-shortsleeve-canopy",
@@ -25557,7 +25704,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919520"
+      "checked_at": "2026-12-22T05:58:35.044134"
     },
     "outdoor_voices:m-thinkfast-mesh-longsleeve-light-bay": {
       "handle": "m-thinkfast-mesh-longsleeve-light-bay",
@@ -25600,7 +25747,7 @@
           "price": "53.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919593"
+      "checked_at": "2026-12-22T05:58:35.044152"
     },
     "outdoor_voices:w-doing-things-bra-mineral-blue": {
       "handle": "w-doing-things-bra-mineral-blue",
@@ -25643,7 +25790,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919618"
+      "checked_at": "2026-12-22T05:58:35.044170"
     },
     "outdoor_voices:w-joggy-dress-club-daisy-luna": {
       "handle": "w-joggy-dress-club-daisy-luna",
@@ -25686,7 +25833,7 @@
           "price": "102.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919636"
+      "checked_at": "2026-12-22T05:58:35.044187"
     },
     "outdoor_voices:m-gridtek-breezy-shortsleeve-reservoir": {
       "handle": "m-gridtek-breezy-shortsleeve-reservoir",
@@ -25747,7 +25894,7 @@
           "price": "28.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919658"
+      "checked_at": "2026-12-22T05:58:35.044208"
     },
     "outdoor_voices:m-solarcool-camp-collar-rainstorm-blur": {
       "handle": "m-solarcool-camp-collar-rainstorm-blur",
@@ -25808,7 +25955,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919681"
+      "checked_at": "2026-12-22T05:58:35.044230"
     },
     "outdoor_voices:m-rectrek-zip-off-pant-black": {
       "handle": "m-rectrek-zip-off-pant-black",
@@ -25869,7 +26016,7 @@
           "price": "82.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919703"
+      "checked_at": "2026-12-22T05:58:35.044253"
     },
     "outdoor_voices:w-the-volley-dress-reservoir": {
       "handle": "w-the-volley-dress-reservoir",
@@ -25930,7 +26077,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919727"
+      "checked_at": "2026-12-22T05:58:35.044275"
     },
     "outdoor_voices:w-energy-dress-yucca-multi": {
       "handle": "w-energy-dress-yucca-multi",
@@ -26003,7 +26150,7 @@
           "price": "47.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919752"
+      "checked_at": "2026-12-22T05:58:35.044301"
     },
     "outdoor_voices:w-energy-dress-white-multi": {
       "handle": "w-energy-dress-white-multi",
@@ -26076,7 +26223,7 @@
           "price": "47.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919778"
+      "checked_at": "2026-12-22T05:58:35.044328"
     },
     "outdoor_voices:m-rectrek-5-short-bone": {
       "handle": "m-rectrek-5-short-bone",
@@ -26149,7 +26296,7 @@
           "price": "34.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919804"
+      "checked_at": "2026-12-22T05:58:35.044353"
     },
     "outdoor_voices:w-the-exercise-3in-skort-evergreen": {
       "handle": "w-the-exercise-3in-skort-evergreen",
@@ -26210,7 +26357,7 @@
           "price": "14.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919827"
+      "checked_at": "2026-12-22T05:58:35.044374"
     },
     "outdoor_voices:w-court-dress-black": {
       "handle": "w-court-dress-black",
@@ -26253,7 +26400,7 @@
           "price": "17.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919843"
+      "checked_at": "2026-12-22T05:58:35.044392"
     },
     "outdoor_voices:w-rectrek-cropped-wide-leg-pant-black": {
       "handle": "w-rectrek-cropped-wide-leg-pant-black",
@@ -26338,7 +26485,7 @@
           "price": "58.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919871"
+      "checked_at": "2026-12-22T05:58:35.044420"
     },
     "outdoor_voices:w-zephyr-longer-inseam-laurel-wreath": {
       "handle": "w-zephyr-longer-inseam-laurel-wreath",
@@ -26399,7 +26546,7 @@
           "price": "17.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919893"
+      "checked_at": "2026-12-22T05:58:35.044442"
     },
     "outdoor_voices:w-rectrek-cropped-wide-leg-pant-tea-tree": {
       "handle": "w-rectrek-cropped-wide-leg-pant-tea-tree",
@@ -26484,7 +26631,7 @@
           "price": "58.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919922"
+      "checked_at": "2026-12-22T05:58:35.044471"
     },
     "outdoor_voices:m-solarcool-5in-short-sage-brush": {
       "handle": "m-solarcool-5in-short-sage-brush",
@@ -26545,7 +26692,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919945"
+      "checked_at": "2026-12-22T05:58:35.044533"
     },
     "outdoor_voices:m-solarcool-5in-short-rainstorm-blur": {
       "handle": "m-solarcool-5in-short-rainstorm-blur",
@@ -26606,7 +26753,7 @@
           "price": "23.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.919968"
+      "checked_at": "2026-12-22T05:58:35.044554"
     },
     "outdoor_voices:m-rectrek-5-short-black": {
       "handle": "m-rectrek-5-short-black",
@@ -26715,7 +26862,7 @@
           "price": "34.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920001"
+      "checked_at": "2026-12-22T05:58:35.044587"
     },
     "outdoor_voices:w-energy-dress-black-multi": {
       "handle": "w-energy-dress-black-multi",
@@ -26806,7 +26953,7 @@
           "price": "47.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920030"
+      "checked_at": "2026-12-22T05:58:35.044617"
     },
     "outdoor_voices:w-lightspeed-3-short-laurel-wreath": {
       "handle": "w-lightspeed-3-short-laurel-wreath",
@@ -26867,7 +27014,7 @@
           "price": "39.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920052"
+      "checked_at": "2026-12-22T05:58:35.044638"
     },
     "outdoor_voices:w-nimbus-relaxed-sweatpant-camel": {
       "handle": "w-nimbus-relaxed-sweatpant-camel",
@@ -26928,7 +27075,7 @@
           "price": "35.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920074"
+      "checked_at": "2026-12-22T05:58:35.044660"
     },
     "outdoor_voices:m-rectrek-zip-off-pant-olive-branch-khaki-enoki": {
       "handle": "m-rectrek-zip-off-pant-olive-branch-khaki-enoki",
@@ -26989,7 +27136,7 @@
           "price": "41.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920098"
+      "checked_at": "2026-12-22T05:58:35.044682"
     },
     "outdoor_voices:m-high-stride-pant-navy": {
       "handle": "m-high-stride-pant-navy",
@@ -27050,7 +27197,7 @@
           "price": "36.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920122"
+      "checked_at": "2026-12-22T05:58:35.044704"
     },
     "outdoor_voices:w-nimbus-relaxed-sweatpant-bosc": {
       "handle": "w-nimbus-relaxed-sweatpant-bosc",
@@ -27111,7 +27258,7 @@
           "price": "26.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920145"
+      "checked_at": "2026-12-22T05:58:35.044726"
     },
     "outdoor_voices:w-the-volley-dress-dark-olive": {
       "handle": "w-the-volley-dress-dark-olive",
@@ -27172,7 +27319,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920168"
+      "checked_at": "2026-12-22T05:58:35.044748"
     },
     "outdoor_voices:ov-signature-tote-case": {
       "handle": "ov-signature-tote-case",
@@ -27191,7 +27338,7 @@
           "price": "18.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920179"
+      "checked_at": "2026-12-22T05:58:35.044759"
     },
     "outdoor_voices:w-rectrek-zip-pant-sandstone": {
       "handle": "w-rectrek-zip-pant-sandstone",
@@ -27234,7 +27381,7 @@
           "price": "168.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920199"
+      "checked_at": "2026-12-22T05:58:35.044778"
     },
     "outdoor_voices:w-energy-dress-soil": {
       "handle": "w-energy-dress-soil",
@@ -27277,7 +27424,7 @@
           "price": "82.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920217"
+      "checked_at": "2026-12-22T05:58:35.044796"
     },
     "outdoor_voices:w-the-volley-dress-black": {
       "handle": "w-the-volley-dress-black",
@@ -27338,7 +27485,7 @@
           "price": "31.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920239"
+      "checked_at": "2026-12-22T05:58:35.044818"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-surf": {
       "handle": "m-everyday-classic-shortsleeve-surf",
@@ -27381,7 +27528,7 @@
           "price": "26.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920258"
+      "checked_at": "2026-12-22T05:58:35.044837"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-matisse": {
       "handle": "m-everyday-classic-shortsleeve-matisse",
@@ -27424,7 +27571,7 @@
           "price": "22.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920276"
+      "checked_at": "2026-12-22T05:58:35.044854"
     },
     "outdoor_voices:w-doing-things-3-skort-stargirl": {
       "handle": "w-doing-things-3-skort-stargirl",
@@ -27467,7 +27614,7 @@
           "price": "48.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920294"
+      "checked_at": "2026-12-22T05:58:35.044873"
     },
     "outdoor_voices:w-orbit-bra-stargirl": {
       "handle": "w-orbit-bra-stargirl",
@@ -27510,7 +27657,7 @@
           "price": "26.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920312"
+      "checked_at": "2026-12-22T05:58:35.044891"
     },
     "outdoor_voices:w-energy-dress-stargirl": {
       "handle": "w-energy-dress-stargirl",
@@ -27553,7 +27700,7 @@
           "price": "50.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920330"
+      "checked_at": "2026-12-22T05:58:35.044909"
     },
     "outdoor_voices:w-malibu-sweatpant-sports-car": {
       "handle": "w-malibu-sweatpant-sports-car",
@@ -27596,7 +27743,7 @@
           "price": "51.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920348"
+      "checked_at": "2026-12-22T05:58:35.044927"
     },
     "outdoor_voices:w-malibu-sweatpant-navy": {
       "handle": "w-malibu-sweatpant-navy",
@@ -27639,7 +27786,7 @@
           "price": "51.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920365"
+      "checked_at": "2026-12-22T05:58:35.044945"
     },
     "outdoor_voices:w-malibu-sweatpant-matisse": {
       "handle": "w-malibu-sweatpant-matisse",
@@ -27682,7 +27829,7 @@
           "price": "51.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920384"
+      "checked_at": "2026-12-22T05:58:35.044962"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-twilight": {
       "handle": "w-lightspeed-minimal-3-skort-twilight",
@@ -27725,7 +27872,7 @@
           "price": "54.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920402"
+      "checked_at": "2026-12-22T05:58:35.044980"
     },
     "outdoor_voices:w-double-dip-bra-twilight": {
       "handle": "w-double-dip-bra-twilight",
@@ -27768,7 +27915,7 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920419"
+      "checked_at": "2026-12-22T05:58:35.044999"
     },
     "outdoor_voices:w-double-dip-bra-sports-car": {
       "handle": "w-double-dip-bra-sports-car",
@@ -27811,7 +27958,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920437"
+      "checked_at": "2026-12-22T05:58:35.045017"
     },
     "outdoor_voices:w-double-dip-bra-surf": {
       "handle": "w-double-dip-bra-surf",
@@ -27854,7 +28001,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920455"
+      "checked_at": "2026-12-22T05:58:35.045035"
     },
     "outdoor_voices:w-double-dip-bra-navy": {
       "handle": "w-double-dip-bra-navy",
@@ -27897,7 +28044,7 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920473"
+      "checked_at": "2026-12-22T05:58:35.045052"
     },
     "outdoor_voices:w-double-dip-bra-black": {
       "handle": "w-double-dip-bra-black",
@@ -27940,7 +28087,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920491"
+      "checked_at": "2026-12-22T05:58:35.045069"
     },
     "outdoor_voices:w-echo-3-5-short-navy": {
       "handle": "w-echo-3-5-short-navy",
@@ -27983,7 +28130,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920508"
+      "checked_at": "2026-12-22T05:58:35.045085"
     },
     "outdoor_voices:w-echo-3-5-short-black": {
       "handle": "w-echo-3-5-short-black",
@@ -28026,7 +28173,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920525"
+      "checked_at": "2026-12-22T05:58:35.045102"
     },
     "outdoor_voices:w-club-skort-ditsy-floral": {
       "handle": "w-club-skort-ditsy-floral",
@@ -28069,7 +28216,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920542"
+      "checked_at": "2026-12-22T05:58:35.045119"
     },
     "outdoor_voices:w-the-exercise-dress-twilight": {
       "handle": "w-the-exercise-dress-twilight",
@@ -28112,7 +28259,7 @@
           "price": "59.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920559"
+      "checked_at": "2026-12-22T05:58:35.045136"
     },
     "outdoor_voices:w-the-exercise-dress-surf": {
       "handle": "w-the-exercise-dress-surf",
@@ -28155,7 +28302,7 @@
           "price": "69.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920577"
+      "checked_at": "2026-12-22T05:58:35.045154"
     },
     "outdoor_voices:w-everyday-shortsleeve-matisse": {
       "handle": "w-everyday-shortsleeve-matisse",
@@ -28198,7 +28345,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920595"
+      "checked_at": "2026-12-22T05:58:35.045171"
     },
     "outdoor_voices:w-flared-legging-sports-car": {
       "handle": "w-flared-legging-sports-car",
@@ -28241,7 +28388,7 @@
           "price": "52.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920613"
+      "checked_at": "2026-12-22T05:58:35.045190"
     },
     "outdoor_voices:w-flared-legging-navy": {
       "handle": "w-flared-legging-navy",
@@ -28284,7 +28431,7 @@
           "price": "61.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920631"
+      "checked_at": "2026-12-22T05:58:35.045208"
     },
     "outdoor_voices:w-strappy-tank-black": {
       "handle": "w-strappy-tank-black",
@@ -28327,7 +28474,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920649"
+      "checked_at": "2026-12-22T05:58:35.045225"
     },
     "outdoor_voices:w-strappy-tank-sports-car": {
       "handle": "w-strappy-tank-sports-car",
@@ -28370,7 +28517,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920670"
+      "checked_at": "2026-12-22T05:58:35.045246"
     },
     "outdoor_voices:w-strappy-tank-navy": {
       "handle": "w-strappy-tank-navy",
@@ -28413,7 +28560,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920688"
+      "checked_at": "2026-12-22T05:58:35.045265"
     },
     "outdoor_voices:w-strappy-tank-twilight": {
       "handle": "w-strappy-tank-twilight",
@@ -28456,7 +28603,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920706"
+      "checked_at": "2026-12-22T05:58:35.045283"
     },
     "outdoor_voices:w-strappy-bodysuit-sports-car": {
       "handle": "w-strappy-bodysuit-sports-car",
@@ -28499,7 +28646,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920724"
+      "checked_at": "2026-12-22T05:58:35.045301"
     },
     "outdoor_voices:w-strappy-bodysuit-navy": {
       "handle": "w-strappy-bodysuit-navy",
@@ -28542,7 +28689,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920742"
+      "checked_at": "2026-12-22T05:58:35.045319"
     },
     "outdoor_voices:w-strappy-bodysuit-black": {
       "handle": "w-strappy-bodysuit-black",
@@ -28585,7 +28732,7 @@
           "price": "38.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920760"
+      "checked_at": "2026-12-22T05:58:35.045338"
     },
     "outdoor_voices:w-cloudknit-cami-dark-bay": {
       "handle": "w-cloudknit-cami-dark-bay",
@@ -28628,7 +28775,7 @@
           "price": "34.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920779"
+      "checked_at": "2026-12-22T05:58:35.045356"
     },
     "outdoor_voices:w-cloudknit-wide-leg-pant-dark-bay": {
       "handle": "w-cloudknit-wide-leg-pant-dark-bay",
@@ -28671,7 +28818,7 @@
           "price": "98.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920796"
+      "checked_at": "2026-12-22T05:58:35.045373"
     },
     "outdoor_voices:w-cloudknit-wide-leg-pant-grass": {
       "handle": "w-cloudknit-wide-leg-pant-grass",
@@ -28714,7 +28861,7 @@
           "price": "61.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920814"
+      "checked_at": "2026-12-22T05:58:35.045391"
     },
     "outdoor_voices:w-cloudknit-3-5-short-grass": {
       "handle": "w-cloudknit-3-5-short-grass",
@@ -28757,7 +28904,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920831"
+      "checked_at": "2026-12-22T05:58:35.045408"
     },
     "outdoor_voices:w-cloudknit-3-5-short-dark-bay": {
       "handle": "w-cloudknit-3-5-short-dark-bay",
@@ -28800,7 +28947,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920849"
+      "checked_at": "2026-12-22T05:58:35.045426"
     },
     "outdoor_voices:w-cloudknit-boxy-shortsleeve-grass": {
       "handle": "w-cloudknit-boxy-shortsleeve-grass",
@@ -28843,7 +28990,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920867"
+      "checked_at": "2026-12-22T05:58:35.045443"
     },
     "outdoor_voices:w-cloudknit-boxy-shortsleeve-dark-bay": {
       "handle": "w-cloudknit-boxy-shortsleeve-dark-bay",
@@ -28886,16 +29033,16 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.920885"
+      "checked_at": "2026-12-22T05:58:35.045461"
     },
     "outdoor_voices:m-cloudknit-7-short-grass": {
       "handle": "m-cloudknit-7-short-grass",
       "title": "CloudKnit 7\" Short",
       "product_type": "Shorts",
       "any_available": true,
-      "available_count": 3,
+      "available_count": 4,
       "total_variants": 5,
-      "availability_pct": 60,
+      "availability_pct": 80,
       "created_at": "2026-01-06T18:25:56-05:00",
       "variants": [
         {
@@ -28919,7 +29066,7 @@
         {
           "id": 43292779806798,
           "title": "Grass / L",
-          "available": false,
+          "available": true,
           "price": "58.00"
         },
         {
@@ -28929,7 +29076,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921225"
+      "checked_at": "2026-12-22T05:58:35.045806"
     },
     "outdoor_voices:m-cloudknit-7-short-dark-bay": {
       "handle": "m-cloudknit-7-short-dark-bay",
@@ -28972,7 +29119,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921255"
+      "checked_at": "2026-12-22T05:58:35.045833"
     },
     "outdoor_voices:w-the-exercise-dress-juicy-fruit": {
       "handle": "w-the-exercise-dress-juicy-fruit",
@@ -29015,7 +29162,7 @@
           "price": "100.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921273"
+      "checked_at": "2026-12-22T05:58:35.045851"
     },
     "outdoor_voices:ov-club-crew-sock-rose-water": {
       "handle": "ov-club-crew-sock-rose-water",
@@ -29040,7 +29187,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921287"
+      "checked_at": "2026-12-22T05:58:35.045864"
     },
     "outdoor_voices:ov-rec-ankle-sock-jasmine": {
       "handle": "ov-rec-ankle-sock-jasmine",
@@ -29065,7 +29212,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921299"
+      "checked_at": "2026-12-22T05:58:35.045877"
     },
     "outdoor_voices:the-diamante-doing-things-hoodie-limon": {
       "handle": "the-diamante-doing-things-hoodie-limon",
@@ -29108,7 +29255,7 @@
           "price": "50.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921316"
+      "checked_at": "2026-12-22T05:58:35.045894"
     },
     "outdoor_voices:the-diamante-doing-things-hoodie-baby": {
       "handle": "the-diamante-doing-things-hoodie-baby",
@@ -29151,7 +29298,7 @@
           "price": "76.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921334"
+      "checked_at": "2026-12-22T05:58:35.045911"
     },
     "outdoor_voices:sugar-cardigan-black": {
       "handle": "sugar-cardigan-black",
@@ -29194,7 +29341,7 @@
           "price": "44.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921392"
+      "checked_at": "2026-12-22T05:58:35.045928"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-juicy-fruit": {
       "handle": "w-techsweat-core-7-8-legging-juicy-fruit",
@@ -29237,7 +29384,7 @@
           "price": "35.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921409"
+      "checked_at": "2026-12-22T05:58:35.045947"
     },
     "outdoor_voices:w-doing-things-bra-juicy-fruit": {
       "handle": "w-doing-things-bra-juicy-fruit",
@@ -29280,7 +29427,7 @@
           "price": "47.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921426"
+      "checked_at": "2026-12-22T05:58:35.045963"
     },
     "outdoor_voices:w-techsweat-move-free-tank-juicy-fruit": {
       "handle": "w-techsweat-move-free-tank-juicy-fruit",
@@ -29323,7 +29470,7 @@
           "price": "47.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921444"
+      "checked_at": "2026-12-22T05:58:35.045980"
     },
     "outdoor_voices:w-techsweat-3-5-short-dark-bay": {
       "handle": "w-techsweat-3-5-short-dark-bay",
@@ -29366,7 +29513,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921462"
+      "checked_at": "2026-12-22T05:58:35.045997"
     },
     "outdoor_voices:w-joggy-doggy-tee-homer": {
       "handle": "w-joggy-doggy-tee-homer",
@@ -29409,7 +29556,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921483"
+      "checked_at": "2026-12-22T05:58:35.046014"
     },
     "outdoor_voices:puddle-capri-dark-bay": {
       "handle": "puddle-capri-dark-bay",
@@ -29452,7 +29599,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921501"
+      "checked_at": "2026-12-22T05:58:35.046033"
     },
     "outdoor_voices:puddle-capri-black": {
       "handle": "puddle-capri-black",
@@ -29495,7 +29642,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921519"
+      "checked_at": "2026-12-22T05:58:35.046051"
     },
     "outdoor_voices:puddle-legging-navy": {
       "handle": "puddle-legging-navy",
@@ -29538,7 +29685,7 @@
           "price": "52.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921538"
+      "checked_at": "2026-12-22T05:58:35.046069"
     },
     "outdoor_voices:puddle-legging-grass": {
       "handle": "puddle-legging-grass",
@@ -29581,7 +29728,7 @@
           "price": "51.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921556"
+      "checked_at": "2026-12-22T05:58:35.046087"
     },
     "outdoor_voices:puddle-legging-dark-bay": {
       "handle": "puddle-legging-dark-bay",
@@ -29624,7 +29771,7 @@
           "price": "52.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921574"
+      "checked_at": "2026-12-22T05:58:35.046105"
     },
     "outdoor_voices:puddle-legging-black": {
       "handle": "puddle-legging-black",
@@ -29667,7 +29814,7 @@
           "price": "43.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921591"
+      "checked_at": "2026-12-22T05:58:35.046123"
     },
     "outdoor_voices:w-star-bra-leaf": {
       "handle": "w-star-bra-leaf",
@@ -29710,7 +29857,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921610"
+      "checked_at": "2026-12-22T05:58:35.046141"
     },
     "outdoor_voices:w-star-bra-grass": {
       "handle": "w-star-bra-grass",
@@ -29753,16 +29900,16 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921627"
+      "checked_at": "2026-12-22T05:58:35.046159"
     },
     "outdoor_voices:w-star-bra-dark-bay": {
       "handle": "w-star-bra-dark-bay",
       "title": "Star Bra",
       "product_type": "Bras",
       "any_available": true,
-      "available_count": 4,
+      "available_count": 5,
       "total_variants": 5,
-      "availability_pct": 80,
+      "availability_pct": 100,
       "created_at": "2025-11-20T16:23:19-05:00",
       "variants": [
         {
@@ -29792,11 +29939,11 @@
         {
           "id": 43172256579662,
           "title": "Dark Bay / XL",
-          "available": false,
+          "available": true,
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921645"
+      "checked_at": "2026-12-22T05:58:35.046176"
     },
     "outdoor_voices:w-star-bra-black": {
       "handle": "w-star-bra-black",
@@ -29839,7 +29986,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921663"
+      "checked_at": "2026-12-22T05:58:35.046194"
     },
     "outdoor_voices:w-apple-bra-mustang": {
       "handle": "w-apple-bra-mustang",
@@ -29882,7 +30029,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921681"
+      "checked_at": "2026-12-22T05:58:35.046213"
     },
     "outdoor_voices:w-apple-bra-leaf": {
       "handle": "w-apple-bra-leaf",
@@ -29925,16 +30072,16 @@
           "price": "27.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921698"
+      "checked_at": "2026-12-22T05:58:35.046231"
     },
     "outdoor_voices:w-apple-bra-dark-bay": {
       "handle": "w-apple-bra-dark-bay",
       "title": "Apple Bra",
       "product_type": "Bras",
-      "any_available": false,
-      "available_count": 0,
+      "any_available": true,
+      "available_count": 1,
       "total_variants": 5,
-      "availability_pct": 0,
+      "availability_pct": 20,
       "created_at": "2025-11-20T16:38:30-05:00",
       "variants": [
         {
@@ -29946,7 +30093,7 @@
         {
           "id": 43172273913934,
           "title": "Dark Bay / S",
-          "available": false,
+          "available": true,
           "price": "33.99"
         },
         {
@@ -29968,7 +30115,7 @@
           "price": "33.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921714"
+      "checked_at": "2026-12-22T05:58:35.046249"
     },
     "outdoor_voices:w-sunny-sweatpant-dark-bay": {
       "handle": "w-sunny-sweatpant-dark-bay",
@@ -30011,7 +30158,7 @@
           "price": "64.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921733"
+      "checked_at": "2026-12-22T05:58:35.046267"
     },
     "outdoor_voices:w-sport-sweatpant-limon": {
       "handle": "w-sport-sweatpant-limon",
@@ -30054,16 +30201,16 @@
           "price": "48.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921751"
+      "checked_at": "2026-12-22T05:58:35.046285"
     },
     "outdoor_voices:w-sport-sweatpant-black": {
       "handle": "w-sport-sweatpant-black",
       "title": "Sport Sweatpant",
       "product_type": "Pants",
       "any_available": true,
-      "available_count": 4,
+      "available_count": 5,
       "total_variants": 5,
-      "availability_pct": 80,
+      "availability_pct": 100,
       "created_at": "2025-11-20T14:11:28-05:00",
       "variants": [
         {
@@ -30093,11 +30240,11 @@
         {
           "id": 43657157673038,
           "title": "Black / XL",
-          "available": false,
+          "available": true,
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921769"
+      "checked_at": "2026-12-22T05:58:35.046303"
     },
     "outdoor_voices:w-sport-sweatpant-baby": {
       "handle": "w-sport-sweatpant-baby",
@@ -30140,7 +30287,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921786"
+      "checked_at": "2026-12-22T05:58:35.046321"
     },
     "outdoor_voices:w-sport-short-black": {
       "handle": "w-sport-short-black",
@@ -30183,7 +30330,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921802"
+      "checked_at": "2026-12-22T05:58:35.046338"
     },
     "outdoor_voices:w-sport-short-baby": {
       "handle": "w-sport-short-baby",
@@ -30226,7 +30373,7 @@
           "price": "40.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921820"
+      "checked_at": "2026-12-22T05:58:35.046355"
     },
     "outdoor_voices:gemini-high-rise-short-mustang": {
       "handle": "gemini-high-rise-short-mustang",
@@ -30269,7 +30416,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921838"
+      "checked_at": "2026-12-22T05:58:35.046373"
     },
     "outdoor_voices:gemini-high-rise-short-leaf": {
       "handle": "gemini-high-rise-short-leaf",
@@ -30312,7 +30459,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921855"
+      "checked_at": "2026-12-22T05:58:35.046391"
     },
     "outdoor_voices:gemini-high-rise-short-black": {
       "handle": "gemini-high-rise-short-black",
@@ -30355,7 +30502,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921872"
+      "checked_at": "2026-12-22T05:58:35.046408"
     },
     "outdoor_voices:w-lightspeed-minimal-3-skort-rainstorm-blur": {
       "handle": "w-lightspeed-minimal-3-skort-rainstorm-blur",
@@ -30416,7 +30563,7 @@
           "price": "11.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921894"
+      "checked_at": "2026-12-22T05:58:35.046431"
     },
     "outdoor_voices:w-venus-crop-top-blizzard": {
       "handle": "w-venus-crop-top-blizzard",
@@ -30459,7 +30606,7 @@
           "price": "12.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921912"
+      "checked_at": "2026-12-22T05:58:35.046449"
     },
     "outdoor_voices:m-rectrek-pant-bosc": {
       "handle": "m-rectrek-pant-bosc",
@@ -30520,7 +30667,7 @@
           "price": "49.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921935"
+      "checked_at": "2026-12-22T05:58:35.046470"
     },
     "outdoor_voices:m-gridtek-breezy-shortsleeve-sagebrush": {
       "handle": "m-gridtek-breezy-shortsleeve-sagebrush",
@@ -30581,7 +30728,7 @@
           "price": "14.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921957"
+      "checked_at": "2026-12-22T05:58:35.046492"
     },
     "outdoor_voices:w-rectrek-pant-mustang": {
       "handle": "w-rectrek-pant-mustang",
@@ -30624,7 +30771,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.921974"
+      "checked_at": "2026-12-22T05:58:35.046509"
     },
     "outdoor_voices:w-rectrek-pant-bosc": {
       "handle": "w-rectrek-pant-bosc",
@@ -30733,7 +30880,7 @@
           "price": "49.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922008"
+      "checked_at": "2026-12-22T05:58:35.046544"
     },
     "outdoor_voices:w-thinkfast-mesh-shortsleeve-ov-blue": {
       "handle": "w-thinkfast-mesh-shortsleeve-ov-blue",
@@ -30776,7 +30923,7 @@
           "price": "39.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922027"
+      "checked_at": "2026-12-22T05:58:35.046564"
     },
     "outdoor_voices:w-double-time-bra-mustang": {
       "handle": "w-double-time-bra-mustang",
@@ -30819,7 +30966,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922046"
+      "checked_at": "2026-12-22T05:58:35.046582"
     },
     "outdoor_voices:w-warmup-dress-mustang": {
       "handle": "w-warmup-dress-mustang",
@@ -30862,7 +31009,7 @@
           "price": "32.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922065"
+      "checked_at": "2026-12-22T05:58:35.046599"
     },
     "outdoor_voices:recfleece-1-4-zip-sorbet": {
       "handle": "recfleece-1-4-zip-sorbet",
@@ -30905,7 +31052,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922083"
+      "checked_at": "2026-12-22T05:58:35.046618"
     },
     "outdoor_voices:recfleece-1-4-zip-oyster": {
       "handle": "recfleece-1-4-zip-oyster",
@@ -30948,7 +31095,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922101"
+      "checked_at": "2026-12-22T05:58:35.046635"
     },
     "outdoor_voices:recfleece-relaxed-full-zip-balsam": {
       "handle": "recfleece-relaxed-full-zip-balsam",
@@ -30991,7 +31138,7 @@
           "price": "37.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922119"
+      "checked_at": "2026-12-22T05:58:35.046654"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-dark-sky-blizzard-blue-sky": {
       "handle": "w-rectrek-zip-off-pant-dark-sky-blizzard-blue-sky",
@@ -31034,7 +31181,7 @@
           "price": "69.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922137"
+      "checked_at": "2026-12-22T05:58:35.046673"
     },
     "outdoor_voices:w-thinkfast-mesh-muscle-tank-brilliant-white": {
       "handle": "w-thinkfast-mesh-muscle-tank-brilliant-white",
@@ -31095,7 +31242,7 @@
           "price": "40.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922159"
+      "checked_at": "2026-12-22T05:58:35.046696"
     },
     "outdoor_voices:stratus-sweatpant-heather-grey": {
       "handle": "stratus-sweatpant-heather-grey",
@@ -31168,7 +31315,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922185"
+      "checked_at": "2026-12-22T05:58:35.046722"
     },
     "outdoor_voices:stratus-sweatshirt-heather-grey": {
       "handle": "stratus-sweatshirt-heather-grey",
@@ -31241,16 +31388,16 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922210"
+      "checked_at": "2026-12-22T05:58:35.046749"
     },
     "outdoor_voices:stratus-sweatpant-dark-sky": {
       "handle": "stratus-sweatpant-dark-sky",
       "title": "Stratus Sweatpant",
       "product_type": "Pants",
-      "any_available": true,
-      "available_count": 1,
+      "any_available": false,
+      "available_count": 0,
       "total_variants": 13,
-      "availability_pct": 8,
+      "availability_pct": 0,
       "created_at": "2025-03-17T18:45:35-04:00",
       "variants": [
         {
@@ -31262,7 +31409,7 @@
         {
           "id": 42938124632142,
           "title": "Dark Sky / S",
-          "available": true,
+          "available": false,
           "price": "22.97"
         },
         {
@@ -31332,7 +31479,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922239"
+      "checked_at": "2026-12-22T05:58:35.046779"
     },
     "outdoor_voices:stratus-sweatshirt-dark-sky": {
       "handle": "stratus-sweatshirt-dark-sky",
@@ -31405,7 +31552,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922263"
+      "checked_at": "2026-12-22T05:58:35.046805"
     },
     "outdoor_voices:stratus-sweatpant-black": {
       "handle": "stratus-sweatpant-black",
@@ -31496,7 +31643,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922293"
+      "checked_at": "2026-12-22T05:58:35.046834"
     },
     "outdoor_voices:stratus-sweatshirt-black": {
       "handle": "stratus-sweatshirt-black",
@@ -31569,7 +31716,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922319"
+      "checked_at": "2026-12-22T05:58:35.046859"
     },
     "outdoor_voices:w-waffle-longsleeve-tea-tree": {
       "handle": "w-waffle-longsleeve-tea-tree",
@@ -31612,7 +31759,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922337"
+      "checked_at": "2026-12-22T05:58:35.046877"
     },
     "outdoor_voices:w-waffle-longsleeve-steel": {
       "handle": "w-waffle-longsleeve-steel",
@@ -31655,7 +31802,7 @@
           "price": "27.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922356"
+      "checked_at": "2026-12-22T05:58:35.046896"
     },
     "outdoor_voices:w-waffle-baby-tee-balsam": {
       "handle": "w-waffle-baby-tee-balsam",
@@ -31716,7 +31863,7 @@
           "price": "19.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922378"
+      "checked_at": "2026-12-22T05:58:35.046917"
     },
     "outdoor_voices:w-the-exercise-dress-balsam": {
       "handle": "w-the-exercise-dress-balsam",
@@ -31759,7 +31906,7 @@
           "price": "100.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922395"
+      "checked_at": "2026-12-22T05:58:35.046936"
     },
     "outdoor_voices:w-candy-fleece-snap-jacket-earth": {
       "handle": "w-candy-fleece-snap-jacket-earth",
@@ -31802,7 +31949,7 @@
           "price": "55.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922414"
+      "checked_at": "2026-12-22T05:58:35.046954"
     },
     "outdoor_voices:w-candy-fleece-jacket-orchid-multi": {
       "handle": "w-candy-fleece-jacket-orchid-multi",
@@ -31845,7 +31992,7 @@
           "price": "56.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922433"
+      "checked_at": "2026-12-22T05:58:35.046971"
     },
     "outdoor_voices:w-waffle-baby-tee-seaglass": {
       "handle": "w-waffle-baby-tee-seaglass",
@@ -31888,7 +32035,7 @@
           "price": "19.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922450"
+      "checked_at": "2026-12-22T05:58:35.046989"
     },
     "outdoor_voices:trucker-hat": {
       "handle": "trucker-hat",
@@ -31907,7 +32054,7 @@
           "price": "14.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922462"
+      "checked_at": "2026-12-22T05:58:35.047001"
     },
     "outdoor_voices:m-waffle-longsleeve-steel": {
       "handle": "m-waffle-longsleeve-steel",
@@ -31950,7 +32097,7 @@
           "price": "17.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922480"
+      "checked_at": "2026-12-22T05:58:35.047021"
     },
     "outdoor_voices:m-waffle-longsleeve-tea-tree": {
       "handle": "m-waffle-longsleeve-tea-tree",
@@ -31993,7 +32140,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922499"
+      "checked_at": "2026-12-22T05:58:35.047330"
     },
     "outdoor_voices:w-candy-fleece-jacket-black": {
       "handle": "w-candy-fleece-jacket-black",
@@ -32036,7 +32183,7 @@
           "price": "56.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922517"
+      "checked_at": "2026-12-22T05:58:35.047365"
     },
     "outdoor_voices:w-boulder-dress-black": {
       "handle": "w-boulder-dress-black",
@@ -32079,7 +32226,7 @@
           "price": "41.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922535"
+      "checked_at": "2026-12-22T05:58:35.047385"
     },
     "outdoor_voices:w-boulder-dress-soil": {
       "handle": "w-boulder-dress-soil",
@@ -32122,7 +32269,7 @@
           "price": "35.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922553"
+      "checked_at": "2026-12-22T05:58:35.047406"
     },
     "outdoor_voices:m-cloudknit-shortsleeve-balsam": {
       "handle": "m-cloudknit-shortsleeve-balsam",
@@ -32165,7 +32312,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922570"
+      "checked_at": "2026-12-22T05:58:35.047424"
     },
     "outdoor_voices:m-cloudknit-shortsleeve-orchid": {
       "handle": "m-cloudknit-shortsleeve-orchid",
@@ -32208,7 +32355,7 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922588"
+      "checked_at": "2026-12-22T05:58:35.047443"
     },
     "outdoor_voices:m-cloudknit-longsleeve-navy": {
       "handle": "m-cloudknit-longsleeve-navy",
@@ -32293,7 +32440,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922617"
+      "checked_at": "2026-12-22T05:58:35.047471"
     },
     "outdoor_voices:m-cloudknit-longsleeve-charcoal": {
       "handle": "m-cloudknit-longsleeve-charcoal",
@@ -32378,16 +32525,16 @@
           "price": "39.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922645"
+      "checked_at": "2026-12-22T05:58:35.047499"
     },
     "outdoor_voices:w-cloudknit-boxy-longsleeve-charcoal": {
       "handle": "w-cloudknit-boxy-longsleeve-charcoal",
       "title": "CloudKnit Boxy Longsleeve",
       "product_type": "Longsleeve",
       "any_available": true,
-      "available_count": 2,
+      "available_count": 1,
       "total_variants": 5,
-      "availability_pct": 40,
+      "availability_pct": 20,
       "created_at": "2025-09-04T13:39:36-04:00",
       "variants": [
         {
@@ -32399,7 +32546,7 @@
         {
           "id": 43727052669006,
           "title": "Charcoal / S",
-          "available": true,
+          "available": false,
           "price": "68.00"
         },
         {
@@ -32421,7 +32568,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922663"
+      "checked_at": "2026-12-22T05:58:35.047517"
     },
     "outdoor_voices:w-cloudknit-boxy-shortsleeve-orchid": {
       "handle": "w-cloudknit-boxy-shortsleeve-orchid",
@@ -32464,7 +32611,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922680"
+      "checked_at": "2026-12-22T05:58:35.047570"
     },
     "outdoor_voices:m-cloudknit-hoodie-balsam": {
       "handle": "m-cloudknit-hoodie-balsam",
@@ -32507,7 +32654,7 @@
           "price": "52.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922698"
+      "checked_at": "2026-12-22T05:58:35.047590"
     },
     "outdoor_voices:w-cloudknit-sweatpant-balsam": {
       "handle": "w-cloudknit-sweatpant-balsam",
@@ -32550,7 +32697,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922717"
+      "checked_at": "2026-12-22T05:58:35.047608"
     },
     "outdoor_voices:w-cloudknit-sweatpant-orchid": {
       "handle": "w-cloudknit-sweatpant-orchid",
@@ -32593,7 +32740,7 @@
           "price": "73.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922735"
+      "checked_at": "2026-12-22T05:58:35.047626"
     },
     "outdoor_voices:m-cloudknit-slim-sweatpant-balsam": {
       "handle": "m-cloudknit-slim-sweatpant-balsam",
@@ -32636,7 +32783,7 @@
           "price": "85.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922753"
+      "checked_at": "2026-12-22T05:58:35.047644"
     },
     "outdoor_voices:w-cloudknit-wide-leg-pant-charcoal": {
       "handle": "w-cloudknit-wide-leg-pant-charcoal",
@@ -32727,7 +32874,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922781"
+      "checked_at": "2026-12-22T05:58:35.047677"
     },
     "outdoor_voices:w-cloudknit-wide-leg-pant-navy": {
       "handle": "w-cloudknit-wide-leg-pant-navy",
@@ -32818,7 +32965,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922845"
+      "checked_at": "2026-12-22T05:58:35.047740"
     },
     "outdoor_voices:w-cloudknit-wide-leg-pant-balsam": {
       "handle": "w-cloudknit-wide-leg-pant-balsam",
@@ -32861,7 +33008,7 @@
           "price": "61.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922865"
+      "checked_at": "2026-12-22T05:58:35.047758"
     },
     "outdoor_voices:w-club-polo-bark-stripe": {
       "handle": "w-club-polo-bark-stripe",
@@ -32904,7 +33051,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922882"
+      "checked_at": "2026-12-22T05:58:35.047776"
     },
     "outdoor_voices:ov-rec-ankle-tipped-sock-tea-tree": {
       "handle": "ov-rec-ankle-tipped-sock-tea-tree",
@@ -32929,7 +33076,7 @@
           "price": "6.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922895"
+      "checked_at": "2026-12-22T05:58:35.047789"
     },
     "outdoor_voices:ov-rec-ankle-tipped-sock-black": {
       "handle": "ov-rec-ankle-tipped-sock-black",
@@ -32954,7 +33101,7 @@
           "price": "6.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922907"
+      "checked_at": "2026-12-22T05:58:35.047802"
     },
     "outdoor_voices:rec-ankle-sock-dark-sky": {
       "handle": "rec-ankle-sock-dark-sky",
@@ -32979,7 +33126,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922919"
+      "checked_at": "2026-12-22T05:58:35.047815"
     },
     "outdoor_voices:no-show-sock-white-kiwi": {
       "handle": "no-show-sock-white-kiwi",
@@ -33004,7 +33151,7 @@
           "price": "6.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922932"
+      "checked_at": "2026-12-22T05:58:35.047829"
     },
     "outdoor_voices:no-show-sock-white-navy": {
       "handle": "no-show-sock-white-navy",
@@ -33029,7 +33176,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922944"
+      "checked_at": "2026-12-22T05:58:35.047841"
     },
     "outdoor_voices:w-rectrek-29-pant-black": {
       "handle": "w-rectrek-29-pant-black",
@@ -33138,7 +33285,7 @@
           "price": "36.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.922980"
+      "checked_at": "2026-12-22T05:58:35.047875"
     },
     "outdoor_voices:w-rectrek-29-pant-navy": {
       "handle": "w-rectrek-29-pant-navy",
@@ -33247,7 +33394,7 @@
           "price": "42.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923015"
+      "checked_at": "2026-12-22T05:58:35.047912"
     },
     "outdoor_voices:w-rectrek-pant-bone": {
       "handle": "w-rectrek-pant-bone",
@@ -33374,7 +33521,7 @@
           "price": "64.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923056"
+      "checked_at": "2026-12-22T05:58:35.047953"
     },
     "outdoor_voices:w-zephyr-longer-inseam-thunder": {
       "handle": "w-zephyr-longer-inseam-thunder",
@@ -33435,7 +33582,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923080"
+      "checked_at": "2026-12-22T05:58:35.047976"
     },
     "outdoor_voices:w-zephyr-longer-inseam-navy": {
       "handle": "w-zephyr-longer-inseam-navy",
@@ -33496,7 +33643,7 @@
           "price": "38.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923102"
+      "checked_at": "2026-12-22T05:58:35.047999"
     },
     "outdoor_voices:w-zephyr-longer-inseam-dark-olive": {
       "handle": "w-zephyr-longer-inseam-dark-olive",
@@ -33557,7 +33704,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923125"
+      "checked_at": "2026-12-22T05:58:35.048022"
     },
     "outdoor_voices:w-zephyr-longer-inseam-black": {
       "handle": "w-zephyr-longer-inseam-black",
@@ -33618,7 +33765,7 @@
           "price": "28.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923148"
+      "checked_at": "2026-12-22T05:58:35.048046"
     },
     "outdoor_voices:w-zephyr-pant-dark-olive": {
       "handle": "w-zephyr-pant-dark-olive",
@@ -33679,7 +33826,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923170"
+      "checked_at": "2026-12-22T05:58:35.048069"
     },
     "outdoor_voices:w-superform-crop-top-dark-sky": {
       "handle": "w-superform-crop-top-dark-sky",
@@ -33722,7 +33869,7 @@
           "price": "16.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923186"
+      "checked_at": "2026-12-22T05:58:35.048087"
     },
     "outdoor_voices:w-superform-crop-top-bright-white": {
       "handle": "w-superform-crop-top-bright-white",
@@ -33765,7 +33912,7 @@
           "price": "22.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923204"
+      "checked_at": "2026-12-22T05:58:35.048105"
     },
     "outdoor_voices:w-cloudknit-shortsleeve-charcoal": {
       "handle": "w-cloudknit-shortsleeve-charcoal",
@@ -33904,7 +34051,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923246"
+      "checked_at": "2026-12-22T05:58:35.048148"
     },
     "outdoor_voices:w-cloudknit-shortsleeve-black": {
       "handle": "w-cloudknit-shortsleeve-black",
@@ -33977,7 +34124,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923272"
+      "checked_at": "2026-12-22T05:58:35.048173"
     },
     "outdoor_voices:w-the-exercise-dress-joggy-green": {
       "handle": "w-the-exercise-dress-joggy-green",
@@ -34020,7 +34167,7 @@
           "price": "59.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923289"
+      "checked_at": "2026-12-22T05:58:35.048190"
     },
     "outdoor_voices:m-rectrek-pant-balsam": {
       "handle": "m-rectrek-pant-balsam",
@@ -34093,7 +34240,7 @@
           "price": "54.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923313"
+      "checked_at": "2026-12-22T05:58:35.048217"
     },
     "outdoor_voices:w-zephyr-pant-thunder": {
       "handle": "w-zephyr-pant-thunder",
@@ -34154,7 +34301,7 @@
           "price": "48.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923335"
+      "checked_at": "2026-12-22T05:58:35.048239"
     },
     "outdoor_voices:w-zephyr-pant-navy": {
       "handle": "w-zephyr-pant-navy",
@@ -34215,7 +34362,7 @@
           "price": "38.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923356"
+      "checked_at": "2026-12-22T05:58:35.048261"
     },
     "outdoor_voices:digital-gift-certificate": {
       "handle": "digital-gift-certificate",
@@ -34276,7 +34423,7 @@
           "price": "300.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923377"
+      "checked_at": "2026-12-22T05:58:35.048283"
     },
     "outdoor_voices:w-zephyr-pant-black": {
       "handle": "w-zephyr-pant-black",
@@ -34337,7 +34484,7 @@
           "price": "48.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923399"
+      "checked_at": "2026-12-22T05:58:35.048305"
     },
     "outdoor_voices:w-rectrek-pant-black": {
       "handle": "w-rectrek-pant-black",
@@ -34446,7 +34593,7 @@
           "price": "64.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923433"
+      "checked_at": "2026-12-22T05:58:35.048340"
     },
     "outdoor_voices:w-rectrek-pant-navy": {
       "handle": "w-rectrek-pant-navy",
@@ -34555,7 +34702,7 @@
           "price": "89.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923468"
+      "checked_at": "2026-12-22T05:58:35.048374"
     },
     "outdoor_voices:m-cloudknit-7in-short-charcoal": {
       "handle": "m-cloudknit-7in-short-charcoal",
@@ -34616,7 +34763,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923492"
+      "checked_at": "2026-12-22T05:58:35.048397"
     },
     "outdoor_voices:m-thinkfast-jersey-shortsleeve-milk-stone": {
       "handle": "m-thinkfast-jersey-shortsleeve-milk-stone",
@@ -34659,7 +34806,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923511"
+      "checked_at": "2026-12-22T05:58:35.048415"
     },
     "outdoor_voices:m-thinkfast-jersey-shortsleeve-aura": {
       "handle": "m-thinkfast-jersey-shortsleeve-aura",
@@ -34702,7 +34849,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923531"
+      "checked_at": "2026-12-22T05:58:35.048433"
     },
     "outdoor_voices:m-thinkfast-vent-shortsleeve-black": {
       "handle": "m-thinkfast-vent-shortsleeve-black",
@@ -34745,7 +34892,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923630"
+      "checked_at": "2026-12-22T05:58:35.048451"
     },
     "outdoor_voices:m-thinkfast-vent-shortsleeve-white": {
       "handle": "m-thinkfast-vent-shortsleeve-white",
@@ -34788,7 +34935,7 @@
           "price": "27.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923649"
+      "checked_at": "2026-12-22T05:58:35.048469"
     },
     "outdoor_voices:m-thinkfast-vent-shortsleeve-navy": {
       "handle": "m-thinkfast-vent-shortsleeve-navy",
@@ -34831,7 +34978,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923668"
+      "checked_at": "2026-12-22T05:58:35.048487"
     },
     "outdoor_voices:m-thinkfast-tank-deep-forest": {
       "handle": "m-thinkfast-tank-deep-forest",
@@ -34892,7 +35039,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923691"
+      "checked_at": "2026-12-22T05:58:35.048509"
     },
     "outdoor_voices:m-thinkfast-tank-dark-sky": {
       "handle": "m-thinkfast-tank-dark-sky",
@@ -34953,7 +35100,7 @@
           "price": "28.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923713"
+      "checked_at": "2026-12-22T05:58:35.048532"
     },
     "outdoor_voices:w-thinkfast-shortsleeve-black": {
       "handle": "w-thinkfast-shortsleeve-black",
@@ -35002,7 +35149,7 @@
           "price": "40.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923732"
+      "checked_at": "2026-12-22T05:58:35.048552"
     },
     "outdoor_voices:w-thinkfast-shortsleeve-brilliant-white": {
       "handle": "w-thinkfast-shortsleeve-brilliant-white",
@@ -35063,7 +35210,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923755"
+      "checked_at": "2026-12-22T05:58:35.048574"
     },
     "outdoor_voices:w-thinkfast-mesh-cropped-muscle-tank-black": {
       "handle": "w-thinkfast-mesh-cropped-muscle-tank-black",
@@ -35154,7 +35301,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923785"
+      "checked_at": "2026-12-22T05:58:35.048603"
     },
     "outdoor_voices:w-cloudknit-35-lounge-short-charcoal": {
       "handle": "w-cloudknit-35-lounge-short-charcoal",
@@ -35245,7 +35392,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923814"
+      "checked_at": "2026-12-22T05:58:35.048633"
     },
     "outdoor_voices:recreationalist-hat-black": {
       "handle": "recreationalist-hat-black",
@@ -35264,7 +35411,7 @@
           "price": "16.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923826"
+      "checked_at": "2026-12-22T05:58:35.048645"
     },
     "outdoor_voices:ov-solid-crew-sock-black": {
       "handle": "ov-solid-crew-sock-black",
@@ -35289,7 +35436,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923839"
+      "checked_at": "2026-12-22T05:58:35.048658"
     },
     "outdoor_voices:comfort-sock-hyper-white": {
       "handle": "comfort-sock-hyper-white",
@@ -35314,7 +35461,7 @@
           "price": "8.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923853"
+      "checked_at": "2026-12-22T05:58:35.048672"
     },
     "outdoor_voices:ov-club-crew-sock-3-pack-blizzard-rose-water-latte": {
       "handle": "ov-club-crew-sock-3-pack-blizzard-rose-water-latte",
@@ -35339,7 +35486,7 @@
           "price": "15.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923866"
+      "checked_at": "2026-12-22T05:58:35.048685"
     },
     "outdoor_voices:doing-things-hat-ov-blue": {
       "handle": "doing-things-hat-ov-blue",
@@ -35358,7 +35505,7 @@
           "price": "19.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923878"
+      "checked_at": "2026-12-22T05:58:35.048697"
     },
     "outdoor_voices:w-venus-crop-top-black": {
       "handle": "w-venus-crop-top-black",
@@ -35449,7 +35596,7 @@
           "price": "48.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923909"
+      "checked_at": "2026-12-22T05:58:35.048727"
     },
     "outdoor_voices:doing-things-hoodie-black": {
       "handle": "doing-things-hoodie-black",
@@ -35492,7 +35639,7 @@
           "price": "63.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923927"
+      "checked_at": "2026-12-22T05:58:35.048745"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-night": {
       "handle": "w-techsweat-core-7-8-legging-night",
@@ -35595,7 +35742,7 @@
           "price": "70.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923958"
+      "checked_at": "2026-12-22T05:58:35.048777"
     },
     "outdoor_voices:w-warmup-2-5in-skort-dove": {
       "handle": "w-warmup-2-5in-skort-dove",
@@ -35686,7 +35833,7 @@
           "price": "40.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.923988"
+      "checked_at": "2026-12-22T05:58:35.048804"
     },
     "outdoor_voices:w-techsweat-move-free-tank-white": {
       "handle": "w-techsweat-move-free-tank-white",
@@ -35771,7 +35918,7 @@
           "price": "52.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924016"
+      "checked_at": "2026-12-22T05:58:35.048834"
     },
     "outdoor_voices:washed-hat-washed-black": {
       "handle": "washed-hat-washed-black",
@@ -35790,7 +35937,7 @@
           "price": "12.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924028"
+      "checked_at": "2026-12-22T05:58:35.048847"
     },
     "outdoor_voices:washed-hat-washed-canvas": {
       "handle": "washed-hat-washed-canvas",
@@ -35809,7 +35956,7 @@
           "price": "10.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924040"
+      "checked_at": "2026-12-22T05:58:35.048859"
     },
     "outdoor_voices:trucker-hat-ov-blue": {
       "handle": "trucker-hat-ov-blue",
@@ -35828,7 +35975,7 @@
           "price": "10.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924051"
+      "checked_at": "2026-12-22T05:58:35.048871"
     },
     "outdoor_voices:washed-hat-washed-sorbet": {
       "handle": "washed-hat-washed-sorbet",
@@ -35847,7 +35994,7 @@
           "price": "26.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924063"
+      "checked_at": "2026-12-22T05:58:35.048883"
     },
     "outdoor_voices:w-sugar-cardigan-sky": {
       "handle": "w-sugar-cardigan-sky",
@@ -35890,7 +36037,7 @@
           "price": "44.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924082"
+      "checked_at": "2026-12-22T05:58:35.048901"
     },
     "outdoor_voices:w-techsweat-move-free-tank-baltic": {
       "handle": "w-techsweat-move-free-tank-baltic",
@@ -35933,7 +36080,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924100"
+      "checked_at": "2026-12-22T05:58:35.048919"
     },
     "outdoor_voices:w-doing-things-bra-night": {
       "handle": "w-doing-things-bra-night",
@@ -35976,16 +36123,16 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924118"
+      "checked_at": "2026-12-22T05:58:35.048938"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-baltic": {
       "handle": "w-techsweat-core-7-8-legging-baltic",
       "title": "TechSweat Core 7/8 Legging",
       "product_type": "Leggings",
       "any_available": true,
-      "available_count": 4,
+      "available_count": 3,
       "total_variants": 5,
-      "availability_pct": 80,
+      "availability_pct": 60,
       "created_at": "2025-07-28T22:02:19-04:00",
       "variants": [
         {
@@ -36009,7 +36156,7 @@
         {
           "id": 42736868851790,
           "title": "Baltic / L",
-          "available": true,
+          "available": false,
           "price": "70.99"
         },
         {
@@ -36019,7 +36166,7 @@
           "price": "70.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924137"
+      "checked_at": "2026-12-22T05:58:35.048955"
     },
     "outdoor_voices:w-techsweat-core-7-8-legging-sky-blue-yonder": {
       "handle": "w-techsweat-core-7-8-legging-sky-blue-yonder",
@@ -36062,7 +36209,7 @@
           "price": "47.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924155"
+      "checked_at": "2026-12-22T05:58:35.048972"
     },
     "outdoor_voices:w-double-time-bra-balsam": {
       "handle": "w-double-time-bra-balsam",
@@ -36105,7 +36252,7 @@
           "price": "34.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924173"
+      "checked_at": "2026-12-22T05:58:35.048991"
     },
     "outdoor_voices:w-springs-7-8-legging-balsam-watercress-glacier": {
       "handle": "w-springs-7-8-legging-balsam-watercress-glacier",
@@ -36148,7 +36295,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924190"
+      "checked_at": "2026-12-22T05:58:35.049009"
     },
     "outdoor_voices:w-two-tone-7-8-legging-black-navy": {
       "handle": "w-two-tone-7-8-legging-black-navy",
@@ -36191,7 +36338,7 @@
           "price": "29.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924208"
+      "checked_at": "2026-12-22T05:58:35.049027"
     },
     "outdoor_voices:w-two-tone-7-8-legging-dove-ash": {
       "handle": "w-two-tone-7-8-legging-dove-ash",
@@ -36234,7 +36381,7 @@
           "price": "28.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924227"
+      "checked_at": "2026-12-22T05:58:35.049046"
     },
     "outdoor_voices:w-warmup-2-5-skort-ash": {
       "handle": "w-warmup-2-5-skort-ash",
@@ -36277,7 +36424,7 @@
           "price": "47.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924246"
+      "checked_at": "2026-12-22T05:58:35.049063"
     },
     "outdoor_voices:w-the-exercise-dress-black": {
       "handle": "w-the-exercise-dress-black",
@@ -36338,7 +36485,7 @@
           "price": "100.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924267"
+      "checked_at": "2026-12-22T05:58:35.049086"
     },
     "outdoor_voices:w-the-exercise-dress-laurel-wreath": {
       "handle": "w-the-exercise-dress-laurel-wreath",
@@ -36381,7 +36528,7 @@
           "price": "49.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924286"
+      "checked_at": "2026-12-22T05:58:35.049104"
     },
     "outdoor_voices:w-thinkfast-jersey-baby-tee-aura": {
       "handle": "w-thinkfast-jersey-baby-tee-aura",
@@ -36424,7 +36571,7 @@
           "price": "24.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924304"
+      "checked_at": "2026-12-22T05:58:35.049122"
     },
     "outdoor_voices:m-zephyr-5-short-reservoir": {
       "handle": "m-zephyr-5-short-reservoir",
@@ -36485,7 +36632,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924326"
+      "checked_at": "2026-12-22T05:58:35.049145"
     },
     "outdoor_voices:m-zephyr-5-short-black": {
       "handle": "m-zephyr-5-short-black",
@@ -36546,7 +36693,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924348"
+      "checked_at": "2026-12-22T05:58:35.049169"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-heather-grey": {
       "handle": "m-everyday-classic-shortsleeve-heather-grey",
@@ -36625,7 +36772,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924373"
+      "checked_at": "2026-12-22T05:58:35.049195"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-black": {
       "handle": "m-everyday-classic-shortsleeve-black",
@@ -36698,7 +36845,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924398"
+      "checked_at": "2026-12-22T05:58:35.049220"
     },
     "outdoor_voices:w-warmup-2-5in-skort-black": {
       "handle": "w-warmup-2-5in-skort-black",
@@ -36789,7 +36936,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924428"
+      "checked_at": "2026-12-22T05:58:35.049247"
     },
     "outdoor_voices:w-cloudknit-boxy-shortsleeve-charcoal": {
       "handle": "w-cloudknit-boxy-shortsleeve-charcoal",
@@ -36910,7 +37057,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924469"
+      "checked_at": "2026-12-22T05:58:35.049286"
     },
     "outdoor_voices:w-cloudknit-boxy-shortsleeve-navy": {
       "handle": "w-cloudknit-boxy-shortsleeve-navy",
@@ -37001,7 +37148,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924500"
+      "checked_at": "2026-12-22T05:58:35.049316"
     },
     "outdoor_voices:m-high-stride-5in-short-2-black": {
       "handle": "m-high-stride-5in-short-2-black",
@@ -37062,7 +37209,7 @@
           "price": "78.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924523"
+      "checked_at": "2026-12-22T05:58:35.049340"
     },
     "outdoor_voices:m-high-stride-5in-short-2-milk-stone": {
       "handle": "m-high-stride-5in-short-2-milk-stone",
@@ -37105,7 +37252,7 @@
           "price": "54.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924541"
+      "checked_at": "2026-12-22T05:58:35.049358"
     },
     "outdoor_voices:m-high-stride-5in-short-navy": {
       "handle": "m-high-stride-5in-short-navy",
@@ -37166,7 +37313,7 @@
           "price": "46.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924563"
+      "checked_at": "2026-12-22T05:58:35.049422"
     },
     "outdoor_voices:w-warmup-dress-black": {
       "handle": "w-warmup-dress-black",
@@ -37227,7 +37374,7 @@
           "price": "63.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924584"
+      "checked_at": "2026-12-22T05:58:35.049445"
     },
     "outdoor_voices:w-lightspeed-3-short-black": {
       "handle": "w-lightspeed-3-short-black",
@@ -37288,7 +37435,7 @@
           "price": "40.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924606"
+      "checked_at": "2026-12-22T05:58:35.049467"
     },
     "outdoor_voices:m-rectrek-pant-black": {
       "handle": "m-rectrek-pant-black",
@@ -37427,7 +37574,7 @@
           "price": "64.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924648"
+      "checked_at": "2026-12-22T05:58:35.049510"
     },
     "outdoor_voices:m-rectrek-pant-navy": {
       "handle": "m-rectrek-pant-navy",
@@ -37518,7 +37665,7 @@
           "price": "64.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924678"
+      "checked_at": "2026-12-22T05:58:35.049540"
     },
     "outdoor_voices:m-thinkfast-shortsleeve-black": {
       "handle": "m-thinkfast-shortsleeve-black",
@@ -37591,7 +37738,7 @@
           "price": "68.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924703"
+      "checked_at": "2026-12-22T05:58:35.049567"
     },
     "outdoor_voices:m-cloudknit-sweatpant-charcoal": {
       "handle": "m-cloudknit-sweatpant-charcoal",
@@ -37706,7 +37853,7 @@
           "price": "88.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924739"
+      "checked_at": "2026-12-22T05:58:35.049602"
     },
     "outdoor_voices:m-cloudknit-sweatpant-navy": {
       "handle": "m-cloudknit-sweatpant-navy",
@@ -37815,7 +37962,7 @@
           "price": "61.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924773"
+      "checked_at": "2026-12-22T05:58:35.049635"
     },
     "outdoor_voices:m-cloudknit-hoodie-charcoal": {
       "handle": "m-cloudknit-hoodie-charcoal",
@@ -37930,16 +38077,16 @@
           "price": "52.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924806"
+      "checked_at": "2026-12-22T05:58:35.049669"
     },
     "outdoor_voices:w-relay-3in-short-black": {
       "handle": "w-relay-3in-short-black",
       "title": "Relay 3\" Short",
       "product_type": "Shorts",
       "any_available": true,
-      "available_count": 4,
+      "available_count": 5,
       "total_variants": 13,
-      "availability_pct": 31,
+      "availability_pct": 38,
       "created_at": "2025-03-17T18:48:12-04:00",
       "variants": [
         {
@@ -37975,7 +38122,7 @@
         {
           "id": 42326980591694,
           "title": "Black / M",
-          "available": false,
+          "available": true,
           "price": "58.00"
         },
         {
@@ -38021,7 +38168,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924833"
+      "checked_at": "2026-12-22T05:58:35.049697"
     },
     "outdoor_voices:w-relay-3in-short-ov-blue": {
       "handle": "w-relay-3in-short-ov-blue",
@@ -38094,7 +38241,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924857"
+      "checked_at": "2026-12-22T05:58:35.049724"
     },
     "outdoor_voices:w-everyday-shortsleeve-heather-grey": {
       "handle": "w-everyday-shortsleeve-heather-grey",
@@ -38185,7 +38332,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924886"
+      "checked_at": "2026-12-22T05:58:35.049752"
     },
     "outdoor_voices:w-the-exercise-dress-navy": {
       "handle": "w-the-exercise-dress-navy",
@@ -38246,7 +38393,7 @@
           "price": "100.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924908"
+      "checked_at": "2026-12-22T05:58:35.049774"
     },
     "outdoor_voices:w-everyday-shortsleeve-brilliant-white": {
       "handle": "w-everyday-shortsleeve-brilliant-white",
@@ -38331,7 +38478,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924935"
+      "checked_at": "2026-12-22T05:58:35.049803"
     },
     "outdoor_voices:w-warmup-5in-shorts-dove": {
       "handle": "w-warmup-5in-shorts-dove",
@@ -38434,7 +38581,7 @@
           "price": "34.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924967"
+      "checked_at": "2026-12-22T05:58:35.049839"
     },
     "outdoor_voices:w-everyday-shortsleeve-black": {
       "handle": "w-everyday-shortsleeve-black",
@@ -38519,7 +38666,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.924997"
+      "checked_at": "2026-12-22T05:58:35.049870"
     },
     "outdoor_voices:w-double-time-bra-black": {
       "handle": "w-double-time-bra-black",
@@ -38640,7 +38787,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925034"
+      "checked_at": "2026-12-22T05:58:35.049905"
     },
     "outdoor_voices:w-cloudknit-sweatpant-charcoal": {
       "handle": "w-cloudknit-sweatpant-charcoal",
@@ -38731,7 +38878,7 @@
           "price": "28.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925065"
+      "checked_at": "2026-12-22T05:58:35.049933"
     },
     "outdoor_voices:m-rectrek-7in-short-black": {
       "handle": "m-rectrek-7in-short-black",
@@ -38840,7 +38987,7 @@
           "price": "34.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925099"
+      "checked_at": "2026-12-22T05:58:35.049968"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-navy": {
       "handle": "w-rectrek-zip-off-pant-navy",
@@ -38949,7 +39096,7 @@
           "price": "138.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925134"
+      "checked_at": "2026-12-22T05:58:35.050000"
     },
     "outdoor_voices:m-cloudknit-shortsleeve-charcoal": {
       "handle": "m-cloudknit-shortsleeve-charcoal",
@@ -39070,7 +39217,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925170"
+      "checked_at": "2026-12-22T05:58:35.050034"
     },
     "outdoor_voices:m-cloudknit-shortsleeve-navy": {
       "handle": "m-cloudknit-shortsleeve-navy",
@@ -39191,7 +39338,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925208"
+      "checked_at": "2026-12-22T05:58:35.050069"
     },
     "outdoor_voices:m-everyday-classic-shortsleeve-brilliant-white": {
       "handle": "m-everyday-classic-shortsleeve-brilliant-white",
@@ -39234,7 +39381,7 @@
           "price": "38.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925226"
+      "checked_at": "2026-12-22T05:58:35.050086"
     },
     "outdoor_voices:m-zephyr-pant-navy": {
       "handle": "m-zephyr-pant-navy",
@@ -39277,7 +39424,7 @@
           "price": "38.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925243"
+      "checked_at": "2026-12-22T05:58:35.050104"
     },
     "outdoor_voices:m-zephyr-pant-black": {
       "handle": "m-zephyr-pant-black",
@@ -39320,7 +39467,7 @@
           "price": "58.99"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925261"
+      "checked_at": "2026-12-22T05:58:35.050122"
     },
     "outdoor_voices:m-zephyr-pant-dark-olive": {
       "handle": "m-zephyr-pant-dark-olive",
@@ -39363,7 +39510,7 @@
           "price": "39.97"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925279"
+      "checked_at": "2026-12-22T05:58:35.050140"
     },
     "outdoor_voices:w-double-time-bra-dove": {
       "handle": "w-double-time-bra-dove",
@@ -39502,7 +39649,7 @@
           "price": "58.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925320"
+      "checked_at": "2026-12-22T05:58:35.050182"
     },
     "outdoor_voices:w-rectrek-zip-off-pant-black": {
       "handle": "w-rectrek-zip-off-pant-black",
@@ -39665,8 +39812,8 @@
           "price": "158.00"
         }
       ],
-      "checked_at": "2026-12-21T08:36:11.925368"
+      "checked_at": "2026-12-22T05:58:35.050228"
     }
   },
-  "last_check": "2026-12-21T08:36:11.926482"
+  "last_check": "2026-12-22T05:58:35.051374"
 }

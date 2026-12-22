@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T08:36:10.050958",
-  "total_products": 77495,
+  "generated_at": "2026-12-22T05:58:32.157183",
+  "total_products": 77543,
   "date_range": {
     "start": "2016-05-30",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
   "velocity": {
     "weekly": {
@@ -36,11 +36,11 @@
         "periods_active": 32
       },
       "tenthousand": {
-        "mean": 0.7493670886075949,
-        "stdev": 5.845339013015984,
+        "mean": 0.7645569620253164,
+        "stdev": 5.8537817611591985,
         "max": 89,
-        "total": 296,
-        "periods_active": 40
+        "total": 302,
+        "periods_active": 41
       },
       "goruck": {
         "mean": 10.688607594936709,
@@ -113,24 +113,24 @@
         "periods_active": 42
       },
       "asrv": {
-        "mean": 5.625316455696202,
-        "stdev": 90.52633106634562,
+        "mean": 5.635443037974683,
+        "stdev": 90.52592392811718,
         "max": 1796,
-        "total": 2222,
-        "periods_active": 46
+        "total": 2226,
+        "periods_active": 47
       },
       "gymshark": {
-        "mean": 36.04556962025316,
-        "stdev": 242.18924921619802,
+        "mean": 36.050632911392405,
+        "stdev": 242.18851462779713,
         "max": 4401,
-        "total": 14238,
-        "periods_active": 46
+        "total": 14240,
+        "periods_active": 47
       },
       "alo": {
-        "mean": 23.51139240506329,
-        "stdev": 192.46616617912565,
+        "mean": 23.60253164556962,
+        "stdev": 192.69374584818775,
         "max": 3662,
-        "total": 9287,
+        "total": 9323,
         "periods_active": 162
       },
       "oner_active": {
@@ -206,10 +206,10 @@
         "periods_active": 23
       },
       "tenthousand": {
-        "mean": 2.5739130434782607,
-        "stdev": 11.115865751073148,
+        "mean": 2.626086956521739,
+        "stdev": 11.193247392305537,
         "max": 90,
-        "total": 296,
+        "total": 302,
         "periods_active": 17
       },
       "goruck": {
@@ -283,24 +283,24 @@
         "periods_active": 20
       },
       "asrv": {
-        "mean": 19.321739130434782,
-        "stdev": 169.54570608862156,
+        "mean": 19.356521739130436,
+        "stdev": 169.542117693528,
         "max": 1814,
-        "total": 2222,
-        "periods_active": 28
+        "total": 2226,
+        "periods_active": 29
       },
       "gymshark": {
-        "mean": 123.80869565217391,
-        "stdev": 635.5050608609366,
+        "mean": 123.82608695652173,
+        "stdev": 635.5130992461927,
         "max": 6263,
-        "total": 14238,
+        "total": 14240,
         "periods_active": 11
       },
       "alo": {
-        "mean": 80.75652173913043,
-        "stdev": 400.8109890836973,
+        "mean": 81.0695652173913,
+        "stdev": 401.3190033958664,
         "max": 4136,
-        "total": 9287,
+        "total": 9323,
         "periods_active": 76
       },
       "oner_active": {
@@ -374,8 +374,8 @@
         "period": "2026-10-19",
         "brand": "gymshark",
         "count": 746,
-        "mean": 36.04556962025316,
-        "multiple": 20.696024722573398,
+        "mean": 36.050632911392405,
+        "multiple": 20.69311797752809,
         "top_types": [
           [
             "other",
@@ -633,8 +633,8 @@
         "period": "2026-10",
         "brand": "gymshark",
         "count": 1693,
-        "mean": 123.80869565217391,
-        "multiple": 13.67432223626914,
+        "mean": 123.82608695652173,
+        "multiple": 13.67240168539326,
         "top_types": [
           [
             "other",
@@ -728,10 +728,10 @@
     "weekly": [
       {
         "week": "2026-10-05",
-        "total": 771,
+        "total": 772,
         "by_brand": {
           "venum": 122,
-          "alo": 31,
+          "alo": 32,
           "everlast": 10,
           "hayabusa": 3,
           "goruck": 50,
@@ -829,10 +829,10 @@
       },
       {
         "week": "2026-11-09",
-        "total": 360,
+        "total": 362,
         "by_brand": {
           "venum": 104,
-          "alo": 7,
+          "alo": 9,
           "gymreapers": 29,
           "twopood": 6,
           "tenthousand": 4,
@@ -929,10 +929,10 @@
       },
       {
         "week": "2026-12-14",
-        "total": 123,
+        "total": 126,
         "by_brand": {
           "alo": 19,
-          "tenthousand": 5,
+          "tenthousand": 8,
           "everlast": 4,
           "vuori": 3,
           "gymshark": 28,
@@ -944,9 +944,12 @@
       },
       {
         "week": "2026-12-21",
-        "total": 7,
+        "total": 16,
         "by_brand": {
+          "tenthousand": 3,
           "alo": 1,
+          "gymshark": 2,
+          "asrv": 4,
           "optimum_nutrition": 6
         }
       }
@@ -954,12 +957,12 @@
     "monthly": [
       {
         "month": "2026-01",
-        "total": 456,
+        "total": 458,
         "by_brand": {
           "venum": 15,
           "slingshot": 5,
           "ghost": 1,
-          "alo": 22,
+          "alo": 24,
           "bear_grips": 43,
           "twopood": 3,
           "tenthousand": 2,
@@ -996,12 +999,12 @@
       },
       {
         "month": "2026-03",
-        "total": 5001,
+        "total": 5008,
         "by_brand": {
           "venum": 8,
           "slingshot": 2,
           "ghost": 21,
-          "alo": 708,
+          "alo": 715,
           "bear_grips": 60,
           "gymreapers": 63,
           "twopood": 9,
@@ -1022,11 +1025,11 @@
       },
       {
         "month": "2026-04",
-        "total": 6723,
+        "total": 6721,
         "by_brand": {
           "venum": 104,
           "ghost": 8,
-          "alo": 243,
+          "alo": 241,
           "bear_grips": 2451,
           "gymreapers": 1023,
           "twopood": 10,
@@ -1097,11 +1100,11 @@
       },
       {
         "month": "2026-07",
-        "total": 3065,
+        "total": 3051,
         "by_brand": {
           "venum": 4,
           "ghost": 28,
-          "alo": 599,
+          "alo": 585,
           "gymreapers": 82,
           "twopood": 9,
           "sbd": 54,
@@ -1146,11 +1149,11 @@
       },
       {
         "month": "2026-09",
-        "total": 3931,
+        "total": 3976,
         "by_brand": {
           "venum": 447,
           "ghost": 35,
-          "alo": 622,
+          "alo": 667,
           "gymreapers": 129,
           "schiek": 2,
           "twopood": 16,
@@ -1171,12 +1174,12 @@
       },
       {
         "month": "2026-10",
-        "total": 3940,
+        "total": 3941,
         "by_brand": {
           "venum": 433,
           "slingshot": 1,
           "ghost": 62,
-          "alo": 112,
+          "alo": 113,
           "gymreapers": 70,
           "twopood": 2,
           "tenthousand": 11,
@@ -1195,11 +1198,11 @@
       },
       {
         "month": "2026-11",
-        "total": 3435,
+        "total": 3437,
         "by_brand": {
           "venum": 143,
           "ghost": 49,
-          "alo": 32,
+          "alo": 34,
           "gymreapers": 63,
           "inzer": 1,
           "schiek": 4,
@@ -1220,23 +1223,24 @@
       },
       {
         "month": "2026-12",
-        "total": 1231,
+        "total": 1243,
         "by_brand": {
           "venum": 107,
           "alo": 145,
           "gymreapers": 6,
           "schiek": 2,
           "twopood": 2,
-          "tenthousand": 16,
+          "tenthousand": 22,
           "everlast": 11,
           "hayabusa": 2,
           "goruck": 313,
           "oner_active": 1,
           "vuori": 101,
           "outdoor_voices": 21,
-          "gymshark": 414,
+          "gymshark": 416,
           "on_running": 50,
           "bear_grips": 5,
+          "asrv": 4,
           "optimum_nutrition": 8,
           "ghost": 27
         }
