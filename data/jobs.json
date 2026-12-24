@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 415,
-      "change_from_last": 1,
+      "total_jobs": 412,
+      "change_from_last": -3,
       "departments": {
         "finance": 7,
-        "other": 124,
+        "other": 125,
         "retail": 105,
         "design": 59,
         "marketing": 3,
         "product": 6,
         "engineering": 19,
-        "operations": 83,
+        "operations": 79,
         "hr": 6,
         "executive": 3
       },
       "seniority": {
         "manager": 121,
-        "mid": 36,
-        "junior": 113,
+        "mid": 35,
+        "junior": 110,
         "lead": 98,
         "c-suite": 14,
         "intern": 4,
-        "senior": 29
+        "senior": 30
       },
       "locations": [
-        "Southgate Centre, Edmonton, AB (10071)",
-        "Las Vegas, Nevada, United States",
-        "Mall at Short Hills, Millburn, NJ (10043)",
-        "Westfarms Mall, West Hartford, CT (10062)",
-        "Hamburg, Hamburg, Germany",
-        "The Domain, Austin, TX (10038)",
-        "Multrees Walk, Edinburgh (50043)",
-        "Park City, Park City, UT (10192)",
-        "Alys Beach, Florida, United States",
-        "Newport Beach, California, United States",
-        "Seoul, Seoul, South Korea",
-        "Boston Metro Area",
-        "Wolvenstraat 9 Streets, Amsterdam (50069)",
-        "Yorkdale Shopping Centre, Toronto, ON (10027)",
-        "Sydney, New South Wales, Australia",
-        "Promenade 7, Gstaad (50153)",
-        "Rockefeller Center, New York, NY (10022)",
+        "Waterside Shops, Naples, FL (10106)",
+        "Kierland Commons, Scottsdale, AZ (10024)",
+        "Dublin, Dublin, Ireland",
         "Texas Distribution Center, Fort Worth, TX (WH-TX)",
-        "Manchester, England, United Kingdom",
-        "San Diego, California, United States"
+        "Brookfield, Wisconsin, United States",
+        "Mall at Green Hills, Nashville, TN (10079)",
+        "Manhattan Beach, California, United States",
+        "Lynnfield, Massachusetts, United States",
+        "Lee Gardens II, Wan Chai District (50100)",
+        "Leeds, England, United Kingdom",
+        "Bloomington, Minnesota, United States",
+        "Century City, Los Angeles, CA (10101)",
+        "Milano, Milan, Italy",
+        "Southgate Centre, Edmonton, AB (10071)",
+        "Corte Madera, California, United States",
+        "Fashion Mall at Keystone, Indianapolis, IN (10059)",
+        "Battersea Power Station, London (50079)",
+        "Park City, Park City, UT (10192)",
+        "Albuquerque, New Mexico, United States",
+        "Newport Beach, California, United States"
       ],
       "jobs": [
         {
@@ -480,16 +480,6 @@
           "seniority": "manager"
         },
         {
-          "id": "6220795004",
-          "title": "Employment Counsel, Europe",
-          "location": "London, England, United Kingdom",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6220795004?gh_jid=6220795004",
-          "posted_at": "2026-12-22T15:42:22-05:00",
-          "category": "other",
-          "seniority": "mid"
-        },
-        {
           "id": "6296546004",
           "title": "Engagement Manager- North East, MD",
           "location": "North East, Maryland, United States",
@@ -548,19 +538,28 @@
           "posted_at": "2026-12-22T15:42:22-05:00",
           "category": "other",
           "seniority": "manager"
+        },
+        {
+          "id": "6274034004",
+          "title": "Facilities Supervisor, DC",
+          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6274034004?gh_jid=6274034004",
+          "posted_at": "2026-12-22T15:42:22-05:00",
+          "category": "other",
+          "seniority": "mid"
         }
       ],
-      "checked_at": "2026-12-23T05:30:07.360429"
+      "checked_at": "2026-12-24T05:30:07.045812"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 11,
-      "change_from_last": 4,
+      "total_jobs": 10,
+      "change_from_last": -1,
       "departments": {
         "marketing": 3,
         "other": 2,
-        "operations": 1,
         "executive": 2,
         "product": 1,
         "design": 1,
@@ -570,17 +569,17 @@
         "mid": 2,
         "junior": 1,
         "manager": 3,
-        "lead": 3,
+        "lead": 2,
         "c-suite": 1,
         "senior": 1
       },
       "locations": [
-        "New York, New York, United States",
-        "Los Angeles, California, United States",
         "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom",
         "Solihull, England, United Kingdom",
         "London, England, United Kingdom; Solihull, England, United Kingdom",
-        "Solihull, England, United Kingdom; Solihull, England, United Kingdom"
+        "Solihull, England, United Kingdom; Solihull, England, United Kingdom",
+        "Los Angeles, California, United States",
+        "New York, New York, United States"
       ],
       "jobs": [
         {
@@ -612,16 +611,6 @@
           "posted_at": "2026-12-22T10:10:40-05:00",
           "category": "other",
           "seniority": "manager"
-        },
-        {
-          "id": "5042226101",
-          "title": "Floor Lead - Back of House Operations ",
-          "location": "New York, New York, United States",
-          "department": "",
-          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
-          "posted_at": "2026-12-17T16:09:57-05:00",
-          "category": "operations",
-          "seniority": "lead"
         },
         {
           "id": "5044086101",
@@ -694,7 +683,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-23T05:30:09.493644"
+      "checked_at": "2026-12-24T05:30:09.178887"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -770,19 +759,19 @@
         "senior": 1
       },
       "locations": [
-        "Macao",
-        "Tianjin",
-        "Shanghai",
-        "Wuhan",
-        "Guangzhou",
-        "Chengdu",
-        "Beijing",
-        "New York City",
-        "Hong Kong",
+        "Tokyo",
         "Nanjing",
         "Shenzhen",
+        "New York City",
+        "Guangzhou",
+        "Beijing",
+        "Wuhan",
+        "Chengdu",
+        "Macao",
+        "Tianjin",
         "Zurich",
-        "Tokyo"
+        "Hong Kong",
+        "Shanghai"
       ],
       "jobs": [
         {
@@ -1286,8 +1275,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-23T05:30:18.642023"
+      "checked_at": "2026-12-24T05:30:18.301048"
     }
   },
-  "generated_at": "2026-12-23T05:30:20.642176"
+  "generated_at": "2026-12-24T05:30:20.301237"
 }
