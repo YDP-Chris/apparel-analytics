@@ -242,19 +242,19 @@
     "alo": {
       "name": "Alo Yoga",
       "slug": "alo",
-      "total": 5129,
+      "total": 5136,
       "categories": {
-        "other": 881,
-        "bottoms": 1897,
-        "tops": 622,
+        "other": 883,
+        "bottoms": 1898,
+        "tops": 623,
         "sports_bras": 367,
-        "accessories": 451,
-        "outerwear": 726,
+        "accessories": 453,
+        "outerwear": 727,
         "footwear": 46,
         "dresses": 139
       },
       "subcategories": {
-        "other": 1781,
+        "other": 1784,
         "leggings": 395,
         "tanks": 294,
         "shorts": 445,
@@ -265,14 +265,14 @@
         "long_sleeve": 42,
         "pants": 257,
         "tees": 56,
-        "pullovers": 176,
+        "pullovers": 177,
         "skirts": 151,
         "jackets": 201,
         "bags": 2,
-        "socks": 202,
+        "socks": 204,
         "bralette": 14,
         "polos": 15,
-        "crop_tops": 202,
+        "crop_tops": 203,
         "casual_dress": 70,
         "tennis_dress": 34,
         "headwear": 55,
@@ -282,21 +282,21 @@
         "high_support": 3
       },
       "genders": {
-        "unisex": 3189,
+        "unisex": 3196,
         "womens": 1625,
         "mens": 315
       },
       "colors": {
         "navy": 206,
-        "black": 1112,
-        "white": 970,
-        "gray": 535,
+        "black": 1114,
+        "white": 971,
+        "gray": 536,
         "khaki": 140,
         "pink": 262,
         "blue": 265,
         "purple": 42,
-        "green": 340,
-        "brown": 317,
+        "green": 341,
+        "brown": 318,
         "red": 235,
         "heather": 24,
         "rust": 18,
@@ -307,7 +307,7 @@
       },
       "colorCoverage": 88.5,
       "avgColorsPerStyle": 1.4,
-      "uniqueStyles": 3151
+      "uniqueStyles": 3156
     },
     "gymshark": {
       "name": "Gymshark",
@@ -1072,12 +1072,62 @@
     }
   },
   "totals": {
-    "products": 59522,
+    "products": 59529,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
   },
   "recentLaunches": [
+    {
+      "date": "2026-12-26",
+      "brand": "Alo Yoga",
+      "brandSlug": "alo",
+      "count": 7,
+      "products": [
+        {
+          "name": "performance tab sock white dove",
+          "url": "https://www.aloyoga.com/products/a0068m-performance-tab-sock-white-dove-grey",
+          "category": "accessories",
+          "gender": "unisex"
+        },
+        {
+          "name": "throwback sock powder pink",
+          "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-powder-pink-white",
+          "category": "accessories",
+          "gender": "unisex"
+        },
+        {
+          "name": "airbrush invisible thong cinnamon",
+          "url": "https://www.aloyoga.com/products/a0082w-airbrush-invisible-thong-cinnamon-brown",
+          "category": "other",
+          "gender": "unisex"
+        },
+        {
+          "name": "cropped headliner shoulder pad hoodie",
+          "url": "https://www.aloyoga.com/products/w3662r-cropped-headliner-shoulder-pad-hoodie-black",
+          "category": "tops",
+          "gender": "unisex"
+        },
+        {
+          "name": "soho pullover midnight",
+          "url": "https://www.aloyoga.com/products/w3295r-soho-pullover-midnight-green",
+          "category": "outerwear",
+          "gender": "unisex"
+        },
+        {
+          "name": "all day short sleeve raisinette",
+          "url": "https://www.aloyoga.com/products/w1430r-all-day-short-sleeve-raisinette",
+          "category": "bottoms",
+          "gender": "unisex"
+        },
+        {
+          "name": "ribbed en pointe long sleeve",
+          "url": "https://www.aloyoga.com/products/w3851r-ribbed-en-pointe-long-sleeve-black",
+          "category": "other",
+          "gender": "unisex"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "brand": "Gymshark",
@@ -2589,132 +2639,6 @@
           "gender": "unisex"
         }
       ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "Ten Thousand",
-      "brandSlug": "tenthousand",
-      "count": 5,
-      "products": [
-        {
-          "name": "boxy core hoodie",
-          "url": "https://www.tenthousand.cc/products/boxy-core-hoodie",
-          "category": "outerwear",
-          "gender": "mens"
-        },
-        {
-          "name": "5 6 panel snapback",
-          "url": "https://www.tenthousand.cc/products/5-6-panel-snapback",
-          "category": "other",
-          "gender": "mens"
-        },
-        {
-          "name": "5 panel hat",
-          "url": "https://www.tenthousand.cc/products/5-panel-hat",
-          "category": "accessories",
-          "gender": "mens"
-        },
-        {
-          "name": "patch 5 panel hat",
-          "url": "https://www.tenthousand.cc/products/camo-patch-5-panel-hat",
-          "category": "accessories",
-          "gender": "mens"
-        },
-        {
-          "name": "nylone snapback",
-          "url": "https://www.tenthousand.cc/products/nylone-snapback",
-          "category": "other",
-          "gender": "mens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "Alo Yoga",
-      "brandSlug": "alo",
-      "count": 3,
-      "products": [
-        {
-          "name": "high waist 7 8 run it back legging",
-          "url": "https://www.aloyoga.com/products/w51328r-high-waist-7-8-run-it-back-legging-black",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "alosoft high waist 7 8 highlight legging dark",
-          "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-dark-heather-grey",
-          "category": "bottoms",
-          "gender": "womens"
-        },
-        {
-          "name": "seamless ribbed bra",
-          "url": "https://www.aloyoga.com/products/w9365r-seamless-ribbed-bra-black",
-          "category": "sports_bras",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "Gymshark",
-      "brandSlug": "gymshark",
-      "count": 2,
-      "products": [
-        {
-          "name": "gymshark everyday seamless tank with shelf sleeveless tops",
-          "url": "https://www.gymshark.com/products/gymshark-everyday-seamless-tank-with-shelf-sleeveless-tops-green-aw25",
-          "category": "tops",
-          "gender": "womens"
-        },
-        {
-          "name": "gymshark everyday seamless tank with shelf sleeveless tops",
-          "url": "https://www.gymshark.com/es-US/products/gymshark-everyday-seamless-tank-with-shelf-sleeveless-tops-green-aw25",
-          "category": "tops",
-          "gender": "womens"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "optimum_nutrition",
-      "brandSlug": "optimum_nutrition",
-      "count": 1,
-      "products": [
-        {
-          "name": "standard 100 whey protein powder doublepack",
-          "url": "https://www.optimumnutrition.com/ko-kr/products/gold-standard-100-whey-protein-powder_doublepack",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "ghost",
-      "brandSlug": "ghost",
-      "count": 1,
-      "products": [
-        {
-          "name": "ghost thermos athletics",
-          "url": "https://www.ghostlifestyle.com/products/ghost-thermos-athletics",
-          "category": "other",
-          "gender": "unisex"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brand": "everlast",
-      "brandSlug": "everlast",
-      "count": 1,
-      "products": [
-        {
-          "name": "everlast barrel bag",
-          "url": "https://www.everlast.com/products/everlast-barrel-bag",
-          "category": "accessories",
-          "gender": "unisex"
-        }
-      ]
     }
   ],
   "launchVelocity": {
@@ -3148,7 +3072,8 @@
       "2026-12-16": 1,
       "2026-12-20": 1,
       "2026-12-21": 1,
-      "2026-12-23": 2
+      "2026-12-23": 2,
+      "2026-12-26": 7
     },
     "gymshark": {
       "2026-02-03": 3581,
@@ -3743,7 +3668,7 @@
       "outdoor_voices": 352,
       "tenthousand": 93,
       "lululemon": 1732,
-      "alo": 1897,
+      "alo": 1898,
       "gymshark": 5421,
       "on_running": 1833,
       "gymreapers": 246,
@@ -3763,7 +3688,7 @@
       "outdoor_voices": 87,
       "tenthousand": 56,
       "lululemon": 835,
-      "alo": 622,
+      "alo": 623,
       "gymshark": 4537,
       "on_running": 745,
       "gymreapers": 318,
@@ -3783,7 +3708,7 @@
       "outdoor_voices": 67,
       "tenthousand": 24,
       "lululemon": 680,
-      "alo": 726,
+      "alo": 727,
       "gymshark": 1393,
       "on_running": 1070,
       "gymreapers": 67,
@@ -3803,7 +3728,7 @@
       "outdoor_voices": 77,
       "tenthousand": 20,
       "lululemon": 917,
-      "alo": 881,
+      "alo": 883,
       "gymshark": 973,
       "on_running": 3234,
       "gymreapers": 379,
@@ -3854,7 +3779,7 @@
       "outdoor_voices": 49,
       "tenthousand": 12,
       "lululemon": 627,
-      "alo": 451,
+      "alo": 453,
       "gymshark": 746,
       "on_running": 785,
       "gymreapers": 229,
@@ -3970,7 +3895,7 @@
       "outdoor_voices": 203,
       "tenthousand": 46,
       "lululemon": 1593,
-      "alo": 1781,
+      "alo": 1784,
       "gymshark": 4630,
       "on_running": 3680,
       "gymreapers": 627,
@@ -4006,7 +3931,7 @@
       "vuori": 10,
       "outdoor_voices": 1,
       "lululemon": 36,
-      "alo": 176,
+      "alo": 177,
       "gymshark": 230,
       "on_running": 5,
       "goruck": 12,
@@ -4133,7 +4058,7 @@
       "vuori": 10,
       "outdoor_voices": 17,
       "lululemon": 96,
-      "alo": 202,
+      "alo": 203,
       "gymshark": 230,
       "on_running": 236,
       "gymreapers": 27,
@@ -4204,7 +4129,7 @@
       "outdoor_voices": 34,
       "tenthousand": 5,
       "lululemon": 159,
-      "alo": 202,
+      "alo": 204,
       "gymshark": 306,
       "on_running": 495,
       "gymreapers": 8,
@@ -4283,7 +4208,7 @@
     "gray": {
       "vuori": 696,
       "outdoor_voices": 37,
-      "alo": 535,
+      "alo": 536,
       "gymshark": 1560,
       "on_running": 356,
       "gymreapers": 91,
@@ -4315,7 +4240,7 @@
     "black": {
       "vuori": 1036,
       "outdoor_voices": 112,
-      "alo": 1112,
+      "alo": 1114,
       "gymshark": 3283,
       "on_running": 1690,
       "gymreapers": 148,
@@ -4367,7 +4292,7 @@
       "vuori": 541,
       "outdoor_voices": 34,
       "lululemon": 17,
-      "alo": 970,
+      "alo": 971,
       "gymshark": 1029,
       "on_running": 1728,
       "gymreapers": 113,
@@ -4403,7 +4328,7 @@
       "vuori": 250,
       "outdoor_voices": 64,
       "lululemon": 4,
-      "alo": 340,
+      "alo": 341,
       "gymshark": 790,
       "on_running": 301,
       "gymreapers": 116,
@@ -4419,7 +4344,7 @@
     "brown": {
       "vuori": 217,
       "outdoor_voices": 6,
-      "alo": 317,
+      "alo": 318,
       "gymshark": 1268,
       "on_running": 128,
       "gymreapers": 20,
@@ -4579,7 +4504,7 @@
       "tops": 12.1,
       "outerwear": 14.2,
       "dresses": 2.7,
-      "sports_bras": 7.2,
+      "sports_bras": 7.1,
       "accessories": 8.8,
       "other": 17.2
     },
@@ -5161,7 +5086,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 53,872 competitor products tracked. Vuori's 5,650 = 9% share of tracked catalog."
+      "text": "Market context: 53,879 competitor products tracked. Vuori's 5,650 = 9% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -5310,5 +5235,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-25T14:15:08.415Z"
+  "generated_at": "2026-12-26T14:15:09.287Z"
 }
