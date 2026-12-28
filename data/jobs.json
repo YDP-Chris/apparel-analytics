@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 411,
-      "change_from_last": -1,
+      "total_jobs": 415,
+      "change_from_last": 4,
       "departments": {
         "finance": 7,
-        "other": 124,
-        "retail": 105,
+        "other": 123,
+        "retail": 108,
         "design": 59,
         "marketing": 3,
         "product": 6,
         "engineering": 19,
-        "operations": 79,
+        "operations": 81,
         "hr": 6,
         "executive": 3
       },
       "seniority": {
         "manager": 121,
         "mid": 35,
-        "junior": 110,
+        "junior": 114,
         "lead": 97,
         "c-suite": 14,
         "intern": 4,
         "senior": 30
       },
       "locations": [
-        "Tucson, Arizona, United States",
-        "Walnut Creek, California, United States",
-        "International Plaza, Tampa, FL (10039)",
-        "Kenwood Towne Centre, Cincinnati, OH (10082)",
-        "Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center)",
-        "Miami, Miami, FL (10013)",
-        "Fashion Place Mall, Murray, UT (10179)",
+        "Mississauga, Ontario, Canada",
+        "White Plains, New York, United States",
+        "Laval, Quebec, Canada",
+        "Vancouver, British Columbia, Canada",
+        "Dublin, Dublin, Ireland",
         "Kierland Commons, Scottsdale, AZ (10024)",
+        "Chicago, Illinois, United States",
+        "Beverly Hills, California, United States",
+        "Calle XXII Marzo, Venice (50134)",
+        "Alexandria, Virginia, United States",
+        "Bloomington, Minnesota, United States",
+        "King of Prussia, Pennsylvania, United States",
         "Las Vegas, Nevada, United States; Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center); North East, Maryland, United States; Texas Distribution Center, Fort Worth, TX (WH-TX)",
-        "London Metro Area",
-        "Amsterdam, North Holland, Netherlands",
-        "Macau",
-        "Leeds, England, United Kingdom",
-        "Yorkdale Shopping Centre, Toronto, ON (10027)",
-        "Chestnut Hill, Massachusetts, United States",
-        "Brea, California, United States",
-        "Sydney ",
-        "Century City, Los Angeles, CA (10101)",
-        "New York, New York, United States",
-        "Boulder, Colorado, United States"
+        "Beverly Hills, California, United States; San Ramon Office, San Ramon, CA (LO-SF)",
+        "Hong Kong",
+        "Rue de L\u2019Eglise, Courchevel (50164)",
+        "Multrees Walk, Edinburgh (50043)",
+        "Columbus Ave, New York, NY (10188)",
+        "Plaza at Frotenac, St. Louis, MO (10051)",
+        "Richmond, Virginia, United States"
       ],
       "jobs": [
         {
@@ -116,6 +116,16 @@
           "department": "",
           "url": "https://boards.greenhouse.io/aloyoga/jobs/6274242004?gh_jid=6274242004",
           "posted_at": "2026-12-22T15:42:22-05:00",
+          "category": "retail",
+          "seniority": "manager"
+        },
+        {
+          "id": "6306783004",
+          "title": "Assistant Manager, People Operations - Lee Garden II",
+          "location": "Lee Gardens II, Wan Chai District (50100)",
+          "department": "",
+          "url": "https://boards.greenhouse.io/aloyoga/jobs/6306783004?gh_jid=6306783004",
+          "posted_at": "2026-12-27T08:46:20-05:00",
           "category": "retail",
           "seniority": "manager"
         },
@@ -538,19 +548,9 @@
           "posted_at": "2026-12-22T15:42:22-05:00",
           "category": "other",
           "seniority": "manager"
-        },
-        {
-          "id": "6274034004",
-          "title": "Facilities Supervisor, DC",
-          "location": "Memphis Distribution Center, Southaven, MS (DC-MS)",
-          "department": "",
-          "url": "https://boards.greenhouse.io/aloyoga/jobs/6274034004?gh_jid=6274034004",
-          "posted_at": "2026-12-22T15:42:22-05:00",
-          "category": "other",
-          "seniority": "mid"
         }
       ],
-      "checked_at": "2026-12-27T05:30:07.737890"
+      "checked_at": "2026-12-28T05:30:07.021437"
     },
     "gymshark": {
       "name": "Gymshark",
@@ -574,12 +574,12 @@
         "senior": 1
       },
       "locations": [
-        "Los Angeles, California, United States",
-        "New York, New York, United States",
-        "London, England, United Kingdom; Solihull, England, United Kingdom",
-        "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom",
         "Solihull, England, United Kingdom",
-        "Solihull, England, United Kingdom; Solihull, England, United Kingdom"
+        "Los Angeles, California, United States",
+        "London, England, United Kingdom; Solihull, England, United Kingdom",
+        "New York, New York, United States",
+        "Solihull, England, United Kingdom; Solihull, England, United Kingdom",
+        "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom"
       ],
       "jobs": [
         {
@@ -683,7 +683,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-27T05:30:09.869242"
+      "checked_at": "2026-12-28T05:30:09.155773"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -759,19 +759,19 @@
         "senior": 1
       },
       "locations": [
-        "Tokyo",
-        "Tianjin",
-        "New York City",
-        "Wuhan",
-        "Shenzhen",
-        "Zurich",
-        "Chengdu",
-        "Beijing",
         "Hong Kong",
-        "Nanjing",
-        "Macao",
+        "Shanghai",
         "Guangzhou",
-        "Shanghai"
+        "Zurich",
+        "Macao",
+        "Beijing",
+        "Tianjin",
+        "Nanjing",
+        "Wuhan",
+        "Chengdu",
+        "Shenzhen",
+        "New York City",
+        "Tokyo"
       ],
       "jobs": [
         {
@@ -1275,8 +1275,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-27T05:30:20.027948"
+      "checked_at": "2026-12-28T05:30:18.217156"
     }
   },
-  "generated_at": "2026-12-27T05:30:22.028099"
+  "generated_at": "2026-12-28T05:30:20.217325"
 }
