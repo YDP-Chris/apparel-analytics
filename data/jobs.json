@@ -3,50 +3,50 @@
     "alo": {
       "name": "Alo Yoga",
       "platform": "greenhouse",
-      "total_jobs": 427,
-      "change_from_last": 9,
+      "total_jobs": 431,
+      "change_from_last": 4,
       "departments": {
         "other": 126,
-        "retail": 114,
-        "design": 60,
+        "retail": 115,
+        "design": 62,
         "marketing": 3,
         "product": 6,
         "engineering": 18,
-        "operations": 87,
+        "operations": 88,
         "executive": 3,
         "finance": 5,
         "hr": 5
       },
       "seniority": {
         "mid": 34,
-        "manager": 122,
-        "junior": 124,
+        "manager": 124,
+        "junior": 125,
         "c-suite": 14,
-        "lead": 101,
+        "lead": 102,
         "intern": 4,
         "senior": 28
       },
       "locations": [
-        "Williamsburg, Brooklyn, NY (10006)",
-        "Shops at La Cantera, San Antonio, TX (10054)",
-        "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
-        "Hamburg, Hamburg, Germany",
-        "North East, Maryland, United States",
-        "Detroit, Michigan, United States",
-        "Fashion Mall at Keystone, Indianapolis, IN (10059)",
-        "Las Vegas, Nevada, United States; Memphis Distribution Center, Southaven, MS (USA-TN-Memphis Distribution Center); North East, Maryland, United States; Texas Distribution Center, Fort Worth, TX (WH-TX)",
-        "Mississauga, Ontario, Canada",
-        "Koebmagergade, Copenhagen (50140)",
-        "Milano, Milan, Italy",
-        "Leeds, England, United Kingdom",
-        "Aventura, Florida, United States",
-        "Park City, Park City, UT (10192)",
-        "New York Metro Area",
-        "SoHo, New York, NY (10004)",
         "Naperville, Illinois, United States",
-        "Prudential Center, Boston, MA (10053)",
-        "Oakridge Centre, Vancouver, BC (10080)",
-        "Mall at Green Hills, Nashville, TN (10079)"
+        "Brookfield, Wisconsin, United States",
+        "Rue Faubourg Saint Honore, Paris (50132)",
+        "Columbus, Ohio, United States",
+        "Tucson, Arizona, United States",
+        "Westfarms Mall, West Hartford, CT (10062)",
+        "Westport, Connecticut, United States",
+        "Gilbert, Arizona, United States",
+        "Alys Beach, Florida, United States",
+        "Westfield London, London (50058)",
+        "Austin House at Music, Austin, TX (10010)",
+        "Thousand Oaks, California, United States",
+        "Manhattan Beach, California, United States",
+        "Woodfield Mall, Schaumburg, IL (10112)",
+        "Shop at Crystals, Las Vegas, NV (10095)",
+        "Sydney, New South Wales, Australia",
+        "Columbus Ave, New York, NY (10188)",
+        "Kings Road, London (50013)",
+        "Corte Madera, California, United States",
+        "Santa Clara, California, United States"
       ],
       "jobs": [
         {
@@ -550,56 +550,32 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-31T05:30:08.289651"
+      "checked_at": "2027-01-01T05:30:07.277450"
     },
     "gymshark": {
       "name": "Gymshark",
       "platform": "greenhouse",
-      "total_jobs": 8,
-      "change_from_last": -1,
+      "total_jobs": 5,
+      "change_from_last": -3,
       "departments": {
-        "marketing": 2,
-        "other": 2,
+        "marketing": 1,
         "executive": 2,
-        "design": 1,
+        "other": 1,
         "retail": 1
       },
       "seniority": {
-        "junior": 1,
-        "manager": 2,
         "lead": 2,
         "mid": 1,
         "c-suite": 1,
-        "senior": 1
+        "manager": 1
       },
       "locations": [
-        "Los Angeles, California, United States",
         "Solihull, England, United Kingdom; Solihull, England, United Kingdom",
-        "New York, New York, United States",
+        "Los Angeles, California, United States",
         "Solihull, England, United Kingdom; Solihull, England, United Kingdom; Solihull, England, United Kingdom",
         "Solihull, England, United Kingdom"
       ],
       "jobs": [
-        {
-          "id": "5075969101",
-          "title": "Creator & Influencer Marketing Associate ",
-          "location": "New York, New York, United States",
-          "department": "",
-          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
-          "posted_at": "2026-12-14T10:23:57-05:00",
-          "category": "marketing",
-          "seniority": "junior"
-        },
-        {
-          "id": "5087200101",
-          "title": "Facilities Manager",
-          "location": "New York, New York, United States",
-          "department": "",
-          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087200101",
-          "posted_at": "2026-12-22T10:10:40-05:00",
-          "category": "other",
-          "seniority": "manager"
-        },
         {
           "id": "5044086101",
           "title": "Head of Influencer Marketing",
@@ -641,16 +617,6 @@
           "seniority": "c-suite"
         },
         {
-          "id": "5084304101",
-          "title": "Senior Spatial Designer ",
-          "location": "New York, New York, United States",
-          "department": "",
-          "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5084304101",
-          "posted_at": "2026-12-21T08:12:56-05:00",
-          "category": "design",
-          "seniority": "senior"
-        },
-        {
           "id": "5082014101",
           "title": "Store Manager ",
           "location": "Los Angeles, California, United States",
@@ -661,7 +627,7 @@
           "seniority": "manager"
         }
       ],
-      "checked_at": "2026-12-31T05:30:10.489459"
+      "checked_at": "2027-01-01T05:30:09.404443"
     },
     "tenthousand": {
       "name": "Ten Thousand",
@@ -737,19 +703,19 @@
         "senior": 1
       },
       "locations": [
-        "Hong Kong",
-        "Macao",
-        "Tianjin",
-        "Shenzhen",
-        "Shanghai",
-        "New York City",
-        "Zurich",
-        "Guangzhou",
-        "Nanjing",
-        "Beijing",
-        "Chengdu",
         "Wuhan",
-        "Tokyo"
+        "Chengdu",
+        "Tokyo",
+        "Macao",
+        "Shanghai",
+        "Beijing",
+        "New York City",
+        "Nanjing",
+        "Hong Kong",
+        "Tianjin",
+        "Zurich",
+        "Shenzhen",
+        "Guangzhou"
       ],
       "jobs": [
         {
@@ -1253,8 +1219,8 @@
           "seniority": "lead"
         }
       ],
-      "checked_at": "2026-12-31T05:30:19.681280"
+      "checked_at": "2027-01-01T05:30:18.628505"
     }
   },
-  "generated_at": "2026-12-31T05:30:21.681426"
+  "generated_at": "2027-01-01T05:30:20.628666"
 }
