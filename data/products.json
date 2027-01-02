@@ -312,21 +312,21 @@
     "gymshark": {
       "name": "Gymshark",
       "slug": "gymshark",
-      "total": 14629,
+      "total": 14631,
       "categories": {
         "bottoms": 5565,
         "tops": 4673,
         "other": 976,
         "accessories": 746,
         "outerwear": 1441,
-        "sports_bras": 1214,
+        "sports_bras": 1216,
         "dresses": 14
       },
       "subcategories": {
         "shorts": 2138,
         "leggings": 1580,
         "crop_tops": 230,
-        "other": 4753,
+        "other": 4755,
         "long_sleeve": 824,
         "socks": 306,
         "tanks": 1326,
@@ -352,7 +352,7 @@
       },
       "genders": {
         "unisex": 6596,
-        "womens": 5133,
+        "womens": 5135,
         "mens": 2900
       },
       "colors": {
@@ -363,7 +363,7 @@
         "navy": 92,
         "gray": 1600,
         "brown": 1272,
-        "blue": 2496,
+        "blue": 2498,
         "red": 513,
         "purple": 884,
         "yellow": 168,
@@ -373,7 +373,7 @@
       },
       "colorCoverage": 93.9,
       "avgColorsPerStyle": 1.8,
-      "uniqueStyles": 3680
+      "uniqueStyles": 3681
     },
     "on_running": {
       "name": "On Running",
@@ -1072,7 +1072,7 @@
     }
   },
   "totals": {
-    "products": 60043,
+    "products": 60045,
     "brands": 21,
     "categories": 8,
     "subcategories": 33
@@ -1203,6 +1203,26 @@
           "url": "https://www.on.com/en-us/products/the-roger-centre-court-m-3mg1048/mens/black-black-shoes-3MG10481043",
           "category": "other",
           "gender": "mens"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "brand": "Gymshark",
+      "brandSlug": "gymshark",
+      "count": 2,
+      "products": [
+        {
+          "name": "gymshark ruched sports bra 2 0 sports bras aw26 b6c4y ufhb",
+          "url": "https://www.gymshark.com/es-US/products/gymshark-ruched-sports-bra-2-0-sports-bras-blue-aw26-b6c4y-ufhb",
+          "category": "sports_bras",
+          "gender": "womens"
+        },
+        {
+          "name": "gymshark ruched sports bra 2 0 sports bras aw26 b6c4y ufhb",
+          "url": "https://www.gymshark.com/products/gymshark-ruched-sports-bra-2-0-sports-bras-blue-aw26-b6c4y-ufhb",
+          "category": "sports_bras",
+          "gender": "womens"
         }
       ]
     },
@@ -4698,7 +4718,8 @@
       "2026-12-28": 48,
       "2026-12-29": 2,
       "2026-12-30": 84,
-      "2026-12-31": 237
+      "2026-12-31": 237,
+      "2027-01-01": 2
     },
     "on_running": {
       "2026-02-05": 3508,
@@ -5178,7 +5199,7 @@
       "outdoor_voices": 46,
       "lululemon": 186,
       "alo": 367,
-      "gymshark": 1214,
+      "gymshark": 1216,
       "on_running": 212,
       "gymreapers": 78,
       "bear_grips": 9,
@@ -5324,7 +5345,7 @@
       "tenthousand": 46,
       "lululemon": 1593,
       "alo": 1785,
-      "gymshark": 4753,
+      "gymshark": 4755,
       "on_running": 3690,
       "gymreapers": 627,
       "sbd": 269,
@@ -5740,7 +5761,7 @@
       "outdoor_voices": 42,
       "lululemon": 8,
       "alo": 265,
-      "gymshark": 2496,
+      "gymshark": 2498,
       "on_running": 872,
       "gymreapers": 36,
       "sbd": 12,
@@ -5900,7 +5921,7 @@
       "brand": "Gymshark",
       "bottoms": 38,
       "tops": 31.9,
-      "outerwear": 9.9,
+      "outerwear": 9.8,
       "dresses": 0.1,
       "sports_bras": 8.3,
       "accessories": 5.1,
@@ -6514,7 +6535,7 @@
     {
       "type": "comparison",
       "metric": "market_landscape",
-      "text": "Market context: 54,313 competitor products tracked. Vuori's 5,730 = 10% share of tracked catalog."
+      "text": "Market context: 54,315 competitor products tracked. Vuori's 5,730 = 10% share of tracked catalog."
     }
   ],
   "vuoriScorecard": {
@@ -6663,5 +6684,5 @@
       }
     ]
   },
-  "generated_at": "2027-01-01T14:15:07.804Z"
+  "generated_at": "2027-01-02T14:15:10.106Z"
 }
